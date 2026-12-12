@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { fetchCharacters } from "../../data/characterApi.js";
 import { SiteHeader } from "../brand/SiteHeader.jsx";
 import { SiteFooter } from "../brand/SiteFooter.jsx";
-import blobAssets from "../../data/blobAssets.json";
+import { maps, characters as portraits } from "../../data/blobAssets.json";
 import { Portrait } from "./Portrait.jsx";
 import { CharacterCard } from "./CharacterCard.jsx";
 
@@ -21,9 +21,24 @@ const SERIES = Object.freeze([
 ]);
 
 const FEATURED_CHARACTERS = [
-  { slug: "jon-snow", name: "Jon Snow", house: "House Stark" },
-  { slug: "daenerys-targaryen", name: "Daenerys", house: "House Targaryen" },
-  { slug: "arya-stark", name: "Arya Stark", house: "House Stark" },
+  {
+    portrait: portraits["game-of-thrones/jon-snow"].url,
+    slug: "jon-snow",
+    name: "Jon Snow",
+    house: "House Stark",
+  },
+  {
+    portrait: portraits["game-of-thrones/daenerys-targaryen"].url,
+    slug: "daenerys-targaryen",
+    name: "Daenerys",
+    house: "House Targaryen",
+  },
+  {
+    portrait: portraits["game-of-thrones/arya-stark"].url,
+    slug: "arya-stark",
+    name: "Arya Stark",
+    house: "House Stark",
+  },
 ];
 
 export function HomePage() {
@@ -160,7 +175,7 @@ export function HomePage() {
         <div className="catalog-heading">
           <img
             className="catalog-map-art"
-            src={blobAssets.maps.world.url}
+            src={maps.world.url}
             alt=""
             aria-hidden="true"
             loading="lazy"
@@ -199,12 +214,7 @@ export function HomePage() {
                   className="catalog-featured-character"
                   aria-label={`Explore ${character.name}'s journey`}
                 >
-                  <Portrait
-                    src={
-                      blobAssets.characters[`game-of-thrones/${character.slug}`].url
-                    }
-                    name={character.name}
-                  />
+                  <Portrait src={character.portrait} name={character.name} />
                   <span>
                     {character.name} <ArrowRightIcon aria-hidden="true" />
                   </span>

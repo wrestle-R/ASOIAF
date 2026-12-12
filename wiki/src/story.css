@@ -503,3 +503,23 @@
   from { opacity: .2; transform: translateY(7px) scale(.96); }
   70% { opacity: 1; transform: translateY(-1px) scale(1.01); }
 }
+
+.realm-stage .theme-music {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
+  color: var(--story-paper);
+  font: 14px/1 var(--story-type);
+  cursor: pointer;
+}
+.theme-music svg { width: 18px; height: 18px; color: var(--story-gold); }
+.theme-music:is(:hover, :focus-visible) { color: var(--story-gold); }
+@media (max-width: 880px) {
+  .theme-music span { display: none; }
+  .realm-stage .cinematic-header { grid-template-columns: 1fr auto; }
+  .realm-stage .cinematic-header nav { grid-column: 2; }
+}

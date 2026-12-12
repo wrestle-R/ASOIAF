@@ -3,7 +3,7 @@ import { NavLink } from "react-router-dom";
 import { BrandMark } from "./BrandMark.jsx";
 import { cn } from "../../lib/utils.js";
 
-export function CinematicHeader({ children }) {
+export function CinematicHeader({ children, actions }) {
   return (
     <header className={cn("cinematic-header", children && "has-back-link")}>
       {children || (
@@ -13,7 +13,7 @@ export function CinematicHeader({ children }) {
         </NavLink>
       )}
       {children && <span className="cinematic-emblem" aria-hidden="true"><BrandMark /><span>A Map of Ice and Fire</span></span>}
-      <AtlasNav hasCharacterLink={!children} />
+      <AtlasNav hasCharacterLink={!children}>{actions}</AtlasNav>
     </header>
   );
 }

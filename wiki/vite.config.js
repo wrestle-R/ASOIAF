@@ -6,25 +6,42 @@ import assets from "./src/data/blobAssets.json";
 
 const { maps } = assets;
 
-// Request only the illustration needed for the initial URL, in parallel with
-// React. Reuse the manifest so asset revisions cannot leave a stale preload.
+// Start the requested route alongside React. Look up Vite's actual hashed
+// chunks so no other page or character story needs to load speculatively.
 function preloadAtlas() {
   return {
     name: "preload-atlas",
-    transformIndexHtml() {
+    transformIndexHtml(_, { bundle }) {
+      const pages = {};
+      for (const chunk of Object.values(bundle ?? {})) {
+        if (chunk.type !== "chunk" || !chunk.isDynamicEntry || !chunk.name.endsWith("Page")) continue;
+        pages[chunk.name] = [chunk.fileName, ...chunk.imports.filter(file => !bundle[file]?.isEntry)];
+      }
       return [{
         tag: "script",
         injectTo: "head",
         children: `(() => {
           const path = location.pathname;
-          if (path !== "/" && !path.startsWith("/journeys/") && path !== "/danerys") return;
-          const phone = path === "/" && matchMedia("(max-width: 880px)").matches;
-          const image = document.createElement("link");
-          image.rel = "preload";
-          image.as = "image";
-          image.fetchPriority = "high";
-          image.href = phone ? ${JSON.stringify(maps.mobile.url)} : ${JSON.stringify(maps.world.url)};
-          document.head.append(image);
+          const pages = ${JSON.stringify(pages)};
+          const home = path === "/home" || path === "/wiki";
+          const journey = path.startsWith("/journeys/") || path === "/danerys";
+          const page = path === "/" ? pages.RealmTourPage : home ? pages.HomePage
+            : journey ? pages.CharacterJourneyPage : pages.NotFoundPage;
+          function preload(url, as) {
+            const link = document.createElement("link");
+            link.rel = as ? "preload" : "modulepreload";
+            if (as) link.as = as;
+            if (as === "image") link.fetchPriority = "high";
+            else link.crossOrigin = "anonymous";
+            link.href = url;
+            document.head.append(link);
+          }
+          if (path === "/" || journey) {
+            const phone = path === "/" && matchMedia("(max-width: 880px)").matches;
+            preload(phone ? ${JSON.stringify(maps.mobile.url)} : ${JSON.stringify(maps.world.url)}, "image");
+          }
+          if (home && !location.search) preload("/api/characters?limit=30&offset=0", "fetch");
+          for (const file of page ?? []) preload("/" + file);
         })();`,
       }];
     },
@@ -32,6 +49,8 @@ function preloadAtlas() {
 }
 
 export default defineConfig({
+  // Keep static property access tree-shakable in the large image manifest.
+  json: { stringify: false },
   plugins: [react(), tailwindcss(), preloadAtlas()],
   resolve: {
     alias: {

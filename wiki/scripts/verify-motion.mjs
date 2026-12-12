@@ -114,11 +114,51 @@ async function journey() {
   assert.equal(await opacity(".journey-copy"), "1", "paused completion hid the summary");
 }
 
+async function music() {
+  // Observe the actual signal at the speakers, not just the button label.
+  await page.addInitScript(() => {
+    const connect = AudioNode.prototype.connect;
+    AudioNode.prototype.connect = function (destination, ...args) {
+      if (destination === this.context.destination) {
+        window.meter = this.context.createAnalyser();
+        connect.call(this, window.meter);
+      }
+      return connect.call(this, destination, ...args);
+    };
+  });
+  await page.goto("/");
+  const play = page.getByRole("button", { name: "Play Game of Thrones guitar theme" });
+  const mute = page.getByRole("button", { name: "Mute Game of Thrones guitar theme" });
+  await page.locator(".realm-stage:not(.is-loading)").waitFor();
+  await page.locator("#atlas-opening").waitFor({ state: "detached" });
+  // A restricted browser waits for a gesture before playing.
+  await page.mouse.click(600, 400);
+  await mute.waitFor();
+  await page.waitForFunction(() => {
+    const samples = new Float32Array(window.meter.fftSize);
+    window.meter.getFloatTimeDomainData(samples);
+    return samples.some(value => Math.abs(value) > .005);
+  });
+  await mute.click();
+  await play.waitFor();
+  await page.waitForFunction(() => window.meter.context.state === "suspended");
+  await page.reload();
+  await page.locator(".realm-stage:not(.is-loading)").waitFor();
+  await next();
+  await page.getByRole("heading", { name: "The Vale" }).waitFor();
+  assert.equal(await page.evaluate(() => Boolean(window.meter)), false, "navigation overrode mute");
+  await play.click();
+  await mute.waitFor();
+  await page.getByRole("link", { name: "Characters", exact: true }).click();
+  await page.waitForFunction(() => window.meter.context.state === "closed");
+}
+
 try {
   await realms();
   await journey();
+  await music();
   assert.deepEqual(errors, []);
-  console.log("Motion checks passed for loading, interruptions, pause, resize, season continuity and completion.");
+  console.log("Motion checks passed for loading, interruptions, pause, resize, season continuity, completion and guitar playback.");
 } finally {
   await browser.close();
 }

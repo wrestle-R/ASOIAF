@@ -3,6 +3,7 @@ import { ArrowLeftIcon, ArrowRightIcon, CastleIcon, PauseIcon, PlayIcon, RotateC
 import { Link, useNavigate } from "react-router-dom";
 import { RealmLettering, RealmShading } from "./RealmShading.jsx";
 import { sigils } from "../../data/blobAssets.json";
+import { ThemeMusic } from "./ThemeMusic.jsx";
 import { HouseAnnotation } from "./HouseAnnotation.jsx";
 import { Button, buttonVariants } from "../ui/button.jsx";
 import { useCinematicViewport } from "../../hooks/useCinematicViewport.js";
@@ -183,7 +184,7 @@ export function RealmTourPage() {
         aria-label={complete ? "Complete map of the known world" : undefined}
         {...stagePointerHandlers}
       >
-        <CinematicHeader />
+        <CinematicHeader actions={<ThemeMusic />} />
         <div className="realm-map-frame" style={frameStyle}>
           <img
             ref={mapImageRef}
