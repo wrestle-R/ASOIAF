@@ -87,15 +87,33 @@ async function mapGeometry(page) {
   });
 }
 
-async function assertHighlight(page, label, expectedSigilSize) {
+// The heading mounts before its image decodes. Measure the final framing,
+// not the outgoing plate or the sigil's first (zero-scale) animation frame.
+async function waitForLanding(page) {
+  await page.waitForFunction(() => {
+    const stage = document.querySelector(".realm-stage:not(.is-loading)");
+    const image = stage?.querySelector(".realm-map-image");
+    const sigil = stage?.querySelector(".realm-sigil");
+    return image?.complete && image.naturalWidth && sigil
+      && [...stage.querySelectorAll(".realm-map-frame, .realm-spotlight")].flatMap(el => el.getAnimations({ subtree: true }))
+        .every(animation => animation.playState === "finished");
+  }, undefined, { timeout: 5500 });
+}
+
+async function assertAnnotation(page, label, expectedSigilSize) {
   if (await page.locator(".realm-capital-link").count()) {
     failures.push(`${label}: capital pointer remains`);
   }
-  await page.waitForTimeout(1100);
+  await waitForLanding(page);
   const sigilSize = await page.locator(".realm-sigil").evaluate((node) => {
     const rect = node.getBoundingClientRect();
-    return { width: rect.width, height: rect.height };
+    return {
+      width: node.offsetWidth,
+      height: node.offsetHeight,
+      inView: rect.left >= 0 && rect.right <= innerWidth && rect.top >= 0 && rect.bottom <= innerHeight,
+    };
   });
+  if (!sigilSize.inView) failures.push(`${label}: cutout is clipped`);
   if (Math.abs(sigilSize.width - expectedSigilSize) > 2 || Math.abs(sigilSize.height - expectedSigilSize) > 2) {
     failures.push(`${label}: expected ${expectedSigilSize}px sigil, received ${sigilSize.width}x${sigilSize.height}`);
   }
@@ -115,7 +133,7 @@ async function assertCompleteMap(page, label) {
     throw error;
   }
   await page.waitForTimeout(1300);
-  if (await page.locator(".realm-copy, .realm-capital-link, .realm-spotlight, .realm-vignette, .realm-progress").count()) {
+  if (await page.locator(".realm-copy, .realm-capital-link, .realm-shading, .realm-spotlight, .realm-vignette, .realm-progress").count()) {
     failures.push(`${label}: realm overlays remain over the complete map`);
   }
   const charactersHref = await page.getByRole("link", { name: "Explore Characters", exact: true }).getAttribute("href");
@@ -184,7 +202,7 @@ async function verifyAutoplayLoadGate() {
     releaseMap = resolve;
   });
 
-  await context.route(blobAssets.maps.realms.north.desktop.url, async (route) => {
+  await context.route(blobAssets.maps.world.url, async (route) => {
     await mapGate;
     await route.fallback();
   });
@@ -237,17 +255,20 @@ try {
       failures.push("tour-desktop: live tour does not use one persistent map image");
     }
     const source = await page.locator(".realm-map-image").getAttribute("src");
-    if (source !== blobAssets.maps.realms.north.desktop.url) failures.push(`tour-desktop: wrong North map source ${source}`);
-    await assertHighlight(page, "tour-desktop", 77.52);
+    if (source !== blobAssets.maps.world.url) failures.push(`tour-desktop: wrong world map source ${source}`);
+    await assertAnnotation(page, "tour-desktop", 144);
 
     await page.keyboard.press("ArrowRight");
     await page.getByRole("heading", { name: "The Vale", exact: true }).waitFor();
-    if (await page.locator(".realm-map-image").getAttribute("src") !== blobAssets.maps.realms.vale.desktop.url) {
-      failures.push("tour-desktop: Vale artwork did not replace the North artwork");
+    if (await page.locator(".realm-map-image").getAttribute("src") !== source) {
+      failures.push("tour-desktop: base map changed between realms");
+    }
+    if (await page.locator(".realm-shading").getAttribute("data-realm") !== "vale") {
+      failures.push("tour-desktop: shading did not move to the Vale");
     }
     await page.keyboard.press("ArrowLeft");
     await page.getByRole("heading", { name: "The North", exact: true }).waitFor();
-    await page.waitForTimeout(1200);
+    await waitForLanding(page);
 
     const initialTransform = await page.locator(".realm-map-frame").evaluate((node) => getComputedStyle(node).transform);
     await page.getByRole("button", { name: "Pause", exact: true }).click();
@@ -259,9 +280,9 @@ try {
     if (pausedTransform !== initialTransform) failures.push("tour-desktop: camera moved while paused");
     await page.getByRole("button", { name: "Continue", exact: true }).click();
     await page.getByRole("heading", { name: "The Vale", exact: true }).waitFor({ timeout: 5500 });
+    await waitForLanding(page);
     const movedTransform = await page.locator(".realm-map-frame").evaluate((node) => getComputedStyle(node).transform);
     if (movedTransform === pausedTransform) failures.push("tour-desktop: camera did not move between realms");
-    await page.waitForTimeout(700);
     await page.screenshot({ path: new URL("tour-desktop-vale.png", outputDir).pathname });
 
     await assertCompleteMap(page, "tour-desktop");
@@ -290,10 +311,10 @@ try {
     await page.locator(".realm-stage").waitFor();
     await assertViewportLocked(page, viewport.name);
     const source = await page.locator(".realm-map-image").getAttribute("src");
-    if (source !== blobAssets.maps.realms.north.mobile.url) {
+    if (source !== blobAssets.maps.mobile.url) {
       failures.push(`${viewport.name}: wrong portrait map source ${source}`);
     }
-    await assertHighlight(page, viewport.name, 59);
+    await assertAnnotation(page, viewport.name, viewport.width > viewport.height ? 66 : 82);
     await page.getByRole("button", { name: "Pause", exact: true }).click();
     if (!await page.getByRole("heading", { name: "The North", exact: true }).count()) {
       failures.push(`${viewport.name}: pause control advanced the realm`);
@@ -313,7 +334,7 @@ try {
     if (viewport.verifyComplete) {
       for (const [index, realmName] of REALM_NAMES.entries()) {
         await page.getByRole("heading", { name: realmName, exact: true }).waitFor({ timeout: 5500 });
-        await page.waitForTimeout(900);
+        await waitForLanding(page);
         await page.screenshot({
           path: new URL(`${viewport.name}-realm-${String(index + 1).padStart(2, "0")}.png`, outputDir).pathname,
         });
