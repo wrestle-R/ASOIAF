@@ -41,32 +41,86 @@
     <style>
       html, body { margin: 0; background: #101012; color-scheme: dark; }
       #atlas-opening {
-        position: fixed; inset: 0; z-index: 100; pointer-events: none;
+        position: fixed; inset: 0; z-index: 100; pointer-events: none; overflow: hidden;
         display: grid; place-content: center; justify-items: center;
-        color: #f5ecda; background: #101012; font: clamp(24px, 4vw, 38px) Georgia, serif;
+        color: #f5ecda; font: clamp(25px, min(7vw, 6vh), 48px)/1.2 Georgia, serif;
       }
-      #atlas-opening img { width: 76px; height: 76px; margin-bottom: 18px; }
-      #atlas-opening svg { width: min(75vw, 320px); margin-top: 12px; }
+      #atlas-opening .night {
+        position: absolute; inset: 0;
+        background: radial-gradient(ellipse at 50% 43%, #272019 0%, #141317 39%, #0c0c0f 83%);
+      }
+      .windrose {
+        position: relative; display: grid; place-items: center;
+        width: min(60vw, 49vh, 320px); aspect-ratio: 1; color: #efbc51;
+      }
+      .windrose svg, .windrose img { grid-area: 1 / 1; width: 100%; height: auto; }
+      .windrose img { width: 29%; }
+      .windrose g { transform-box: fill-box; transform-origin: center; }
+      .atlas-name { position: relative; margin-top: min(3vh, 24px); letter-spacing: -.03em; }
+      .atlas-name i { color: #edc883; font-size: .87em; }
+      .atlas-name::after {
+        content: ""; display: block; height: 1px; margin: .48em auto 0; width: 76%;
+        background: linear-gradient(90deg, transparent, #be964c, transparent);
+      }
       @media (prefers-reduced-motion: no-preference) {
-        #atlas-opening img { animation: print-seal 250ms cubic-bezier(.23,1,.32,1) both; }
-        #atlas-opening path { animation: trace-route 1.4s linear infinite alternate; }
+        .windrose .points { animation: set-bearing 1.4s cubic-bezier(.23,1,.32,1) both; }
+        .windrose .degrees { animation: turn-dial 24s linear infinite; }
+        .windrose .orbit { animation: turn-dial 4s linear infinite reverse; }
+        .windrose img { animation: print-seal 250ms cubic-bezier(.23,1,.32,1) both; }
+        .atlas-name { animation: lift-name 500ms 60ms cubic-bezier(.23,1,.32,1) both; }
+        .atlas-name::after { animation: rule 500ms 120ms cubic-bezier(.23,1,.32,1) both; }
       }
       @keyframes print-seal { from { opacity: .3; transform: scale(.92) rotate(-10deg); } }
-      @keyframes trace-route {
-        0% { clip-path: inset(0 100% 0 0); }
-        85%, 100% { clip-path: inset(0); }
-      }
+      @keyframes set-bearing { from { transform: rotate(-55deg) scale(.92); } }
+      @keyframes turn-dial { to { transform: rotate(1turn); } }
+      @keyframes lift-name { from { opacity: .4; transform: translateY(20%); } }
+      @keyframes rule { from { transform: scaleX(.1); } }
     </style>
   </head>
   <body>
     <div id="root"></div>
     <div id="atlas-opening" role="status">
-      <img src="/brand-mark.svg" alt="" width="76" height="76" />
-      A Map of Ice and Fire
-      <svg aria-hidden="true" viewBox="0 0 320 49" fill="none" stroke="#efbc51" stroke-width="2">
-        <circle cx="10" cy="30" r="5"/><circle cx="310" cy="13" r="5"/>
-        <path stroke-linecap="round" stroke-dasharray="2 7" d="M20 29C62 23 73 3 101 13S140 48 188 32S263 7 300 13"/>
-      </svg>
+      <div class="night"></div>
+      <div class="windrose" aria-hidden="true">
+        <svg viewBox="-160 -160 320 320" fill="none" stroke="currentColor">
+          <defs>
+            <g id="compass-arm">
+              <path d="M-11-47 0-139 11-47M0-139V-47" />
+              <path d="M0-139V-47H-11Z" fill="currentColor" />
+              <path d="M-5-57 0-98 5-57" opacity=".6" />
+            </g>
+            <g id="compass-quarter">
+              <use href="#compass-arm" />
+              <use href="#compass-arm" transform="rotate(45) scale(.76)" />
+              <path d="M0-106 5-93 0-80-5-93Z" fill="currentColor" transform="rotate(22.5) scale(.65)" />
+              <path d="M0-106 5-93 0-80-5-93Z" fill="currentColor" transform="rotate(-22.5) scale(.65)" />
+            </g>
+          </defs>
+          <g opacity=".36" stroke-width=".7">
+            <circle r="124"/><circle r="98"/><circle r="83"/>
+            <path d="M-91-91 91 91M91-91-91 91M-136 0H136M0-136V136"/>
+            <ellipse rx="98" ry="40"/><ellipse rx="40" ry="98"/>
+          </g>
+          <g class="degrees">
+            <circle r="114" pathLength="120" stroke-dasharray=".12 .88" stroke-width="7" opacity=".6"/>
+            <circle r="114" pathLength="24" stroke-dasharray=".05 .95" stroke-width="15"/>
+          </g>
+          <g class="orbit">
+            <circle r="124" pathLength="100" stroke-dasharray="9 41" stroke-width="1.5"/>
+            <circle cx="124" r="3" fill="#ffeac1"/><circle cx="-124" r="3" fill="#ffeac1"/>
+          </g>
+          <g class="points" fill="#151317" stroke-width=".85">
+            <use href="#compass-quarter"/><use href="#compass-quarter" transform="rotate(90)"/>
+            <use href="#compass-quarter" transform="rotate(180)"/><use href="#compass-quarter" transform="rotate(270)"/>
+            <circle r="51"/><circle r="48" stroke-width=".6"/>
+          </g>
+          <g fill="#ecd7a8" stroke="none" text-anchor="middle" font-family="Georgia,serif" font-size="13">
+            <text y="-146">N</text><text y="155">S</text><text x="-150" y="5">W</text><text x="150" y="5">E</text>
+          </g>
+        </svg>
+        <img src="/brand-mark.svg" alt="" width="92" height="92" />
+      </div>
+      <div class="atlas-name">A Map <i>of</i> Ice and Fire</div>
     </div>
     <noscript><style>#atlas-opening { display: none; }</style>Enable JavaScript to explore the map.</noscript>
     <script type="module" src="/src/main.jsx"></script>
