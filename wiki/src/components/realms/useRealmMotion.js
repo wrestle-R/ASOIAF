@@ -1,8 +1,10 @@
 import { useLayoutEffect, useRef } from "react";
 import { realmFlight } from "../../lib/mapMotion.js";
 
-// Frame timings from the supplied Map Story Collage skill, at 30 fps.
-const ms = frames => frames * 1000 / 30;
+// Keep the collage's 30 fps choreography and scale the entire shot together,
+// including the progress bar and the reading hold.
+const HOUSE_SPEED = 1.5;
+const ms = frames => frames * 1000 / (30 * HOUSE_SPEED);
 
 export function useRealmMotion({ shot, frame, viewport, paused, ready, reduced, complete, duration, advance }) {
   const stage = useRef(null);
@@ -25,7 +27,7 @@ export function useRealmMotion({ shot, frame, viewport, paused, ready, reduced, 
     if (!ready || complete) return;
     // Use a separate timeline so resizing never restarts the hold.
     const progress = stage.current.querySelector(".realm-progress .is-current i");
-    const clock = progress.animate(reduced ? [] : [{ scale: "0 1" }, { scale: "1 1" }], duration);
+    const clock = progress.animate(reduced ? [] : [{ scale: "0 1" }, { scale: "1 1" }], duration / HOUSE_SPEED);
     timer.current = clock;
     clock.onfinish = advance;
     if (frozen.current) clock.pause();

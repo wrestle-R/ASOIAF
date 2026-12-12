@@ -27,9 +27,14 @@ async function realms() {
   assert.equal(await opacity(".realm-copy"), "0", "incoming titles must wait for the map");
   assert.equal(await opacity(".realm-spotlight"), "0", "incoming sigil must wait for the map");
   release();
-  await page.locator(".realm-stage:not(.is-loading)").waitFor();
+  // Sample during the actual stroke, independent of download or decode time.
+  await page.waitForFunction(() => {
+    const pencil = document.querySelector(".realm-stage:not(.is-loading) .pencil-pass");
+    if (!pencil) return false;
+    const offset = parseFloat(getComputedStyle(pencil).strokeDashoffset);
+    return offset > .5 && offset < .95;
+  }, null, { timeout: 10_000 });
   const shading = () => page.locator(".pencil-pass").evaluate(node => parseFloat(getComputedStyle(node).strokeDashoffset));
-  await page.waitForTimeout(780);
   const partial = await shading();
   assert.ok(partial > 0 && partial < 1, "pencil should draw gradually");
   await pause();
@@ -38,14 +43,27 @@ async function realms() {
   await page.waitForTimeout(220);
   assert.equal(await shading(), stopped, "shading continued during pause");
   await pause();
-  await page.waitForTimeout(1000);
+  await page.waitForTimeout(800);
   assert.equal(await shading(), 0, "pencil did not finish the region");
   await next();
-  await page.waitForTimeout(320);
-  const interrupted = await scale();
-  await next();
+  await page.waitForTimeout(210);
+  // Compare the join itself. By the time a second browser query returns,
+  // the new camera can already be several frames into its flight.
+  const camera = page.locator(".realm-map-frame");
+  const interrupted = await camera.evaluate(node => {
+    const pose = new DOMMatrixReadOnly(getComputedStyle(node).transform);
+    node.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowRight", bubbles: true }));
+    return [pose.a, pose.e, pose.f];
+  });
   await page.getByRole("heading", { name: "The Riverlands" }).waitFor();
-  assert.ok(Math.abs(await scale() - interrupted) < .08, "interrupted camera jumped to a future position");
+  const resumed = await camera.evaluate(node => {
+    const first = node.getAnimations()[0].effect.getKeyframes()[0];
+    const pose = new DOMMatrixReadOnly(first.transform);
+    return [pose.a, pose.e, pose.f];
+  });
+  for (const [i, value] of interrupted.entries()) {
+    assert.ok(Math.abs(resumed[i] - value) < .01, "camera jumped on interruption");
+  }
   await page.locator(".realm-stage:not(.is-loading)").waitFor();
   await page.waitForTimeout(290);
   await pause();

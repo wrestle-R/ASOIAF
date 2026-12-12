@@ -219,8 +219,8 @@ async function verifyAutoplayLoadGate() {
       failures.push(`${label}: critical map decoded before the test released it`);
     }
 
-    // This is longer than the 3,000ms realm duration plus its 420ms hold.
-    await page.waitForTimeout(3_650);
+    // Wait past a full 2,280ms shot, including its reading hold.
+    await page.waitForTimeout(2_600);
     if (!await page.getByRole("heading", { name: "The North", exact: true }).count()) {
       failures.push(`${label}: autoplay advanced before the full page and critical map loaded`);
     }
@@ -276,7 +276,7 @@ try {
 
     const initialTransform = await page.locator(".realm-map-frame").evaluate((node) => getComputedStyle(node).transform);
     await page.getByRole("button", { name: "Pause", exact: true }).click();
-    await page.waitForTimeout(3400);
+    await page.waitForTimeout(2600);
     if (!await page.getByRole("heading", { name: "The North", exact: true }).count()) {
       failures.push("tour-desktop: pause did not freeze the realm");
     }
