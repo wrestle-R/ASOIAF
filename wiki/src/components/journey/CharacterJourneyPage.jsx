@@ -24,19 +24,18 @@ import {
   getSeasonOrigin,
   getSeasonWaypoints,
   JOURNEY_MAP,
-  JOURNEY_ROUTE_SPEED,
   MAJOR_CITIES,
   loadJourney,
 } from "../../data/journeys/publishedJourneys.js";
+import { useJourneyMotion } from "./useJourneyMotion.js";
+import { usePlaybackPaused } from "../../hooks/usePlaybackPaused.js";
 import { useCinematicViewport } from "../../hooks/useCinematicViewport.js";
 import { useMediaQuery } from "../../hooks/useMediaQuery.js";
 import { useCinematicLoadReady } from "../../hooks/usePageLoadReady.js";
 import { useReducedMotion } from "../../hooks/useReducedMotion.js";
 import { CinematicHeader } from "../brand/CinematicHeader.jsx";
 
-const SEASON_HOLD_MS = 650;
 const MOBILE_CAMERA_QUERY = "(max-width: 880px)";
-const MOBILE_CAMERA_EASING_MS = 140;
 const MOBILE_OVERVIEW_BASE_SCALE = 0.96;
 const OVERVIEW_MIN_SCALE = 1;
 const OVERVIEW_MAX_SCALE = 4;
@@ -218,7 +217,7 @@ function JourneyExperience({ journey }) {
   const [mapFailed, setMapFailed] = useState(false);
   const [run, setRun] = useState(0);
   const [overviewView, setOverviewView] = useState(DEFAULT_OVERVIEW_VIEW);
-  const pausedRef = useRef(false);
+  const frozen = usePlaybackPaused(paused);
   const stageRef = useRef(null);
   const cameraRef = useRef(null);
   const pathRef = useRef(null);
@@ -226,18 +225,6 @@ function JourneyExperience({ journey }) {
   const overviewViewRef = useRef(DEFAULT_OVERVIEW_VIEW);
   const overviewPointersRef = useRef(new Map());
   const overviewGestureRef = useRef(null);
-  const mobileCameraRef = useRef({
-    cameraHeight: 0,
-    cameraWidth: 0,
-    initialized: false,
-    isMobile: false,
-    needsPosition: true,
-    viewportHeight: 0,
-    viewportWidth: 0,
-    x: 0,
-    y: 0,
-  });
-
   const season = journey.seasons[seasonIndex];
   const waypoints = getSeasonWaypoints(season);
   const visibleSeasonStops = getUniqueSeasonWaypoints(season);
@@ -255,10 +242,6 @@ function JourneyExperience({ journey }) {
   useEffect(() => {
     document.title = `${journey.characterName}'s Journey | A Map of Ice and Fire`;
   }, [journey.characterName]);
-
-  useEffect(() => {
-    pausedRef.current = paused;
-  }, [paused]);
 
   const constrainOverviewView = useCallback((candidate) => {
     const scale = clamp(
@@ -554,42 +537,6 @@ function JourneyExperience({ journey }) {
 
   useLayoutEffect(() => {
     const camera = cameraRef.current;
-    if (!camera || reducedMotion || complete) return undefined;
-
-    const mobileQuery = window.matchMedia(MOBILE_CAMERA_QUERY);
-    const cameraState = mobileCameraRef.current;
-
-    const measureCamera = () => {
-      cameraState.isMobile = mobileQuery.matches;
-      cameraState.viewportWidth = window.innerWidth;
-      cameraState.viewportHeight = window.innerHeight;
-      cameraState.cameraWidth = camera.offsetWidth;
-      cameraState.cameraHeight = camera.offsetHeight;
-      cameraState.needsPosition = true;
-
-      if (!cameraState.isMobile) {
-        cameraState.initialized = false;
-        camera.style.removeProperty("--mobile-camera-scale");
-        camera.style.removeProperty("--mobile-camera-x");
-        camera.style.removeProperty("--mobile-camera-y");
-      }
-    };
-
-    measureCamera();
-    const resizeObserver = new ResizeObserver(measureCamera);
-    resizeObserver.observe(camera);
-    window.addEventListener("resize", measureCamera);
-    mobileQuery.addEventListener("change", measureCamera);
-
-    return () => {
-      resizeObserver.disconnect();
-      window.removeEventListener("resize", measureCamera);
-      mobileQuery.removeEventListener("change", measureCamera);
-    };
-  }, [complete, reducedMotion]);
-
-  useLayoutEffect(() => {
-    const camera = cameraRef.current;
     const stage = stageRef.current;
     if (!complete || !camera || !stage) return undefined;
 
@@ -663,87 +610,18 @@ function JourneyExperience({ journey }) {
     return () => window.removeEventListener("keydown", handleArrowNavigation);
   }, [complete, goToNext, goToPrevious, reducedMotion, seasonIndex]);
 
-  useEffect(() => {
-    if (!autoplayReady || reducedMotion || complete) return undefined;
-
-    const path = pathRef.current;
-    const marker = markerRef.current;
-    const camera = cameraRef.current;
-    if (!path || !marker || !camera) return undefined;
-
-    const pathLength = Math.max(path.getTotalLength(), 0.01);
-    const animationDuration = season.distance > 0
-      ? (pathLength / JOURNEY_ROUTE_SPEED) * 1000
-      : season.duration;
-    path.style.strokeDasharray = `${pathLength}`;
-    path.style.strokeDashoffset = `${pathLength}`;
-
-    let animationFrame;
-    let previousTime;
-    let elapsed = 0;
-    let cancelled = false;
-
-    const animate = (time) => {
-      if (cancelled) return;
-      if (previousTime === undefined) previousTime = time;
-      const delta = time - previousTime;
-      previousTime = time;
-      if (!pausedRef.current) elapsed += delta;
-
-      const progress = Math.min(elapsed / animationDuration, 1);
-      const point = path.getPointAtLength(pathLength * progress);
-      path.style.strokeDashoffset = `${pathLength * (1 - progress)}`;
-      marker.setAttribute("transform", `translate(${point.x} ${point.y})`);
-
-      const mobileCamera = mobileCameraRef.current;
-      if (mobileCamera.isMobile && (!pausedRef.current || mobileCamera.needsPosition)) {
-        const landscape = mobileCamera.viewportWidth > mobileCamera.viewportHeight;
-        const scale = landscape ? 1 : 1.05;
-        const scaledWidth = mobileCamera.cameraWidth * scale;
-        const scaledHeight = mobileCamera.cameraHeight * scale;
-        const pointX = (point.x / JOURNEY_MAP.width) * scaledWidth;
-        const pointY = (point.y / JOURNEY_MAP.height) * scaledHeight;
-        const minimumX = Math.min(0, mobileCamera.viewportWidth - scaledWidth);
-        const minimumY = Math.min(0, mobileCamera.viewportHeight - scaledHeight);
-        const desiredX = clamp(mobileCamera.viewportWidth * 0.5 - pointX, minimumX, 0);
-        const desiredY = clamp(mobileCamera.viewportHeight * 0.42 - pointY, minimumY, 0);
-        const easing = mobileCamera.initialized && !mobileCamera.needsPosition
-          ? 1 - Math.exp(-delta / MOBILE_CAMERA_EASING_MS)
-          : 1;
-
-        mobileCamera.x += (desiredX - mobileCamera.x) * easing;
-        mobileCamera.y += (desiredY - mobileCamera.y) * easing;
-        mobileCamera.initialized = true;
-        mobileCamera.needsPosition = false;
-
-        camera.style.setProperty("--mobile-camera-scale", scale);
-        camera.style.setProperty("--mobile-camera-x", `${mobileCamera.x}px`);
-        camera.style.setProperty("--mobile-camera-y", `${mobileCamera.y}px`);
-      }
-
-      if (elapsed >= animationDuration + SEASON_HOLD_MS) {
-        if (seasonIndex === journey.seasons.length - 1) setComplete(true);
-        else setSeasonIndex((current) => current + 1);
-        return;
-      }
-
-      animationFrame = requestAnimationFrame(animate);
-    };
-
-    animationFrame = requestAnimationFrame(animate);
-    return () => {
-      cancelled = true;
-      cancelAnimationFrame(animationFrame);
-    };
-  }, [autoplayReady, complete, journey.seasons.length, reducedMotion, run, season, seasonIndex]);
+  useJourneyMotion({
+    cameraRef, markerRef, pathRef, run, season,
+    ready: autoplayReady && !reducedMotion && !complete,
+    paused: frozen,
+    advance: goToNext,
+  });
 
   const replay = useCallback(() => {
     setPaused(false);
     setComplete(false);
     setSeasonIndex(0);
     resetOverviewView();
-    mobileCameraRef.current.initialized = false;
-    mobileCameraRef.current.needsPosition = true;
     setRun((value) => value + 1);
   }, [resetOverviewView]);
 
@@ -778,6 +656,7 @@ function JourneyExperience({ journey }) {
           "journey-stage",
           complete && "is-complete",
           reducedMotion && "is-reduced-motion",
+          frozen && "is-paused",
         )}
         aria-labelledby="journey-title"
         {...(complete ? {} : stagePointerHandlers)}
@@ -787,6 +666,7 @@ function JourneyExperience({ journey }) {
           className={cn(
             "journey-camera",
             (complete || reducedMotion) && "is-overview",
+            !complete && !reducedMotion && autoplayReady && "is-following",
             complete && "is-zoomable-overview",
           )}
           style={cameraStyle}

@@ -2318,3 +2318,33 @@ button {
 @media (prefers-reduced-motion: reduce) {
   .cinematic-header nav a, .catalog-reset, .ready-filter, .docs-pagination a, .docs-search-results > a { transition: none; }
 }
+
+/* Follow the ink in map coordinates. Completion keeps the original zoom UI. */
+.journey-camera.is-following {
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+  transition: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .journey-camera.is-following .journey-marker circle {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: marker-land 200ms steps(3);
+  }
+  .journey-stage:not(.is-complete, .pending-journey-stage) .journey-copy h1 {
+    animation: season-type 300ms steps(8) both;
+  }
+  .journey-stage.is-paused:not(.is-complete) :is(.journey-copy, .journey-copy h1, .journey-marker circle) {
+    animation: none;
+  }
+}
+@keyframes marker-land {
+  0% { transform: scale(1.1); }
+  50% { transform: scale(.98); }
+  100% { transform: scale(1); }
+}
+@keyframes season-type {
+  from { clip-path: inset(-25% 100% -25% -10%); }
+  to { clip-path: inset(-25% -10% -25% -10%); }
+}
