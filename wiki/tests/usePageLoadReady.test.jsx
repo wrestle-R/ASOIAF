@@ -72,6 +72,21 @@ describe("useCinematicLoadReady", () => {
     expect(screen.getByText("ready")).toBeInTheDocument();
   });
 
+  it("keeps the current map ready when an older decode finishes late", async () => {
+    Object.defineProperty(document, "readyState", { configurable: true, value: "complete" });
+    const { rerender } = render(<CinematicImage source="/north.webp" />);
+    const image = screen.getByRole("img");
+    let finishNorth;
+    image.decode = () => new Promise(resolve => { finishNorth = resolve; });
+    fireEvent.load(image);
+    rerender(<CinematicImage source="/vale.webp" />);
+    image.decode = () => Promise.resolve();
+    await act(async () => { fireEvent.load(image); });
+    expect(screen.getByText("ready")).toBeInTheDocument();
+    await act(async () => { finishNorth(); });
+    expect(screen.getByText("ready")).toBeInTheDocument();
+  });
+
   it("waits for a fallback image, then fails open if that fallback also errors", () => {
     Object.defineProperty(document, "readyState", {
       configurable: true,

@@ -42,7 +42,7 @@ export function useCinematicLoadReady(source, { fallbackSource } = {}) {
 
   const markImageReady = useCallback(() => {
     setImageState((current) => (
-      current.source === source && current.ready
+      current.source !== source || current.ready
         ? current
         : { ready: true, source }
     ));
