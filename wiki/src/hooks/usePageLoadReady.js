@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useDismissOpening } from "../components/brand/Opening.jsx";
 
 function pageHasLoaded() {
   return typeof document !== "undefined" && document.readyState === "complete";
@@ -95,10 +96,13 @@ export function useCinematicLoadReady(source, { fallbackSource } = {}) {
     }
   }, [decodeThenMarkReady, fallbackSource, markImageReady, source]);
 
+  const ready = pageReady && imageState.source === source && imageState.ready;
+  useDismissOpening(ready);
+
   return {
     imageRef,
     onImageError: handleImageError,
     onImageLoad: handleImageLoad,
-    ready: pageReady && imageState.source === source && imageState.ready,
+    ready,
   };
 }

@@ -1795,7 +1795,9 @@ button {
 
 /* The atlas: shared editorial rhythm for the index and its reading room. */
 .page-loading { display: grid; min-height: 100dvh; place-content: center; justify-items: center; gap: 1rem; color: var(--text); background: var(--ink); }
-.page-loading p { margin: 0; font-family: var(--display); font-size: 1.4rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .page-loading img { animation: print-seal 200ms 150ms cubic-bezier(.23,1,.32,1) both; }
+}
 .catalog-page, .docs-page { min-height: 100dvh; }
 .catalog-page .site-header, .docs-page .site-header { padding-inline: clamp(1rem, 4vw, 4rem); background: var(--site-bg); backdrop-filter: none; }
 .site-header nav a[aria-current="page"] { color: var(--site-accent); border-bottom-color: var(--site-accent); }

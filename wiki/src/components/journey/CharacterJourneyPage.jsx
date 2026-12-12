@@ -33,6 +33,7 @@ import { useCinematicViewport } from "../../hooks/useCinematicViewport.js";
 import { useMediaQuery } from "../../hooks/useMediaQuery.js";
 import { useCinematicLoadReady } from "../../hooks/usePageLoadReady.js";
 import { useReducedMotion } from "../../hooks/useReducedMotion.js";
+import { PageLoading, useDismissOpening } from "../brand/Opening.jsx";
 import { CinematicHeader } from "../brand/CinematicHeader.jsx";
 
 const MOBILE_CAMERA_QUERY = "(max-width: 880px)";
@@ -103,7 +104,8 @@ function JourneyBackLink() {
   );
 }
 
-function PendingJourneyPage({ catalogEntry, characterSlug, loadError, loading, onRetry, seriesSlug }) {
+function PendingJourneyPage({ catalogEntry, characterSlug, loadError, onRetry, seriesSlug }) {
+  useDismissOpening();
   const phone = useMediaQuery(MOBILE_CAMERA_QUERY);
   const [character, setCharacter] = useState(() => catalogEntry ? {
     name: catalogEntry.characterName,
@@ -141,14 +143,10 @@ function PendingJourneyPage({ catalogEntry, characterSlug, loadError, loading, o
   const unavailable = catalogEntry?.journeyStatus === "deferred";
   const statusCopy = unavailable
     ? "No defensible on-screen map stop is available through the final Season 3 cutoff."
-    : loading
-      ? "The verified journey data is loading before the map can begin."
-      : "This season-by-season journey is being prepared from verified appearances.";
+    : "This season-by-season journey is being prepared from verified appearances.";
   const statusLabel = unavailable
     ? "TV-canon route pending"
-    : loading
-      ? "Opening the map room…"
-      : "Journey coming soon";
+    : "Journey coming soon";
 
   useEffect(() => {
     document.title = `${name} | A Map of Ice and Fire`;
@@ -1007,13 +1005,14 @@ export function CharacterJourneyPage() {
     };
   }, [catalogEntry, characterSlug, loadAttempt, seriesSlug]);
 
+  if (loading) return <PageLoading />;
+
   if (!journey) {
     return (
       <PendingJourneyPage
         catalogEntry={catalogEntry}
         characterSlug={characterSlug}
         loadError={loadError}
-        loading={loading}
         onRetry={loadError ? () => setLoadAttempt((attempt) => attempt + 1) : undefined}
         seriesSlug={seriesSlug}
       />

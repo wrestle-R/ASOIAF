@@ -1,4 +1,5 @@
 import { lazy, Suspense } from "react";
+import { PageLoading } from "./components/brand/Opening.jsx";
 import { Navigate, Route, Routes } from "react-router-dom";
 
 const HomePage = lazy(() =>
@@ -29,14 +30,7 @@ const DocsPage = lazy(() =>
 
 export default function App() {
   return (
-    <Suspense
-      fallback={
-        <main className="page-loading" role="status">
-          <img src="/brand-mark.svg" width="48" height="48" alt="" />
-          <p>Opening A Map of Ice and Fire…</p>
-        </main>
-      }
-    >
+    <Suspense fallback={<PageLoading />}>
       <Routes>
         <Route path="/" element={<RealmTourPage />} />
         <Route path="/home" element={<HomePage />} />

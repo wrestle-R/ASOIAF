@@ -4,9 +4,11 @@ import {
   UsersIcon,
 } from "lucide-react";
 import { NavLink } from "react-router-dom";
+import { useDismissOpening } from "./Opening.jsx";
 import { BrandMark } from "./BrandMark.jsx";
 
 export function SiteHeader() {
+  useDismissOpening();
   return (
     <header className="site-header">
       <NavLink

@@ -37,9 +37,38 @@
     <meta name="twitter:image" content="https://asoiaf-rdp.vercel.app/social-card.png" />
     <meta name="twitter:image:alt" content="A Map of Ice and Fire character journeys" />
     <title>A Map of Ice and Fire</title>
+    <!-- Critical styles for the first paint, before the application bundle. -->
+    <style>
+      html, body { margin: 0; background: #101012; color-scheme: dark; }
+      #atlas-opening {
+        position: fixed; inset: 0; z-index: 100; pointer-events: none;
+        display: grid; place-content: center; justify-items: center;
+        color: #f5ecda; background: #101012; font: clamp(24px, 4vw, 38px) Georgia, serif;
+      }
+      #atlas-opening img { width: 76px; height: 76px; margin-bottom: 18px; }
+      #atlas-opening svg { width: min(75vw, 320px); margin-top: 12px; }
+      @media (prefers-reduced-motion: no-preference) {
+        #atlas-opening img { animation: print-seal 250ms cubic-bezier(.23,1,.32,1) both; }
+        #atlas-opening path { animation: trace-route 1.4s linear infinite alternate; }
+      }
+      @keyframes print-seal { from { opacity: .3; transform: scale(.92) rotate(-10deg); } }
+      @keyframes trace-route {
+        0% { clip-path: inset(0 100% 0 0); }
+        85%, 100% { clip-path: inset(0); }
+      }
+    </style>
   </head>
   <body>
     <div id="root"></div>
+    <div id="atlas-opening" role="status">
+      <img src="/brand-mark.svg" alt="" width="76" height="76" />
+      A Map of Ice and Fire
+      <svg aria-hidden="true" viewBox="0 0 320 49" fill="none" stroke="#efbc51" stroke-width="2">
+        <circle cx="10" cy="30" r="5"/><circle cx="310" cy="13" r="5"/>
+        <path stroke-linecap="round" stroke-dasharray="2 7" d="M20 29C62 23 73 3 101 13S140 48 188 32S263 7 300 13"/>
+      </svg>
+    </div>
+    <noscript><style>#atlas-opening { display: none; }</style>Enable JavaScript to explore the map.</noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
