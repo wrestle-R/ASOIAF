@@ -136,16 +136,10 @@ try {
       })
       .waitFor();
     const root = page.locator(".docs-page");
-    await page.getByRole("button", { name: "Switch to dark theme" }).click();
-    assert.equal(await root.getAttribute("data-theme"), "dark");
-    await page.reload();
-    await page.locator('.docs-page[data-theme="dark"]').waitFor();
+    assert.equal(await root.evaluate(node => getComputedStyle(node).colorScheme), "dark");
+    assert.equal(await page.getByRole("button", { name: /Switch to .* theme/ }).count(), 0);
     await page.screenshot({
       path: new URL(`docs-${viewport.width}-dark.png`, outputDir).pathname,
-    });
-    await page.getByRole("button", { name: "Switch to light theme" }).click();
-    await page.screenshot({
-      path: new URL(`docs-${viewport.width}-light.png`, outputDir).pathname,
     });
     assert.deepEqual(errors, []);
     await context.close();
@@ -154,5 +148,5 @@ try {
   await browser.close();
 }
 console.log(
-  "Archive verification passed: all guides, body search, mobile navigation, clipboard, anchors, missing articles, themes, and responsive layout.",
+  "Archive verification passed: all guides, body search, mobile navigation, clipboard, anchors, missing articles, dark mode, and responsive layout.",
 );

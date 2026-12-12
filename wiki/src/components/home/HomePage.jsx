@@ -3,7 +3,6 @@ import { ArrowRightIcon, SearchIcon, XIcon } from "lucide-react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { fetchCharacters } from "../../data/characterApi.js";
-import { useSiteTheme } from "../../hooks/useSiteTheme.js";
 import { SiteHeader } from "../brand/SiteHeader.jsx";
 import { SiteFooter } from "../brand/SiteFooter.jsx";
 import blobAssets from "../../data/blobAssets.json";
@@ -46,7 +45,6 @@ export function HomePage() {
   const [loading, setLoading] = useState(true);
   const [loadingMore, setLoadingMore] = useState(false);
   const [error, setError] = useState(null);
-  const { theme, toggleTheme } = useSiteTheme();
 
   useEffect(() => {
     document.title = "A Map of Ice and Fire";
@@ -151,14 +149,11 @@ export function HomePage() {
   }, [loadCharacters]);
 
   return (
-    <main
-      className={`catalog-page site-theme site-theme-${theme}`}
-      data-theme={theme}
-    >
+    <main className="catalog-page site-theme">
       <a className="skip-link" href="#character-catalogue">
         Skip to characters
       </a>
-      <SiteHeader theme={theme} toggleTheme={toggleTheme} />
+      <SiteHeader />
 
       <section className="catalog-index" id="character-catalogue">
         <div className="catalog-heading">

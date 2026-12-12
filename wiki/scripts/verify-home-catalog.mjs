@@ -69,22 +69,14 @@ async function assertInitialCatalogue(page, label) {
   if (realmHref !== "/") fail(label, `realm map link targets ${realmHref}`);
 }
 
-async function assertThemePersistence(page, label) {
-  const pageRoot = page.locator(".catalog-page");
-  const initialTheme = await pageRoot.getAttribute("data-theme");
-  const toggle = page.getByRole("button", { name: /Switch to .* theme/ });
-  await toggle.click();
-  const nextTheme = await pageRoot.getAttribute("data-theme");
-  if (!initialTheme || !nextTheme || initialTheme === nextTheme) {
-    fail(label, "theme did not change");
-    return;
-  }
-
-  await page.reload({ waitUntil: "networkidle" });
+async function assertDarkMode(page, label) {
+  await page.emulateMedia({ colorScheme: "light" });
+  await page.evaluate(() => localStorage.setItem("map-of-ice-and-fire-theme", "light"));
+  await page.reload({ waitUntil: "domcontentloaded" });
   await waitForCatalogue(page);
-  if (await pageRoot.getAttribute("data-theme") !== nextTheme) {
-    fail(label, "theme did not persist after reload");
-  }
+  const scheme = await page.locator(".catalog-page").evaluate(node => getComputedStyle(node).colorScheme);
+  if (scheme !== "dark") fail(label, "catalogue did not stay dark with a saved light preference");
+  if (await page.getByRole("button", { name: /Switch to .* theme/ }).count()) fail(label, "theme toggle remains");
 }
 
 async function assertFiltersAndAllCharacters(page, label) {
@@ -198,7 +190,7 @@ try {
     const page = await context.newPage();
     const reportErrors = collectBrowserErrors(page, "catalog-desktop");
     await assertInitialCatalogue(page, "catalog-desktop");
-    await assertThemePersistence(page, "catalog-desktop");
+    await assertDarkMode(page, "catalog-desktop");
     await assertFiltersAndAllCharacters(page, "catalog-desktop");
     await page.screenshot({
       path: new URL("catalog-desktop-all-characters.png", outputDir).pathname,
@@ -221,7 +213,7 @@ try {
     const reportErrors = collectBrowserErrors(page, "catalog-phone");
     await assertInitialCatalogue(page, "catalog-phone");
     await assertPhoneGrid(page, "catalog-phone");
-    await assertThemePersistence(page, "catalog-phone");
+    await assertDarkMode(page, "catalog-phone");
     await page.screenshot({
       path: new URL("catalog-phone.png", outputDir).pathname,
       fullPage: true,
@@ -237,5 +229,5 @@ if (failures.length) {
   console.error(`Character catalogue verification failed:\n${failures.join("\n")}`);
   process.exitCode = 1;
 } else {
-  console.log("Character catalogue verification passed: 203 routes, filters, themes, card destinations, and responsive layout.");
+  console.log("Character catalogue verification passed: 203 routes, filters, dark mode, card destinations, and responsive layout.");
 }

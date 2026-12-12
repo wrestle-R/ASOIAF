@@ -12,7 +12,6 @@ import { Link, useLocation, useParams } from "react-router-dom";
 import { Button } from "../ui/button.jsx";
 import { SiteHeader } from "../brand/SiteHeader.jsx";
 import { SiteFooter } from "../brand/SiteFooter.jsx";
-import { useSiteTheme } from "../../hooks/useSiteTheme.js";
 import { useMediaQuery } from "../../hooks/useMediaQuery.js";
 import { DOC_ARTICLES, DOC_GROUPS, searchArticles } from "../../data/docs.js";
 
@@ -113,7 +112,6 @@ export function DocsPage() {
     (candidate) => candidate.slug === articleSlug,
   );
   const article = DOC_ARTICLES[articleIndex];
-  const { theme, toggleTheme } = useSiteTheme();
   const mobile = useMediaQuery("(max-width: 850px)");
   const [menuOpen, setMenuOpen] = useState(false);
   const [query, setQuery] = useState("");
@@ -163,14 +161,11 @@ export function DocsPage() {
   }, []);
 
   return (
-    <div
-      className={`docs-page site-theme site-theme-${theme}`}
-      data-theme={theme}
-    >
+    <div className="docs-page site-theme">
       <a className="skip-link" href="#archive-article">
         Skip to article
       </a>
-      <SiteHeader theme={theme} toggleTheme={toggleTheme} />
+      <SiteHeader />
       <section className="docs-masthead" aria-label="The archives introduction">
         <div><p className="eyebrow">Notes from the map room</p><h2>The archives.</h2></div>
         <p>A companion to the known world.<br />Find your bearings, read the routes, and explore further.</p>

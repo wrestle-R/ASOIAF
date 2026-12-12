@@ -53,13 +53,13 @@ npm run verify:journeys
 ```
 
 The archive check covers all articles, body search, keyboard access, mobile
-navigation, clipboard commands, deep links, missing articles, and both themes at
+navigation, clipboard commands, deep links, missing articles, and dark mode at
 1440px, 390px, and 320px widths. Screenshots are local ignored artifacts.
 
 ## Interface and performance
 
 The character index and archives share Newsreader headings, Geist body text,
-parchment/charcoal themes, restrained brass accents, and fine rules. The site name
+a charcoal background, gold accents and fine rules. The site name
 is **A Map of Ice and Fire** throughout the interface and sharing metadata.
 
 The catalogue includes featured journeys, responsive series filters, filter reset,

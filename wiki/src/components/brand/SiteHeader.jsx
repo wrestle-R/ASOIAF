@@ -1,15 +1,12 @@
 import {
   BookOpenIcon,
   MapIcon,
-  MoonIcon,
-  SunIcon,
   UsersIcon,
 } from "lucide-react";
 import { NavLink } from "react-router-dom";
-import { Button } from "../ui/button.jsx";
 import { BrandMark } from "./BrandMark.jsx";
 
-export function SiteHeader({ theme, toggleTheme }) {
+export function SiteHeader() {
   return (
     <header className="site-header">
       <NavLink
@@ -36,20 +33,6 @@ export function SiteHeader({ theme, toggleTheme }) {
           <BookOpenIcon aria-hidden="true" />
           <span>The archives</span>
         </NavLink>
-        <Button
-          type="button"
-          variant="ghost"
-          className="site-theme-toggle"
-          onClick={toggleTheme}
-          aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
-        >
-          {theme === "dark" ? (
-            <SunIcon data-icon="inline-start" aria-hidden="true" />
-          ) : (
-            <MoonIcon data-icon="inline-start" aria-hidden="true" />
-          )}
-          <span>{theme === "dark" ? "Light" : "Dark"}</span>
-        </Button>
       </nav>
     </header>
   );

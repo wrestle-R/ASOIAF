@@ -24,11 +24,21 @@
   max-width: 38vw;
   padding: clamp(27px, 2.4vw, 48px) clamp(26px, 2.5vw, 50px) clamp(22px, 2vw, 38px);
   z-index: 4;
-  background: var(--sheet) center / 100% 100% no-repeat;
+  isolation: isolate;
   filter: drop-shadow(3px 7px 7px #08070363);
   rotate: -1.6deg;
-  color: var(--story-ink);
+  color: var(--story-paper);
   text-shadow: none;
+  pointer-events: none;
+}
+.story-note::after, .realm-controls::before, .journey-controls::before, .journey-zoom-controls::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  mask: var(--sheet) center / 100% 100% no-repeat;
+  background: var(--sheet) center / 100% 100% #2b2a2e;
+  background-blend-mode: multiply;
   pointer-events: none;
 }
 .story-note.note-below { top: auto; bottom: max(18vh, 118px); }
@@ -48,7 +58,7 @@
   transform: translateY(-50%) rotate(3deg);
   background: var(--paint) center / 100% 100% no-repeat;
   font: clamp(14px, 1.18vw, 24px)/1.1 var(--story-type);
-  color: inherit;
+  color: var(--story-ink);
   text-transform: uppercase;
   letter-spacing: .045em;
   white-space: nowrap;
@@ -143,7 +153,8 @@
 .journey-stage .journey-zoom-controls {
   bottom: var(--page-foot);
   right: var(--page-edge);
-  background: var(--sheet) center / 100% 100%;
+  isolation: isolate;
+  background: transparent;
   border: none;
   border-radius: 0;
   box-shadow: none;
@@ -155,7 +166,7 @@
 .journey-stage .journey-zoom-controls { bottom: auto; padding: 7px; }
 .realm-controls :is(.realm-step-control, .realm-control), .journey-stage .journey-controls .journey-control,
 .journey-stage .journey-zoom-control, .cinematic-header .journey-back-control {
-  color: var(--story-ink);
+  color: var(--story-paper);
   background: transparent;
   border: none;
   font: 15px/1 var(--story-type);
@@ -167,6 +178,7 @@
 }
 .cinematic-header .journey-back-control { color: var(--story-paper); }
 .realm-controls .realm-control:not(:first-child), .journey-controls button.journey-control:not(.journey-step-control) {
+  color: var(--story-ink);
   background: var(--paint) center / 100% 90% no-repeat;
   min-width: 120px;
 }
@@ -212,7 +224,7 @@
 .realm-progress i { display: none; transform-origin: left; z-index: 1; }
 .realm-progress .is-current i { display: block; }
 :is(.realm-stage,.journey-stage) :focus-visible { outline: 2px solid var(--story-gold); outline-offset: 3px; }
-:is(.realm-controls,.journey-controls,.journey-zoom-controls) :focus-visible { outline: 2px solid var(--story-ink); outline-offset: -3px; }
+:is(.realm-controls,.journey-controls,.journey-zoom-controls) :focus-visible { outline: 2px solid var(--story-paper); outline-offset: -3px; }
 
 /* The original route, drawn in the colour of the marginalia. */
 .journey-stage .story-note::before { display: none; }
@@ -223,7 +235,7 @@
   background: none;
   border: none;
   padding: 0;
-  color: var(--story-ink);
+  color: var(--story-paper);
   font: 14px/1.45 var(--story-type);
 }
 .story-note li:not(:last-child)::after { content: " →"; }
@@ -291,6 +303,6 @@
 .realm-stage:not(.is-complete) .realm-map-toning { background: transparent; }
 .realm-stage:not(.is-complete) .realm-map-image { filter: saturate(.93) contrast(1.06) brightness(.93); }
 .realm-stage .realm-vignette {
-  background: linear-gradient(#071011bc, transparent 20%, transparent 72%, #060d10cc),
-    radial-gradient(ellipse at center, transparent 47%, #10121148);
+  background: linear-gradient(#0c0b0fbc, transparent 20%, transparent 72%, #09090bcc),
+    radial-gradient(ellipse at center, transparent 47%, #0d0c1048);
 }
