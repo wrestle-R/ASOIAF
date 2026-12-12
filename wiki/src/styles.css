@@ -1549,14 +1549,37 @@ button {
   background: var(--site-surface);
 }
 
-.character-card figure > img {
+.portrait {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--site-surface);
+}
+
+.portrait::before {
+  content: attr(data-initial);
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--site-accent);
+  font: 3.5rem "Newsreader Variable", Georgia, serif;
+}
+
+.portrait img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  opacity: 0;
   filter: saturate(0.82) contrast(1.02);
-  transition: transform 180ms var(--ease-out);
+  transition: opacity 150ms ease, transform 180ms var(--ease-out);
 }
 
+.portrait img.is-ready { opacity: 1; }
+.catalog-featured-character .portrait { height: auto; aspect-ratio: 4 / 4.5; }
 
 .character-card figcaption {
   position: absolute;
@@ -1572,13 +1595,6 @@ button {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   backdrop-filter: blur(8px);
-}
-
-.character-monogram {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
 }
 
 .journey-status {
@@ -1607,12 +1623,6 @@ button {
   border-color: rgba(214, 173, 89, 0.42);
   background: rgba(45, 30, 17, 0.86);
   color: #f1d69d;
-}
-
-.character-monogram {
-  color: var(--site-accent);
-  font-family: "Newsreader Variable", Georgia, serif;
-  font-size: 4.5rem;
 }
 
 .character-card-copy {
@@ -1788,12 +1798,12 @@ button {
   .realm-progress span,
   .catalog-page,
   .character-card > a,
-  .character-card figure > img {
+  .portrait img {
     transition: none;
   }
 
   .character-card > a:hover,
-  .character-card a:hover figure > img {
+  .character-card a:hover .portrait img {
     transform: none;
   }
 }
@@ -1823,7 +1833,6 @@ button {
 .catalog-featured-portraits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; }
 .catalog-featured-character { display: block; min-width: 0; color: var(--site-text); text-decoration: none; }
 .catalog-featured-character:nth-child(2) { margin-top: 1.2rem; }
-.catalog-featured-character img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 4.5; object-fit: cover; border: 4px solid var(--site-bg); outline: 1px solid var(--site-border); border-radius: 6rem 6rem 0.2rem 0.2rem; filter: saturate(0.7); transition: transform 200ms var(--ease-out); }
 .catalog-featured-character > span { display: flex; justify-content: space-between; align-items: center; gap: 0.2rem; margin-top: 0.7rem; font-family: "Newsreader Variable", Georgia, serif; font-size: 1.1rem; }
 .catalog-featured-character svg { width: 0.85rem; height: 0.85rem; color: var(--site-accent); }
 .catalog-featured-character small { color: var(--site-muted); font-size: 0.62rem; }
@@ -2004,7 +2013,7 @@ button {
   .docs-pagination a:last-child { text-align: left; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .atlas-text-link, .character-card > a, .character-card figure > img, .catalog-featured-character img, .character-portrait-action, .character-card-copy { transition: none; }
+  .atlas-text-link, .character-card > a, .portrait img, .character-portrait-action, .character-card-copy { transition: none; }
   .catalog-featured-character:hover img, .character-card a:hover .character-portrait-action { transform: none; }
 }
 

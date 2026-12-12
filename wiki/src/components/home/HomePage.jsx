@@ -6,6 +6,7 @@ import { fetchCharacters } from "../../data/characterApi.js";
 import { SiteHeader } from "../brand/SiteHeader.jsx";
 import { SiteFooter } from "../brand/SiteFooter.jsx";
 import blobAssets from "../../data/blobAssets.json";
+import { Portrait } from "./Portrait.jsx";
 import { CharacterCard } from "./CharacterCard.jsx";
 
 const PAGE_SIZE = 30;
@@ -62,7 +63,7 @@ export function HomePage() {
         },
         { replace: true },
       );
-    }, 280);
+    }, 150);
     return () => window.clearTimeout(timer);
   }, [searchInput, search, setSearchParams]);
 
@@ -163,6 +164,7 @@ export function HomePage() {
             alt=""
             aria-hidden="true"
             loading="lazy"
+            fetchPriority="low"
             decoding="async"
             width="1484"
             height="1060"
@@ -197,14 +199,11 @@ export function HomePage() {
                   className="catalog-featured-character"
                   aria-label={`Explore ${character.name}'s journey`}
                 >
-                  <img
+                  <Portrait
                     src={
                       blobAssets.characters[`game-of-thrones/${character.slug}`].url
                     }
-                    width="200"
-                    height="240"
-                    alt=""
-                    decoding="async"
+                    name={character.name}
                   />
                   <span>
                     {character.name} <ArrowRightIcon aria-hidden="true" />
@@ -327,7 +326,7 @@ export function HomePage() {
               Try again
             </Button>
           </div>
-        ) : loading ? (
+        ) : loading && !characters.length ? (
           <div
             className="catalog-loading"
             role="status"
@@ -340,7 +339,7 @@ export function HomePage() {
           </div>
         ) : characters.length ? (
           <>
-            <div className="character-grid">
+            <div className="character-grid" aria-busy={loading} inert={loading}>
               {characters.map((character, index) => (
                 <CharacterCard
                   key={`${character.seriesSlug}-${character.characterSlug}`}
@@ -364,7 +363,7 @@ export function HomePage() {
                   type="button"
                   variant="outline"
                   className="load-more"
-                  disabled={loadingMore}
+                  disabled={loading || loadingMore}
                   onClick={() =>
                     loadCharacters({ append: true, offset: characters.length })
                   }

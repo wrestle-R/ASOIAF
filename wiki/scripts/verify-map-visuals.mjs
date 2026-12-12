@@ -225,8 +225,12 @@ async function verifyAutoplayLoadGate() {
       failures.push(`${label}: autoplay advanced before the full page and critical map loaded`);
     }
 
+    if (!await page.locator("#atlas-opening").isVisible()) {
+      failures.push(`${label}: the opening disappeared while the map was still loading`);
+    }
     releaseMap();
     await page.waitForLoadState("load");
+    await page.locator("#atlas-opening").waitFor({ state: "detached", timeout: 2_000 });
     await page.waitForFunction(() => {
       const image = document.querySelector(".realm-map-image");
       return image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0;

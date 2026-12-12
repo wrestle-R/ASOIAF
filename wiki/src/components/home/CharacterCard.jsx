@@ -1,11 +1,10 @@
-import { useState } from "react";
+import { memo } from "react";
 import { Link } from "react-router-dom";
+import { Portrait } from "./Portrait.jsx";
 
-export function CharacterCard({ character, index }) {
-  const [imageFailed, setImageFailed] = useState(false);
+export const CharacterCard = memo(function CharacterCard({ character, index }) {
   const available = character.journeyStatus === "published";
   const deferred = character.journeyStatus === "deferred";
-  const showImage = character.portrait?.url && !imageFailed;
   const actionLabel = available
     ? `Open ${character.name}'s season journey`
     : deferred
@@ -20,21 +19,7 @@ export function CharacterCard({ character, index }) {
     >
       <Link to={character.journeyUrl} aria-label={actionLabel}>
         <figure>
-          {showImage ? (
-            <img
-              src={character.portrait.url}
-              alt=""
-              loading={index < 4 ? "eager" : "lazy"}
-              decoding="async"
-              width={character.portrait.width || 800}
-              height={character.portrait.height || 1000}
-              onError={() => setImageFailed(true)}
-            />
-          ) : (
-            <span className="character-monogram" aria-hidden="true">
-              {character.name.charAt(0)}
-            </span>
-          )}
+          <Portrait src={character.portrait?.url} name={character.name} />
           <span className="character-portrait-action" aria-hidden="true">
             ↗
           </span>
@@ -66,4 +51,4 @@ export function CharacterCard({ character, index }) {
       </Link>
     </article>
   );
-}
+});

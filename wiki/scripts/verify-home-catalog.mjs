@@ -12,8 +12,7 @@ function fail(label, message) {
 }
 
 async function waitForCatalogue(page) {
-  await page.locator(".character-grid").waitFor({ timeout: 10_000 });
-  await page.locator(".catalog-loading").waitFor({ state: "detached" }).catch(() => {});
+  await page.locator('.character-grid[aria-busy="false"]').waitFor({ timeout: 10_000 });
 }
 
 async function runAfterCharacterRequest(page, action) {
@@ -51,6 +50,21 @@ async function assertInitialCatalogue(page, label) {
   if (await page.locator('[data-journey-status="published"]').count() !== 30) {
     fail(label, "published journeys are not presented first");
   }
+
+  const portraits = page.locator(".character-grid .portrait img");
+  await portraits.first().scrollIntoViewIfNeeded();
+  await page.locator(".character-grid .portrait img.is-ready").first().waitFor({ timeout: 10_000 });
+  if (await portraits.last().getAttribute("src")) fail(label, "last row loaded before scrolling");
+  if (page.viewportSize().width <= 720 && await page.locator(".catalog-featured img[src]").count()) {
+    fail(label, "hidden featured portraits loaded on mobile");
+  }
+  await portraits.last().scrollIntoViewIfNeeded();
+  await page.waitForFunction(() => {
+    const images = document.querySelectorAll(".character-grid .portrait img");
+    const last = images[images.length - 1];
+    return last?.naturalWidth > 0 && last.classList.contains("is-ready");
+  }, null, { timeout: 30_000 });
+  await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
 
   const initialHrefs = await page.locator(".character-card > a").evaluateAll((links) => (
     links.map((link) => link.getAttribute("href"))
