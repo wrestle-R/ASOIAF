@@ -154,8 +154,8 @@ export function getRealmCameraFrame({ viewportWidth, viewportHeight, map, camera
   const mapHeight = mapWidth / aspectRatio;
   const mapLeft = (viewportWidth - mapWidth) / 2;
   const mapTop = (viewportHeight - mapHeight) / 2;
-  const focusX = phone ? 0.5 : 0.64;
-  const focusY = phone ? 0.42 : 0.5;
+  const focusX = phone ? 0.5 : 0.49;
+  const focusY = phone ? 0.46 : 0.56;
   const scale = Math.max(
     camera.scale,
     viewportWidth / mapWidth * 1.01,
@@ -168,8 +168,11 @@ export function getRealmCameraFrame({ viewportWidth, viewportHeight, map, camera
   const scaledHeight = mapHeight * scale;
   const desiredOriginX = viewportWidth * focusX - pointX * scale;
   const desiredOriginY = viewportHeight * focusY - pointY * scale;
-  const originX = Math.min(0, Math.max(viewportWidth - scaledWidth, desiredOriginX));
-  const originY = Math.min(0, Math.max(viewportHeight - scaledHeight, desiredOriginY));
+  // CSS layout rounds the plate before scaling it. Keep a subpixel margin
+  // when a flight lands at a coast, including on landscape phones.
+  const margin = 0.25;
+  const originX = Math.min(-margin, Math.max(viewportWidth - scaledWidth + margin, desiredOriginX));
+  const originY = Math.min(-margin, Math.max(viewportHeight - scaledHeight + margin, desiredOriginY));
 
   return Object.freeze({
     width: mapWidth,
