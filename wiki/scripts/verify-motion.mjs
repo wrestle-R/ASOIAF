@@ -1,0 +1,106 @@
+// Run with the app started, e.g. VERIFY_BASE_URL=http://127.0.0.1:5173 node scripts/verify-motion.mjs
+import assert from "node:assert/strict";
+import { chromium } from "playwright";
+import assets from "../src/data/blobAssets.json" with { type: "json" };
+
+const baseURL = process.env.VERIFY_BASE_URL || "http://127.0.0.1:5173";
+const browser = await chromium.launch();
+const page = await browser.newPage({ baseURL, viewport: { width: 1200, height: 800 } });
+const errors = [];
+page.on("pageerror", error => errors.push(error.message));
+const next = () => page.keyboard.press("ArrowRight");
+const pause = () => page.keyboard.press("Space");
+const opacity = selector => page.locator(selector).evaluate(node => getComputedStyle(node).opacity);
+const scale = () => page.locator(".realm-map-frame").evaluate(node =>
+  new DOMMatrixReadOnly(getComputedStyle(node).transform).a);
+const distance = () => page.locator(".journey-route-reveal").evaluate(node => node.style.strokeDashoffset);
+
+async function realms() {
+  let release;
+  const blocked = new Promise(resolve => { release = resolve; });
+  await page.route(assets.maps.world.url, async route => {
+    await blocked;
+    await route.continue();
+  });
+  await page.goto("/", { waitUntil: "domcontentloaded" });
+  await page.locator(".realm-stage.is-loading").waitFor();
+  assert.equal(await opacity(".realm-copy"), "0", "incoming titles must wait for the map");
+  assert.equal(await opacity(".realm-spotlight"), "0", "incoming sigil must wait for the map");
+  release();
+  await page.locator(".realm-stage:not(.is-loading)").waitFor();
+  const shading = () => page.locator(".pencil-pass").evaluate(node => parseFloat(getComputedStyle(node).strokeDashoffset));
+  await page.waitForTimeout(780);
+  const partial = await shading();
+  assert.ok(partial > 0 && partial < 1, "pencil should draw gradually");
+  await pause();
+  await page.waitForTimeout(100);
+  const stopped = await shading();
+  await page.waitForTimeout(220);
+  assert.equal(await shading(), stopped, "shading continued during pause");
+  await pause();
+  await page.waitForTimeout(1000);
+  assert.equal(await shading(), 0, "pencil did not finish the region");
+  await next();
+  await page.waitForTimeout(320);
+  const interrupted = await scale();
+  await next();
+  await page.getByRole("heading", { name: "The Riverlands" }).waitFor();
+  assert.ok(Math.abs(await scale() - interrupted) < .08, "interrupted camera jumped to a future position");
+  await page.locator(".realm-stage:not(.is-loading)").waitFor();
+  await page.waitForTimeout(290);
+  await pause();
+  await page.waitForTimeout(100);
+  const held = await scale();
+  await page.waitForTimeout(350);
+  assert.equal(await scale(), held, "flight continued during pause");
+  await pause();
+  await page.waitForTimeout(900);
+  assert.ok(Math.abs(await scale() - 2.28) < .001, "camera did not reach Riverlands");
+}
+
+async function journey() {
+  await page.goto("/journeys/game-of-thrones/arya-stark");
+  await page.locator(".journey-camera.is-following").waitFor();
+  await page.waitForTimeout(450);
+  await pause();
+  await page.getByRole("button", { name: "Continue" }).waitFor();
+  const held = await distance();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.waitForTimeout(200);
+  assert.equal(await distance(), held, "phone breakpoint reset route progress");
+  await page.setViewportSize({ width: 1200, height: 800 });
+  await pause();
+  const jump = await page.evaluate(() => new Promise(resolve => {
+    const title = document.querySelector(".journey-kicker").textContent;
+    let last;
+    function sample() {
+      const { x, y } = document.querySelector(".journey-marker").getBoundingClientRect();
+      if (document.querySelector(".journey-kicker").textContent !== title) {
+        resolve(Math.hypot(x - last.x, y - last.y));
+        return;
+      }
+      last = { x, y };
+      requestAnimationFrame(sample);
+    }
+    sample();
+    setTimeout(() => resolve(Infinity), 8000);
+  }));
+  assert.ok(jump < 10, `season transition displaced marker by ${jump}px`);
+  await pause();
+  await next();
+  await page.getByText("Season 3 of 8", { exact: true }).waitFor();
+  assert.equal(await opacity(".journey-copy"), "1", "paused navigation hid the chapter");
+  for (let i = 3; i <= 8; i++) await next();
+  await page.locator(".journey-complete-copy").waitFor();
+  await page.waitForTimeout(1650);
+  assert.equal(await opacity(".journey-copy"), "1", "paused completion hid the summary");
+}
+
+try {
+  await realms();
+  await journey();
+  assert.deepEqual(errors, []);
+  console.log("Motion checks passed for loading, interruptions, pause, resize, season continuity and completion.");
+} finally {
+  await browser.close();
+}
