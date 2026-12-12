@@ -1,22 +1,17 @@
 import { useEffect, useRef, useState } from "react";
-import { Volume2Icon, VolumeXIcon } from "lucide-react";
+import { Music2Icon, Volume2Icon, VolumeXIcon } from "lucide-react";
 import { playGuitarTheme } from "../../audio/guitarTheme.js";
-
-const preference = "atlas-music-muted";
 
 export function ThemeMusic() {
   const toggle = useRef(null);
   const button = useRef(null);
-  const [playing, setPlaying] = useState(false);
-  const [available, setAvailable] = useState(true);
+  const [status, setStatus] = useState("waiting");
 
   useEffect(() => {
     let audio;
     let started = false;
+    // Mute only applies to this visit. A fresh map always requests music.
     let muted = false;
-    try {
-      muted = localStorage.getItem(preference) === "true";
-    } catch { /* Storage is optional. */ }
 
     function sync() {
       const running = audio.state === "running";
@@ -24,7 +19,7 @@ export function ThemeMusic() {
         started = true;
         playGuitarTheme(audio);
       }
-      setPlaying(running);
+      setStatus(muted ? "muted" : running ? "playing" : "waiting");
     }
 
     function update() {
@@ -36,7 +31,7 @@ export function ThemeMusic() {
         try {
           audio = new AudioContext();
         } catch {
-          setAvailable(false);
+          setStatus("unavailable");
           return;
         }
         audio.onstatechange = sync;
@@ -56,9 +51,6 @@ export function ThemeMusic() {
 
     toggle.current = () => {
       muted = audio?.state === "running";
-      try {
-        localStorage.setItem(preference, String(muted));
-      } catch { /* Keep the choice for this visit. */ }
       update();
     };
     update();
@@ -76,12 +68,13 @@ export function ThemeMusic() {
     };
   }, []);
 
-  if (!available) return null;
-  const label = playing ? "Mute Game of Thrones guitar theme" : "Play Game of Thrones guitar theme";
+  if (status === "unavailable") return null;
+  const Icon = status === "playing" ? Volume2Icon : status === "muted" ? VolumeXIcon : Music2Icon;
+  const label = status === "playing" ? "Mute Game of Thrones guitar theme" : "Play Game of Thrones guitar theme";
   return (
     <button type="button" ref={button} className="theme-music"
       title={label} aria-label={label} onClick={() => toggle.current?.()}>
-      {playing ? <Volume2Icon aria-hidden="true" /> : <VolumeXIcon aria-hidden="true" />}
+      <Icon aria-hidden="true" />
       <span>Music</span>
     </button>
   );

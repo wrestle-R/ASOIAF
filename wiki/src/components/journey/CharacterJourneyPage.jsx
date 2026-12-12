@@ -819,7 +819,7 @@ function JourneyExperience({ journey }) {
           {complete ? (
             <Button type="button" variant="outline" size="lg" className="journey-control" onClick={replay}>
               <RotateCcwIcon data-icon="inline-start" aria-hidden="true" />
-              Replay
+              <span>Replay</span>
             </Button>
           ) : (
             <>
@@ -845,7 +845,7 @@ function JourneyExperience({ journey }) {
                 {paused
                   ? <PlayIcon data-icon="inline-start" aria-hidden="true" />
                   : <PauseIcon data-icon="inline-start" aria-hidden="true" />}
-                {reducedMotion ? "Route shown" : paused ? "Continue" : "Pause"}
+                <span>{reducedMotion ? "Route shown" : paused ? "Continue" : "Pause"}</span>
               </Button>
               <Button
                 type="button"

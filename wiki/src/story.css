@@ -128,7 +128,7 @@
   padding-inline: var(--page-edge);
   padding-top: max(2.7vh, 16px, env(safe-area-inset-top));
 }
-.site-header .site-brand strong, .cinematic-header .cinematic-brand strong, .cinematic-header .cinematic-emblem > span { font: 470 22px/1 var(--display); }
+.site-header .site-brand strong, .cinematic-header .cinematic-brand strong { font: 470 22px/1 var(--display); }
 :is(.site-header, .cinematic-header) .atlas-nav a {
   font: 14px/1 var(--story-type);
   color: var(--story-paper);
@@ -144,10 +144,16 @@
 :is(.site-header, .cinematic-header) .atlas-nav a:is([aria-current="page"],:hover)::before {
   content: "";
   position: absolute;
-  inset: 9% 0;
+  inset: 7% 0 11%;
   background: var(--paint) center / 100% 100% no-repeat;
   z-index: -1;
-  rotate: -2deg;
+  rotate: -.75deg;
+}
+/* Special Elite's printed capitals sit above the centre of its line box.
+   Move just the lettering, keeping the icons and tap areas centred. */
+:is(.atlas-nav, .realm-controls, .journey-controls, .journey-back-control) span {
+  position: relative;
+  top: .12em;
 }
 .realm-stage .realm-controls, .journey-stage .journey-controls,
 .journey-stage .journey-zoom-controls {
@@ -179,14 +185,15 @@
 .cinematic-header .journey-back-control { color: var(--story-paper); }
 .realm-controls .realm-control:not(:first-child), .journey-controls button.journey-control:not(.journey-step-control) {
   color: var(--story-ink);
-  background: var(--paint) center / 100% 90% no-repeat;
+  background: var(--paint) center calc(50% - 1px) / 100% 90% no-repeat;
   min-width: 120px;
 }
 :is(.realm-stage,.journey-stage) :is(.realm-controls,.journey-controls,.journey-zoom-controls) > :hover:not(:disabled) {
   color: var(--story-ink);
-  background: var(--paint) center / 100% 96% no-repeat;
+  background: var(--paint) center calc(50% - 1px) / 100% 90% no-repeat;
 }
-.realm-controls svg, .journey-controls svg { width: 20px; height: 20px; }
+.realm-controls .realm-control svg, .journey-controls .journey-control svg { width: 16px; height: 16px; }
+.realm-controls-complete .realm-control:first-child { min-width: 0; }
 .realm-progress {
   position: absolute;
   display: flex;
@@ -292,7 +299,7 @@
 }
 @media (max-width: 360px) {
   .story-note, .journey-stage .story-note { max-width: calc(100vw - 40px); padding: 14px 18px 12px; }
-  .realm-controls-complete .realm-control { font-size: 12px; padding-inline: 6px; }
+  .realm-controls-complete .realm-control { font-size: 12px; padding-inline: 10px; }
 }
 
 /* Blend the pencil pigment into the print so rivers, labels and relief
@@ -520,6 +527,4 @@
 .theme-music:is(:hover, :focus-visible) { color: var(--story-gold); }
 @media (max-width: 880px) {
   .theme-music span { display: none; }
-  .realm-stage .cinematic-header { grid-template-columns: 1fr auto; }
-  .realm-stage .cinematic-header nav { grid-column: 2; }
 }

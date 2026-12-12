@@ -231,14 +231,14 @@ export function RealmTourPage() {
                 onClick={replay}
               >
                 <RotateCcwIcon data-icon="inline-start" aria-hidden="true" />
-                Replay
+                <span>Replay</span>
               </Button>
               <Link
                 to="/home"
                 className={buttonVariants({ size: "lg", className: "realm-control" })}
               >
                 <UsersIcon data-icon="inline-start" aria-hidden="true" />
-                Explore Characters
+                <span>Explore Characters</span>
               </Link>
             </>
           ) : (
@@ -264,7 +264,7 @@ export function RealmTourPage() {
                 {paused
                   ? <PlayIcon data-icon="inline-start" aria-hidden="true" />
                   : <PauseIcon data-icon="inline-start" aria-hidden="true" />}
-                {paused ? "Continue" : "Pause"}
+                <span>{paused ? "Continue" : "Pause"}</span>
               </Button>
               <Button
                 type="button"

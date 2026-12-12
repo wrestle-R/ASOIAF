@@ -79,6 +79,9 @@ async function realms() {
 async function journey() {
   await page.goto("/journeys/game-of-thrones/arya-stark");
   await page.locator(".journey-camera.is-following").waitFor();
+  assert.equal(await page.locator("header .brand-mark").count(), 0, "journey header still shows the raven");
+  assert.equal(await page.getByRole("link", { name: "Back to Home" }).getAttribute("href"), "/home");
+  assert.equal(await page.getByRole("link", { name: "Realm map" }).getAttribute("href"), "/");
   await page.waitForTimeout(450);
   await pause();
   await page.getByRole("button", { name: "Continue" }).waitFor();
@@ -142,13 +145,15 @@ async function music() {
   await mute.click();
   await play.waitFor();
   await page.waitForFunction(() => window.meter.context.state === "suspended");
-  await page.reload();
-  await page.locator(".realm-stage:not(.is-loading)").waitFor();
   await next();
   await page.getByRole("heading", { name: "The Vale" }).waitFor();
-  assert.equal(await page.evaluate(() => Boolean(window.meter)), false, "navigation overrode mute");
-  await play.click();
+  assert.equal(await page.evaluate(() => window.meter.context.state), "suspended", "navigation overrode mute");
+  await page.evaluate(() => localStorage.setItem("atlas-music-muted", "true"));
+  await page.reload();
+  await page.locator(".realm-stage:not(.is-loading)").waitFor();
+  await page.mouse.click(600, 400);
   await mute.waitFor();
+  await page.waitForFunction(() => window.meter?.context.state === "running");
   await page.getByRole("link", { name: "Characters", exact: true }).click();
   await page.waitForFunction(() => window.meter.context.state === "closed");
 }
