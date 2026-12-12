@@ -67,7 +67,7 @@ and a progress indicator for loaded characters. Cinematic map screens share a
 persistent masthead and explicit previous/next controls alongside keyboard and
 touch navigation. The archives use numbered guides and section outlines.
 
-The compass emblem combines a frost branch and a flame. Its SVG source lives in
+The raven emblem appears in the header, tab icon and sharing card. Its source lives in
 `public/brand-mark.svg`. Run `npm run build:brand` to regenerate the favicon, app
 icons, and social card using the installed Playwright Chromium browser. Brand
 assets are committed, so production builds do not need a browser.
