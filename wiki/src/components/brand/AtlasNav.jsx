@@ -1,4 +1,4 @@
-import { BookOpenIcon, MapIcon, UsersIcon } from "lucide-react";
+import { MapIcon, UsersIcon } from "lucide-react";
 import { NavLink } from "react-router-dom";
 
 export function AtlasNav({ hasCharacterLink = true }) {
@@ -12,9 +12,6 @@ export function AtlasNav({ hasCharacterLink = true }) {
           <UsersIcon aria-hidden="true" /><span>Characters</span>
         </NavLink>
       )}
-      <NavLink to="/docs" aria-label="The archives">
-        <BookOpenIcon aria-hidden="true" /><span>The archives</span>
-      </NavLink>
     </nav>
   );
 }

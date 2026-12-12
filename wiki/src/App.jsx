@@ -22,11 +22,6 @@ const RealmTourPage = lazy(() =>
     default: module.RealmTourPage,
   })),
 );
-const DocsPage = lazy(() =>
-  import("./components/docs/DocsPage.jsx").then((module) => ({
-    default: module.DocsPage,
-  })),
-);
 
 export default function App() {
   return (
@@ -34,8 +29,6 @@ export default function App() {
       <Routes>
         <Route path="/" element={<RealmTourPage />} />
         <Route path="/home" element={<HomePage />} />
-        <Route path="/docs" element={<DocsPage />} />
-        <Route path="/docs/:articleSlug" element={<DocsPage />} />
         <Route
           path="/journeys/:seriesSlug/:characterSlug"
           element={<CharacterJourneyPage />}

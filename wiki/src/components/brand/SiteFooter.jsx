@@ -6,7 +6,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <Link className="footer-brand" to="/home"><BrandMark /><span>A Map of Ice and Fire</span></Link>
       <p>Westeros &amp; Essos</p>
-      <Link to="/docs">A guide to the known world ↗</Link>
+      <Link to="/">Explore the realm map ↗</Link>
     </footer>
   );
 }
