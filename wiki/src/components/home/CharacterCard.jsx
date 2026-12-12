@@ -16,7 +16,7 @@ export function CharacterCard({ character, index }) {
     <article
       className="character-card"
       data-journey-status={character.journeyStatus}
-      style={{ "--entry-delay": `${Math.min(index, 12) * 45}ms` }}
+      style={{ "--entry-delay": `${(index < 4 ? index * 30 : 0)}ms` }}
     >
       <Link to={character.journeyUrl} aria-label={actionLabel}>
         <figure>

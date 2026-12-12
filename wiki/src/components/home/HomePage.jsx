@@ -169,22 +169,26 @@ export function HomePage() {
           />
           <div className="catalog-heading-copy">
             <p className="eyebrow">
-              The known world <span /> The character catalogue
+              Character catalogue
             </p>
             <h1>
               Every life <br />
-              leaves a trail.
+              leaves a <span className="ink-underline">trail.</span>
             </h1>
             <p>
-              From Winterfell to Dragonstone, follow the people who shaped
-              the realm. Discover their stories, season by season.
+              Pick a character to trace their journey across Westeros and
+              Essos, season by season.
             </p>
             <Link className="atlas-text-link" to="/">
-              Step inside the realm map <ArrowRightIcon aria-hidden="true" />
+              Explore the realm map <ArrowRightIcon aria-hidden="true" />
             </Link>
           </div>
+          <svg className="index-route" viewBox="0 0 310 130" aria-hidden="true">
+            <path d="M9 101C66 120 92 124 143 85S166 8 132 25C87 48 198 113 292 38" />
+            <path d="M268 40L294 36 287 62" />
+          </svg>
           <div className="catalog-featured">
-            <p className="eyebrow">A few familiar faces</p>
+            <p className="eyebrow">Featured journeys</p>
             <div className="catalog-featured-portraits">
               {FEATURED_CHARACTERS.map((character) => (
                 <Link
@@ -302,7 +306,7 @@ export function HomePage() {
             </button>
           ) : (
             <span className="catalog-browse-hint">
-              Choose a character. Follow their story.
+              Select a portrait to open the map.
             </span>
           )}
         </div>

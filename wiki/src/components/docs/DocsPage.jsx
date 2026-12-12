@@ -78,7 +78,7 @@ function RouteLegend() {
           d="M0 30H640M0 65H640M0 100H640M80 0V130M200 0V130M320 0V130M440 0V130M560 0V130"
         />
         <path
-          className="legend-route"
+          className="legend-route" pathLength="1"
           d="M70 55C170 15 240 110 320 72S470 25 570 55"
         />
         <g className="legend-stops">
@@ -167,8 +167,8 @@ export function DocsPage() {
       </a>
       <SiteHeader />
       <section className="docs-masthead" aria-label="The archives introduction">
-        <div><p className="eyebrow">Notes from the map room</p><h2>The archives.</h2></div>
-        <p>A companion to the known world.<br />Find your bearings, read the routes, and explore further.</p>
+        <div><p className="eyebrow">Map room</p><h2>The <span className="ink-underline">archives.</span></h2></div>
+        <p>Learn how to read the routes, check sources and contribute to the atlas.</p>
         <span className="docs-guide-count"><strong>{String(DOC_ARTICLES.length).padStart(2, "0")}</strong> field guides</span>
       </section>
       <div className="docs-layout">
@@ -243,7 +243,7 @@ export function DocsPage() {
             Back to characters
           </Link>
         </aside>
-        <main id="archive-article" className="docs-article" tabIndex={-1}>
+        <main key={articleSlug} id="archive-article" className="docs-article" tabIndex={-1}>
           {searching ? (
             <>
               <p className="eyebrow">Search the archives</p>
