@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useState } from "react";
 import { ArrowLeftIcon, ArrowRightIcon, CastleIcon, PauseIcon, PlayIcon, RotateCcwIcon, UsersIcon } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
-import { RealmShading } from "./RealmShading.jsx";
+import { RealmLettering, RealmShading } from "./RealmShading.jsx";
 import { sigils } from "../../data/blobAssets.json";
 import { HouseAnnotation } from "./HouseAnnotation.jsx";
 import { Button, buttonVariants } from "../ui/button.jsx";
@@ -197,6 +197,7 @@ export function RealmTourPage() {
             onLoad={handleMapImageLoad}
           />
           {!complete && <RealmShading key={realm.id} realm={realm} map={map} layout={layout} />}
+          {!complete && <RealmLettering realm={realm} map={map} layout={layout} />}
           <div className="realm-map-toning" aria-hidden="true" />
         </div>
 

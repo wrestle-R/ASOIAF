@@ -59,3 +59,26 @@ export const RealmShading = memo(function RealmShading({ realm, map, layout }) {
     </svg>
   );
 });
+
+// Reuse the decoded map. Only the small windows around the names need
+// contrast adjustment. Percentage positions use the remaining space
+// between the background image and its window, even when it's negative.
+export const RealmLettering = memo(function RealmLettering({ realm, map, layout }) {
+  return realmLabels[layout][realm.id].map(([cx, cy, rx, ry]) => {
+    const width = rx * 2;
+    const height = ry * 2;
+    const left = cx - rx;
+    const top = cy - ry;
+    return (
+      <div key={cx} className="realm-lettering" aria-hidden="true" style={{
+        left: `${100 * left / map.width}%`,
+        top: `${100 * top / map.height}%`,
+        width: `${100 * width / map.width}%`,
+        height: `${100 * height / map.height}%`,
+        backgroundImage: `url("${map.image}")`,
+        backgroundSize: `${100 * map.width / width}% ${100 * map.height / height}%`,
+        backgroundPosition: `${100 * left / (map.width - width)}% ${100 * top / (map.height - height)}%`,
+      }} />
+    );
+  });
+});

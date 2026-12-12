@@ -298,6 +298,16 @@
    remain visible through the cross-hatching. */
 .realm-map-frame { isolation: isolate; }
 .realm-shading { mix-blend-mode: overlay; }
+/* White leaves the paper untouched under multiply. Only the darker
+   strokes of the original print add ink, including during the reveal. */
+.realm-lettering {
+  position: absolute;
+  pointer-events: none;
+  mask-image: radial-gradient(ellipse closest-side, #000 67%, transparent);
+  filter: grayscale(1) brightness(1.75) contrast(2.2);
+  mix-blend-mode: multiply;
+}
+.realm-stage.is-loading .realm-lettering { visibility: hidden; }
 .realm-stage:not(.is-complete) .realm-map-toning { background: transparent; }
 .realm-stage:not(.is-complete) .realm-map-image { filter: saturate(.93) contrast(1.06) brightness(.93); }
 .realm-stage .realm-vignette {
