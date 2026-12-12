@@ -19,3 +19,5 @@ coverage/
 
 # Generated design references (the interface uses existing source assets)
 artifacts/design/*.png
+
+/local-docs/
