@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import shapes from "../src/data/realmShapes.json";
 import blobAssets from "../src/data/blobAssets.json";
 import { getRealmCameraFrame, REALM_MAPS, REALM_TOUR } from "../src/data/realmTour.js";
 
@@ -35,7 +36,7 @@ describe("REALM_TOUR", () => {
     }
   });
 
-  it("uses the base maps and all eighteen immutable realm map objects", () => {
+  it("shades each realm within the bounds of the two original maps", () => {
     expect(REALM_MAPS.desktop.image).toBe(blobAssets.maps.world.url);
     expect(REALM_MAPS.mobile.image).toBe(blobAssets.maps.mobile.url);
     expect(REALM_MAPS.desktop).toMatchObject({ width: 1484, height: 1060 });
@@ -47,12 +48,17 @@ describe("REALM_TOUR", () => {
         desktop: { width: 1484, height: 1060 },
         mobile: { width: 941, height: 1671 },
       })) {
-        const asset = blobAssets.maps.realms[realm.id][layout];
-        expect(realm.map[layout]).toBe(asset.url);
-        expect(asset).toMatchObject({ ...dimensions, mimeType: "image/webp" });
-        expect(asset.url).toMatch(
-          new RegExp(`^https://.+\\.public\\.blob\\.vercel-storage\\.com/maps/realms/${layout}/${realm.id}/`),
-        );
+        const { bounds: [x, y, width, height], path } = shapes[layout][realm.id];
+        const marker = realm.marker[layout];
+        expect(path).toMatch(/^M.+Z$/);
+        expect(x).toBeGreaterThanOrEqual(0);
+        expect(y).toBeGreaterThanOrEqual(0);
+        expect(x + width).toBeLessThanOrEqual(dimensions.width);
+        expect(y + height).toBeLessThanOrEqual(dimensions.height);
+        expect(marker.x).toBeGreaterThanOrEqual(x);
+        expect(marker.x).toBeLessThanOrEqual(x + width);
+        expect(marker.y).toBeGreaterThanOrEqual(y);
+        expect(marker.y).toBeLessThanOrEqual(y + height);
       }
     }
   });
@@ -67,10 +73,10 @@ describe("REALM_TOUR", () => {
         expect(camera.y).toBeLessThanOrEqual(100);
         expect(camera.scale).toBeGreaterThanOrEqual(1);
         expect(camera.radius).toBeGreaterThan(0);
-        expect(realm.sigil[layout].x).toBeGreaterThanOrEqual(0);
-        expect(realm.sigil[layout].x).toBeLessThanOrEqual(100);
-        expect(realm.sigil[layout].y).toBeGreaterThanOrEqual(0);
-        expect(realm.sigil[layout].y).toBeLessThanOrEqual(100);
+        expect(realm.marker[layout].x).toBeGreaterThanOrEqual(0);
+        expect(realm.marker[layout].x).toBeLessThanOrEqual(REALM_MAPS[layout].width);
+        expect(realm.marker[layout].y).toBeGreaterThanOrEqual(0);
+        expect(realm.marker[layout].y).toBeLessThanOrEqual(REALM_MAPS[layout].height);
       }
     }
   });

@@ -1,9 +1,14 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeftIcon, ArrowRightIcon, PauseIcon, PlayIcon, RotateCcwIcon, UsersIcon } from "lucide-react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useState } from "react";
+import { ArrowLeftIcon, ArrowRightIcon, CastleIcon, PauseIcon, PlayIcon, RotateCcwIcon, UsersIcon } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
-import { SigilIcon } from "../intro/SigilIcon.jsx";
+import { RealmShading } from "./RealmShading.jsx";
+import { sigils } from "../../data/blobAssets.json";
+import { HouseAnnotation } from "./HouseAnnotation.jsx";
 import { Button, buttonVariants } from "../ui/button.jsx";
 import { useCinematicViewport } from "../../hooks/useCinematicViewport.js";
+import { useRealmMotion } from "./useRealmMotion.js";
+import { usePlaybackPaused } from "../../hooks/usePlaybackPaused.js";
+import { useReducedMotion } from "../../hooks/useReducedMotion.js";
 import { useMediaQuery } from "../../hooks/useMediaQuery.js";
 import { useCinematicLoadReady } from "../../hooks/usePageLoadReady.js";
 import { getRealmCameraFrame, REALM_MAPS, REALM_TOUR } from "../../data/realmTour.js";
@@ -16,42 +21,39 @@ export function RealmTourPage() {
   const navigate = useNavigate();
   const phone = useMediaQuery("(max-width: 880px)");
   const [realmIndex, setRealmIndex] = useState(0);
-  const [paused, setPaused] = useState(false);
+  const reduced = useReducedMotion();
+  const [paused, setPaused] = useState(reduced);
   const [complete, setComplete] = useState(false);
-  const [run, setRun] = useState(0);
   const [viewport, setViewport] = useState(() => ({
     width: window.innerWidth,
     height: window.innerHeight,
   }));
-  const pausedRef = useRef(false);
+  const frozen = usePlaybackPaused(paused);
 
   const realm = REALM_TOUR[realmIndex];
   const layout = phone ? "mobile" : "desktop";
   const map = REALM_MAPS[layout];
   const camera = realm.camera[layout];
-  const sigilPosition = realm.sigil[layout];
-  const mapSource = complete ? map.image : realm.map[layout];
   const {
     imageRef: mapImageRef,
     onImageError: handleMapImageError,
     onImageLoad: handleMapImageLoad,
     ready: autoplayReady,
-  } = useCinematicLoadReady(mapSource, { fallbackSource: map.image });
+  } = useCinematicLoadReady(map.image);
 
   useEffect(() => {
     document.title = "A Map of Ice and Fire";
   }, []);
 
   useEffect(() => {
-    pausedRef.current = paused;
-  }, [paused]);
+    if (reduced) setPaused(true);
+  }, [reduced]);
 
   const goToNext = useCallback(() => {
     if (complete) return;
 
     if (realmIndex === REALM_TOUR.length - 1) setComplete(true);
     else setRealmIndex((current) => current + 1);
-    setRun((value) => value + 1);
   }, [complete, realmIndex]);
 
   const goToPrevious = useCallback(() => {
@@ -61,7 +63,6 @@ export function RealmTourPage() {
     setRealmIndex(complete
       ? REALM_TOUR.length - 1
       : (current) => Math.max(0, current - 1));
-    setRun((value) => value + 1);
   }, [complete, realmIndex]);
 
   const stagePointerHandlers = useCinematicViewport({
@@ -75,7 +76,6 @@ export function RealmTourPage() {
       width: window.innerWidth,
       height: window.innerHeight,
     });
-    updateViewport();
     window.addEventListener("resize", updateViewport);
     return () => window.removeEventListener("resize", updateViewport);
   }, []);
@@ -113,7 +113,7 @@ export function RealmTourPage() {
         goToPrevious();
       }
 
-      if ((event.key === " " || event.code === "Space") && !complete) {
+      if ((event.key === " " || event.code === "Space") && !complete && !target.closest("button, a")) {
         event.preventDefault();
         setPaused((value) => !value);
       }
@@ -124,54 +124,20 @@ export function RealmTourPage() {
   }, [complete, goToNext, goToPrevious, navigate, realmIndex]);
 
   useEffect(() => {
-    if (!autoplayReady || complete) return undefined;
-
-    let animationFrame;
-    let previousTime;
-    let elapsed = 0;
-    let cancelled = false;
-
-    const animate = (time) => {
-      if (cancelled) return;
-      if (previousTime === undefined) previousTime = time;
-      const delta = time - previousTime;
-      previousTime = time;
-      if (!pausedRef.current) elapsed += delta;
-
-      if (elapsed >= realm.duration + REALM_HOLD_MS) {
-        if (realmIndex === REALM_TOUR.length - 1) setComplete(true);
-        else setRealmIndex((current) => current + 1);
-        return;
-      }
-
-      animationFrame = requestAnimationFrame(animate);
-    };
-
-    animationFrame = requestAnimationFrame(animate);
-    return () => {
-      cancelled = true;
-      cancelAnimationFrame(animationFrame);
-    };
-  }, [autoplayReady, complete, realm.duration, realmIndex, run]);
-
-  useEffect(() => {
-    if (complete) return undefined;
-    const nextRealm = REALM_TOUR[realmIndex + 1];
-    if (!nextRealm) return undefined;
-
+    if (complete || !autoplayReady || frozen || navigator.connection?.saveData) return;
+    const next = REALM_TOUR[realmIndex + 1];
+    if (!next) return;
     const preload = new Image();
-    preload.src = nextRealm.map[layout];
-    return () => {
-      preload.src = "";
-    };
-  }, [complete, layout, realmIndex]);
+    preload.fetchPriority = "low";
+    preload.src = sigils[next.houseId].url;
+    preload.decode().catch(() => {});
+  }, [autoplayReady, complete, frozen, realmIndex]);
 
   const replay = useCallback(() => {
-    setPaused(false);
+    setPaused(reduced);
     setComplete(false);
     setRealmIndex(0);
-    setRun((value) => value + 1);
-  }, []);
+  }, [reduced]);
 
   const frame = useMemo(
     () => getRealmCameraFrame({
@@ -184,6 +150,11 @@ export function RealmTourPage() {
     [camera, map, phone, viewport.height, viewport.width],
   );
 
+  const stageRef = useRealmMotion({
+    shot: complete ? "overview" : realm.id, frame, viewport, complete, reduced,
+    paused: frozen, ready: autoplayReady,
+    duration: realm.duration + REALM_HOLD_MS, advance: goToNext,
+  });
   const frameStyle = {
     width: `${frame.width}px`,
     height: `${frame.height}px`,
@@ -193,18 +164,20 @@ export function RealmTourPage() {
       ? "translate3d(0, 0, 0) scale(1)"
       : `translate3d(${frame.translateX}px, ${frame.translateY}px, 0) scale(${frame.scale})`,
   };
-  const spotlightStyle = {
-    "--realm-color": realm.color,
-    "--realm-radius": `${phone ? 5.8 : 3.2}%`,
-    left: `${sigilPosition.x}%`,
-    top: `${sigilPosition.y}%`,
+  const marker = realm.marker[layout];
+  const target = {
+    x: frame.left + frame.translateX + frame.width * frame.scale * marker.x / map.width,
+    y: frame.top + frame.translateY + frame.height * frame.scale * marker.y / map.height,
   };
-  const sigilHouse = { id: realm.houseId, name: realm.house, color: realm.color };
+  const noteBelow = viewport.height > viewport.width
+    ? target.y < 205 || (viewport.height >= 780 && target.y < viewport.height * .52)
+    : target.y < viewport.height * .48 && target.x < viewport.width * .43;
 
   return (
     <main className="realm-tour">
       <section
-        className={cn("realm-stage", complete && "is-complete")}
+        ref={stageRef}
+        className={cn("realm-stage", complete && "is-complete", !autoplayReady && "is-loading")}
         aria-labelledby={complete ? undefined : "realm-title"}
         aria-label={complete ? "Complete map of the known world" : undefined}
         {...stagePointerHandlers}
@@ -214,7 +187,7 @@ export function RealmTourPage() {
           <img
             ref={mapImageRef}
             className="realm-map-image"
-            src={mapSource}
+            src={map.image}
             alt="Political map of the nine realms of Westeros"
             width={map.width}
             height={map.height}
@@ -223,25 +196,22 @@ export function RealmTourPage() {
             onError={handleMapImageError}
             onLoad={handleMapImageLoad}
           />
+          {!complete && <RealmShading key={realm.id} realm={realm} map={map} layout={layout} />}
           <div className="realm-map-toning" aria-hidden="true" />
-          {!complete && (
-            <div className="realm-spotlight" style={spotlightStyle} key={`spot-${realm.id}`}>
-              <SigilIcon
-                house={sigilHouse}
-                size={(phone ? 59 : 77.52) / frame.scale}
-                className="realm-sigil"
-              />
-            </div>
-          )}
         </div>
 
-        {!complete && <div className="realm-vignette" aria-hidden="true" />}
         {!complete && (
-          <div className="realm-copy" key={`copy-${realm.id}`}>
-            <p><span className="realm-index-number">{String(realm.order).padStart(2, "0")}</span> Realm {realm.order} of 9</p>
-            <h1 id="realm-title">{realm.name}</h1>
-            <div className="realm-details"><strong>{realm.house}</strong><span>{realm.seat}</span></div>
-          </div>
+          <>
+            <div className="realm-vignette" aria-hidden="true" />
+            <HouseAnnotation key={realm.id} realm={realm} target={target} viewport={viewport} noteBelow={noteBelow} />
+            <div className={cn("realm-copy story-note", noteBelow && "note-below")} key={`copy-${realm.id}`}>
+              <p className="story-tab">Fig. {String(realm.order).padStart(2, "0")}</p>
+              <h1 id="realm-title">{realm.name}</h1>
+              <div className="realm-details">
+                <CastleIcon aria-hidden="true" strokeWidth={1.8} />{realm.seat}
+              </div>
+            </div>
+          </>
         )}
 
         <div className={cn("realm-controls", complete && "realm-controls-complete")}>
@@ -305,14 +275,19 @@ export function RealmTourPage() {
         </div>
 
         {!complete && (
-          <div className="realm-progress" aria-hidden="true">
+          <nav className="realm-progress" aria-label="Jump to realm">
             {REALM_TOUR.map((item, index) => (
-              <span
+              <button
                 key={item.id}
+                type="button"
+                aria-label={item.name}
+                title={item.name}
+                onClick={() => setRealmIndex(index)}
+                aria-current={realmIndex === index ? "step" : undefined}
                 className={index < realmIndex ? "is-past" : index === realmIndex ? "is-current" : ""}
-              />
+              >{String(item.order).padStart(2, "0")}<i /></button>
             ))}
-          </div>
+          </nav>
         )}
 
         <p className="sr-only" aria-live="polite">

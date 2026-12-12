@@ -800,13 +800,13 @@ function JourneyExperience({ journey }) {
           </div>
         )}
         <JourneyBackLink />
-        <div className={cn("journey-copy", complete && "journey-complete-copy")} key={`copy-${complete ? "complete" : season.season}`}>
-          <p className="journey-kicker">
+        <div className={cn("journey-copy", complete ? "journey-complete-copy" : "story-note")} key={`copy-${complete ? "complete" : season.season}`}>
+          <p className={cn("journey-kicker", !complete && "story-tab")}>
             {complete
               ? `Complete journey · verified through ${journey.coverage.throughEpisode}`
               : `Season ${season.season} of ${journey.totalSeasons}`}
           </p>
-          <h1 id="journey-title">{complete ? journey.characterName : season.title}</h1>
+          <h1 id="journey-title">{journey.characterName}</h1>
           {complete && <p>{completionCopy(journey)}</p>}
           {!complete && (
             <ol aria-label={`Season ${season.season} route`}>

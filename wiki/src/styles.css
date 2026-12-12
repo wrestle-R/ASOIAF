@@ -991,7 +991,6 @@ button {
 .realm-map-frame {
   position: absolute;
   transform-origin: 0 0;
-  transition: transform 1150ms cubic-bezier(0.2, 0.72, 0.18, 1);
   will-change: transform;
 }
 
@@ -1002,6 +1001,8 @@ button {
   width: 100%;
   height: 100%;
 }
+
+.realm-shading { position: absolute; pointer-events: none; }
 
 .realm-map-image {
   display: block;
@@ -1021,30 +1022,8 @@ button {
   box-shadow: inset 0 0 6rem rgba(2, 6, 8, 0.22);
 }
 
-.realm-spotlight {
-  position: absolute;
-  width: calc(var(--realm-radius) * 2);
-  aspect-ratio: 1;
-  transform: translate(-50%, -50%);
-  pointer-events: none;
-}
-
-.realm-sigil {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  animation: realm-sigil-arrive 820ms 150ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
-}
-
-.realm-sigil.sigil {
-  border: 0;
-  background: rgba(8, 13, 14, 0.48);
-  box-shadow: 0 0 2rem rgba(1, 4, 5, 0.5);
-}
-
-.realm-sigil img {
-  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.62));
+.realm-stage.is-loading :is(.realm-copy, .realm-spotlight, .realm-shading) {
+  opacity: 0;
 }
 
 .realm-vignette {
@@ -1056,44 +1035,6 @@ button {
     linear-gradient(0deg, rgba(3, 8, 10, 0.72), transparent 29%),
     radial-gradient(circle at 58% 48%, transparent 25%, rgba(2, 7, 9, 0.47) 100%);
 }
-
-.realm-copy {
-  position: absolute;
-  z-index: 2;
-  bottom: max(5rem, calc(3.4rem + env(safe-area-inset-bottom)));
-  left: max(2rem, calc(1.5rem + env(safe-area-inset-left)));
-  display: grid;
-  max-width: min(34rem, 62vw);
-  animation: realm-copy-arrive 620ms 240ms ease-out both;
-  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.78);
-}
-
-.realm-copy p {
-  margin: 0 0 0.5rem;
-  color: #d4bb8b;
-  font-size: 0.64rem;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-}
-
-.realm-copy h1 {
-  margin: 0 0 0.35rem;
-  font-family: "Newsreader Variable", Georgia, serif;
-  font-size: clamp(3.4rem, 7.4vw, 7.4rem);
-  font-weight: 430;
-  line-height: 0.84;
-  letter-spacing: -0.05em;
-}
-
-.realm-copy strong,
-.realm-copy span {
-  font-size: clamp(0.78rem, 1vw, 0.95rem);
-  line-height: 1.6;
-}
-
-.realm-copy strong { color: #f2e7cf; }
-.realm-copy span { color: #b9b8b0; }
 
 .realm-controls {
   position: absolute;
@@ -1136,37 +1077,6 @@ button {
 .realm-controls .realm-control svg {
   width: 0.9rem;
   height: 0.9rem;
-}
-
-.realm-progress {
-  position: absolute;
-  z-index: 3;
-  right: max(1.75rem, calc(1.25rem + env(safe-area-inset-right)));
-  bottom: max(5rem, calc(4.5rem + env(safe-area-inset-bottom)));
-  display: flex;
-  gap: 0.35rem;
-}
-
-.realm-progress span {
-  width: 1.2rem;
-  height: 2px;
-  overflow: hidden;
-  background: rgba(240, 225, 195, 0.25);
-  transition: background-color 240ms ease, width 240ms ease;
-}
-
-.realm-progress .is-past,
-.realm-progress .is-current { background: #d9c08e; }
-.realm-progress .is-current { width: 2rem; }
-
-@keyframes realm-sigil-arrive {
-  from { opacity: 0; transform: translate(-50%, -50%) scale(0.72); }
-  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
-}
-
-@keyframes realm-copy-arrive {
-  from { opacity: 0; transform: translateY(0.8rem); }
-  to { opacity: 1; transform: translateY(0); }
 }
 
 /* Character catalogue, including its route-scoped light and dark themes */
@@ -1862,23 +1772,6 @@ button {
   .catalog-loading { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
-@media (max-width: 880px) {
-  .realm-copy {
-    top: max(1.2rem, calc(0.9rem + env(safe-area-inset-top)));
-    bottom: auto;
-    left: max(1.1rem, calc(0.8rem + env(safe-area-inset-left)));
-    max-width: min(68vw, 19rem);
-  }
-
-  .realm-copy h1 { font-size: clamp(2.25rem, 11vw, 4.1rem); }
-  .realm-copy strong,
-  .realm-copy span { font-size: 0.72rem; line-height: 1.35; }
-  .realm-controls { right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); }
-  .realm-progress { right: auto; bottom: max(1.7rem, calc(1.25rem + env(safe-area-inset-bottom))); left: max(1rem, env(safe-area-inset-left)); }
-  .realm-progress span { width: 0.7rem; }
-  .realm-progress .is-current { width: 1.3rem; }
-}
-
 @media (max-width: 720px) {
   .site-brand strong,
   .site-header nav a span,
@@ -1899,8 +1792,6 @@ button {
   .site-footer p { display: none; }}
 
 @media (max-width: 460px) {
-  .realm-controls-complete { left: max(1rem, env(safe-area-inset-left)); }
-  .realm-controls-complete .realm-control { flex: 1 1 9rem; min-width: 0; }
   .not-found-card { padding: 2rem 1.2rem; }
   .not-found-actions { width: 100%; }
   .not-found-actions a { width: 100%; }
@@ -1911,11 +1802,6 @@ button {
 @media (max-width: 360px) {
   .character-grid,
   .catalog-loading { grid-template-columns: 1fr; }
-}
-
-@media (max-width: 880px) and (orientation: landscape) {
-  .realm-copy { max-width: 32vw; }
-  .realm-copy h1 { font-size: clamp(2rem, 6vw, 3rem); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2223,14 +2109,6 @@ button {
 .journey-season-picker-overlay { top: 5.5rem; }
 .journey-season-picker button { border-radius: 0.3rem; background: #17201ec9; }
 .journey-season-picker button[aria-current="step"] { background: #d3b77c; color: #17201e; }
-.realm-copy { left: max(clamp(1.5rem, 4vw, 4rem), env(safe-area-inset-left)); bottom: max(6.2rem, calc(5rem + env(safe-area-inset-bottom))); }
-.realm-copy p { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1rem; font-weight: 500; font-size: 0.6rem; }
-.realm-copy .realm-index-number { display: inline-grid; width: 2.25rem; height: 2.25rem; place-items: center; border: 1px solid #d3b77c70; color: #ede0be; font-family: var(--display); font-size: 1.3rem; line-height: 1; }
-.realm-copy h1 { margin-bottom: 1.25rem; font-size: clamp(3.4rem, 7vw, 6.5rem); line-height: 0.94; }
-.realm-details { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem 1rem; }
-.realm-details strong { font-weight: 500; }
-.realm-details span { padding-left: 1rem; border-left: 1px solid #d3b77c70; }
-.realm-progress { bottom: max(5.8rem, calc(5.3rem + env(safe-area-inset-bottom))); }
 .journey-progress { bottom: 6rem; }
 
 .docs-masthead { display: flex; align-items: center; justify-content: space-between; gap: 2rem; max-width: 88rem; margin: 0 auto; padding: 2.25rem clamp(1rem, 4vw, 4rem); border-bottom: 1px solid var(--site-border); }
@@ -2275,11 +2153,6 @@ button {
   .journey-copy::before { display: none; }
   .journey-season-picker-overlay { top: auto; }
   .journey-progress { bottom: calc(4.8rem + env(safe-area-inset-bottom)); }
-  .realm-copy { top: auto; left: max(1rem, env(safe-area-inset-left)); bottom: max(6.5rem, calc(5.5rem + env(safe-area-inset-bottom))); }
-  .realm-copy h1 { font-size: clamp(3rem, 10vw, 5rem); margin-bottom: 0.85rem; }
-  .realm-copy p { margin-bottom: 0.75rem; }
-  .realm-copy .realm-index-number { width: 1.85rem; height: 1.85rem; font-size: 1.15rem; }
-  .realm-progress { bottom: max(5.3rem, calc(4.8rem + env(safe-area-inset-bottom))); }
 }
 @media (max-width: 850px) {
   .docs-masthead { padding-block: 1.75rem; gap: 1rem; }
@@ -2309,10 +2182,6 @@ button {
   .catalog-heading .eyebrow { font-size: 0.46rem; }
 }
 @media (max-width: 880px) and (orientation: landscape) {
-  .realm-copy { bottom: 5rem; max-width: 38vw; }
-  .realm-copy h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
-  .realm-copy p { margin-bottom: 0.4rem; }
-  .realm-copy .realm-index-number { display: none; }
   .journey-copy h1 { font-size: clamp(1.45rem, 4.2vw, 2.1rem); }
 }
 @media (prefers-reduced-motion: reduce) {

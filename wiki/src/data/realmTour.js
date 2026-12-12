@@ -13,7 +13,8 @@ export const REALM_MAPS = Object.freeze({
   }),
 });
 
-const realm = ({ order, id, name, houseId, house, seat, color, desktop, mobile, sigil }) =>
+// Each marker is the printed ring or star in the native pixels of its map.
+const realm = ({ order, id, name, houseId, house, seat, color, desktop, mobile, marker }) =>
   Object.freeze({
     order,
     id,
@@ -27,13 +28,9 @@ const realm = ({ order, id, name, houseId, house, seat, color, desktop, mobile, 
       desktop: Object.freeze(desktop),
       mobile: Object.freeze(mobile),
     }),
-    map: Object.freeze({
-      desktop: maps.realms[id].desktop.url,
-      mobile: maps.realms[id].mobile.url,
-    }),
-    sigil: Object.freeze({
-      desktop: Object.freeze(sigil.desktop),
-      mobile: Object.freeze(sigil.mobile),
+    marker: Object.freeze({
+      desktop: Object.freeze(marker.desktop),
+      mobile: Object.freeze(marker.mobile),
     }),
   });
 
@@ -46,9 +43,9 @@ export const REALM_TOUR = Object.freeze([
     house: "House Stark",
     seat: "Winterfell",
     color: "#8b949b",
-    desktop: { x: 20, y: 24.5, scale: 1.66, radius: 8.8 },
+    desktop: { x: 20, y: 24.5, scale: 2.16, radius: 8.8 },
     mobile: { x: 47, y: 24, scale: 1.34, radius: 10.5 },
-    sigil: { desktop: { x: 30.5, y: 25.5 }, mobile: { x: 70, y: 23.5 } },
+    marker: { desktop: { x: 299, y: 272 }, mobile: { x: 444, y: 392 } },
   }),
   realm({
     order: 2,
@@ -58,9 +55,9 @@ export const REALM_TOUR = Object.freeze([
     house: "House Arryn",
     seat: "The Eyrie",
     color: "#7599bb",
-    desktop: { x: 22.7, y: 37.3, scale: 1.85, radius: 6.8 },
+    desktop: { x: 22.7, y: 37.3, scale: 2.44, radius: 6.8 },
     mobile: { x: 73, y: 35.3, scale: 1.42, radius: 8.5 },
-    sigil: { desktop: { x: 18.7, y: 38.2 }, mobile: { x: 94, y: 34 } },
+    marker: { desktop: { x: 336, y: 396 }, mobile: { x: 686, y: 591 } },
   }),
   realm({
     order: 3,
@@ -70,9 +67,9 @@ export const REALM_TOUR = Object.freeze([
     house: "House Tully",
     seat: "Riverrun",
     color: "#506f9d",
-    desktop: { x: 18, y: 47.2, scale: 1.82, radius: 6.8 },
+    desktop: { x: 18, y: 47.2, scale: 2.28, radius: 6.8 },
     mobile: { x: 47, y: 47, scale: 1.42, radius: 8.5 },
-    sigil: { desktop: { x: 14.4, y: 49.3 }, mobile: { x: 70, y: 48 } },
+    marker: { desktop: { x: 265, y: 504 }, mobile: { x: 440, y: 787 } },
   }),
   realm({
     order: 4,
@@ -82,9 +79,9 @@ export const REALM_TOUR = Object.freeze([
     house: "House Greyjoy",
     seat: "Pyke",
     color: "#ad9941",
-    desktop: { x: 7.5, y: 49, scale: 1.9, radius: 5.8 },
+    desktop: { x: 7.5, y: 49, scale: 2.94, radius: 5.8 },
     mobile: { x: 15, y: 49, scale: 1.48, radius: 7.5 },
-    sigil: { desktop: { x: 4.4, y: 51.2 }, mobile: { x: 8, y: 47 } },
+    marker: { desktop: { x: 109, y: 520 }, mobile: { x: 150, y: 817 } },
   }),
   realm({
     order: 5,
@@ -94,9 +91,9 @@ export const REALM_TOUR = Object.freeze([
     house: "House Lannister",
     seat: "Casterly Rock",
     color: "#ae3436",
-    desktop: { x: 5, y: 63, scale: 1.88, radius: 6.8 },
+    desktop: { x: 5, y: 63, scale: 2.55, radius: 6.8 },
     mobile: { x: 14, y: 63.5, scale: 1.43, radius: 8.5 },
-    sigil: { desktop: { x: 3.3, y: 65.7 }, mobile: { x: 7, y: 61.5 } },
+    marker: { desktop: { x: 78, y: 673 }, mobile: { x: 134, y: 1060 } },
   }),
   realm({
     order: 6,
@@ -106,9 +103,9 @@ export const REALM_TOUR = Object.freeze([
     house: "House Targaryen",
     seat: "Dragonstone / King’s Landing",
     color: "#8f2528",
-    desktop: { x: 35, y: 61, scale: 2.08, radius: 9 },
+    desktop: { x: 35, y: 61, scale: 2.02, radius: 9 },
     mobile: { x: 53, y: 66, scale: 1.5, radius: 8 },
-    sigil: { desktop: { x: 43.2, y: 54.2 }, mobile: { x: 63, y: 70 } },
+    marker: { desktop: { x: 602, y: 605 }, mobile: { x: 500, y: 1105 } },
   }),
   realm({
     order: 7,
@@ -118,9 +115,9 @@ export const REALM_TOUR = Object.freeze([
     house: "House Baratheon",
     seat: "Storm’s End",
     color: "#d0a934",
-    desktop: { x: 29.5, y: 70, scale: 1.86, radius: 6.8 },
+    desktop: { x: 29.5, y: 70, scale: 2.18, radius: 6.8 },
     mobile: { x: 82, y: 72, scale: 1.42, radius: 8.5 },
-    sigil: { desktop: { x: 34, y: 72.3 }, mobile: { x: 90, y: 70 } },
+    marker: { desktop: { x: 454, y: 759 }, mobile: { x: 775, y: 1209 } },
   }),
   realm({
     order: 8,
@@ -130,9 +127,9 @@ export const REALM_TOUR = Object.freeze([
     house: "House Tyrell",
     seat: "Highgarden",
     color: "#789348",
-    desktop: { x: 8.4, y: 76.4, scale: 1.82, radius: 7.4 },
+    desktop: { x: 8.4, y: 76.4, scale: 2.24, radius: 7.4 },
     mobile: { x: 24, y: 80, scale: 1.4, radius: 9 },
-    sigil: { desktop: { x: 4.8, y: 79.5 }, mobile: { x: 13, y: 78 } },
+    marker: { desktop: { x: 123, y: 832 }, mobile: { x: 227, y: 1299 } },
   }),
   realm({
     order: 9,
@@ -142,9 +139,9 @@ export const REALM_TOUR = Object.freeze([
     house: "House Martell",
     seat: "Sunspear",
     color: "#cf6a32",
-    desktop: { x: 31.8, y: 85.3, scale: 1.78, radius: 7.4 },
-    mobile: { x: 57, y: 91, scale: 1.36, radius: 9 },
-    sigil: { desktop: { x: 35, y: 87.5 }, mobile: { x: 85, y: 89.5 } },
+    desktop: { x: 31.8, y: 85.3, scale: 2.16, radius: 7.4 },
+    mobile: { x: 57, y: 91, scale: 2.95, radius: 9 },
+    marker: { desktop: { x: 470, y: 919 }, mobile: { x: 532, y: 1517 } },
   }),
 ]);
 
