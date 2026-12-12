@@ -1,4 +1,5 @@
 import { memo } from "react";
+import { realmLabels } from "../../data/realmLabels.js";
 import shapes from "../../data/realmShapes.json";
 
 // A single continuous pencil stroke travels back and forth over the region.
@@ -30,19 +31,31 @@ export const RealmShading = memo(function RealmShading({ realm, map, layout }) {
       }}>
       <defs>
         <pattern id="pencil" patternUnits="userSpaceOnUse" width="13" height="13" patternTransform="rotate(32)">
-          <rect width="13" height="13" fill="#edbd2e" fillOpacity=".67" />
           <path d="M1 0L1.4 6 1 13 M5 0L4.7 8 5 13 M9 0Q10 7 9 13"
-            stroke="#3c230a" strokeOpacity=".56" strokeWidth=".95" fill="none" />
-          <path d="M0 3L13 3M0 10L13 10" stroke="#452706" strokeOpacity=".4" strokeWidth=".65"/>
-          <path d="M2 0L2 13M11 0L11 13" stroke="#ffdc68" strokeOpacity=".8" />
+            stroke="#3c230a" strokeOpacity=".43" strokeWidth=".95" fill="none" />
+          <path d="M0 3L13 3M0 10L13 10" stroke="#452706" strokeOpacity=".29" strokeWidth=".65"/>
+          <path d="M2 0L2 13M11 0L11 13" stroke="#ffdc68" strokeOpacity=".55" />
         </pattern>
+        <radialGradient id="lettering-fade">
+          <stop offset=".67" stopColor="black" />
+          <stop offset="1" stopColor="black" stopOpacity="0" />
+        </radialGradient>
+        <mask id="pencil-gaps" maskUnits="userSpaceOnUse" x={x} y={y} width={width} height={height}>
+          <rect x={x} y={y} width={width} height={height} fill="white" />
+          {realmLabels[layout][realm.id].map(([cx, cy, rx, ry]) => (
+            <ellipse key={cx} cx={cx} cy={cy} rx={rx} ry={ry} fill="url(#lettering-fade)" />
+          ))}
+        </mask>
         <mask id="shading-pass" maskUnits="userSpaceOnUse" x={x} y={y} width={width} height={height}>
           <path className="pencil-pass" pathLength="1" d={pencil.path} strokeDasharray="1"
             strokeWidth={pencil.weight} strokeLinejoin="round" strokeLinecap="round" fill="none" stroke="white" />
         </mask>
       </defs>
-      <path mask="url(#shading-pass)" d={path} fill="url(#pencil)" fillRule="evenodd"
-        stroke="#513410" strokeWidth="1.5" strokeLinejoin="round" />
+      <g mask="url(#shading-pass)" fillRule="evenodd">
+        <path d={path} fill="#edbd2e" fillOpacity=".67"
+          stroke="#513410" strokeWidth="1.5" strokeLinejoin="round" />
+        <path d={path} fill="url(#pencil)" mask="url(#pencil-gaps)" />
+      </g>
     </svg>
   );
 });
