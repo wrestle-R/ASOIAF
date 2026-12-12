@@ -79,8 +79,8 @@ export const REALM_TOUR = Object.freeze([
     house: "House Greyjoy",
     seat: "Pyke",
     color: "#ad9941",
-    desktop: { x: 7.5, y: 49, scale: 2.94, radius: 5.8 },
-    mobile: { x: 15, y: 49, scale: 1.48, radius: 7.5 },
+    desktop: { x: 7.5, y: 52, scale: 2.94, radius: 5.8 },
+    mobile: { x: 15, y: 48, scale: 1.48, radius: 7.5 },
     marker: { desktop: { x: 109, y: 520 }, mobile: { x: 150, y: 817 } },
   }),
   realm({
@@ -116,7 +116,7 @@ export const REALM_TOUR = Object.freeze([
     seat: "Storm’s End",
     color: "#d0a934",
     desktop: { x: 29.5, y: 70, scale: 2.18, radius: 6.8 },
-    mobile: { x: 82, y: 72, scale: 1.42, radius: 8.5 },
+    mobile: { x: 82, y: 69.5, scale: 1.42, radius: 8.5 },
     marker: { desktop: { x: 454, y: 759 }, mobile: { x: 775, y: 1209 } },
   }),
   realm({

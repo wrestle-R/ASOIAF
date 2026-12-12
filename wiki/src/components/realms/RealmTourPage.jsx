@@ -169,9 +169,10 @@ export function RealmTourPage() {
     x: frame.left + frame.translateX + frame.width * frame.scale * marker.x / map.width,
     y: frame.top + frame.translateY + frame.height * frame.scale * marker.y / map.height,
   };
-  const noteBelow = viewport.height > viewport.width
-    ? target.y < 205 || (viewport.height >= 780 && target.y < viewport.height * .52)
-    : target.y < viewport.height * .48 && target.x < viewport.width * .43;
+  const noteBelow = phone && viewport.height > viewport.width
+    ? realm.id === "north" || target.y < 205 || (viewport.height >= 780 && target.y < viewport.height * .52)
+    : realm.id === "iron-islands" || (!phone && realm.id === "stormlands")
+      || (target.y < viewport.height * .48 && target.x < viewport.width * .43);
 
   return (
     <main className="realm-tour">
@@ -204,7 +205,10 @@ export function RealmTourPage() {
         {!complete && (
           <>
             <div className="realm-vignette" aria-hidden="true" />
-            <HouseAnnotation key={realm.id} realm={realm} target={target} viewport={viewport} noteBelow={noteBelow} />
+            <HouseAnnotation
+              key={realm.id} realm={realm} target={target} viewport={viewport}
+              noteBelow={noteBelow} layout={layout} mapScale={frame.width * frame.scale / map.width}
+            />
             <div className={cn("realm-copy story-note", noteBelow && "note-below")} key={`copy-${realm.id}`}>
               <p className="story-tab">Fig. {String(realm.order).padStart(2, "0")}</p>
               <h1 id="realm-title">{realm.name}</h1>

@@ -2,28 +2,45 @@ import { SigilIcon } from "../intro/SigilIcon.jsx";
 
 // Draw in screen space after the camera lands. A shield retains its printed
 // size while the arrow reaches the correct ring on either illustration.
-export function HouseAnnotation({ realm, target, viewport, noteBelow }) {
+export function HouseAnnotation({ realm, target, viewport, noteBelow, layout, mapScale }) {
   const { width, height } = viewport;
   const portrait = height > width;
-  const compact = width <= 880 || height < 540;
+  const mobile = layout === "mobile";
+  const compact = mobile || height <= 540;
   const size = compact ? (portrait && height >= 690 ? 82 : 66) : Math.min(160, Math.round(width * .1));
-  const onLeft = target.x > width * (portrait ? .56 : .595);
+  // Approach the printed ring from the side away from its place name.
+  // The portrait map has different labels and geography.
+  const onLeft = mobile
+    ? realm.id === "dorne" || (portrait && realm.id === "reach") || target.x > width * .56
+    : realm.id === "vale";
   const side = onLeft ? -1 : 1;
-  const x = width * (onLeft ? .265 : .735);
+  const dragonstone = !mobile && realm.id === "crownlands";
+  const right = dragonstone ? .82 : .735;
+  const left = mobile && !portrait ? .41 : .265;
+  const x = width * (onLeft ? left : right);
   const badgeBelow = noteBelow || target.y < height * .55;
   const lowerLimit = height - (noteBelow ? (height < 690 ? 313 : 338) : 210);
-  const y = portrait
+  const y = portrait && mobile
     ? (badgeBelow ? Math.min(lowerLimit, target.y + height * .17) : height * .43)
     : height * (onLeft ? .57 : .41);
   const below = y > target.y;
   const startX = x - side * size * (portrait ? .48 : .61);
   const startY = y + (below ? -.38 : portrait ? .92 : .25) * size;
-  const radius = compact ? 14 : 21;
+  const radius = mobile ? Math.min(14, 15 * mapScale) : Math.min(20, 7.5 * mapScale);
   const dx = startX - target.x;
   const dy = startY - target.y;
   const bend = Math.min(Math.abs(dx) * .34, height * .13);
-  const cx = target.x + dx * .48 + (portrait ? side * Math.min(55, Math.abs(dy) * .4) : 0);
-  const cy = target.y + dy * .45 + (below ? -bend : bend);
+  // Casterly Rock, Pyke and Riverrun are printed just to the right of
+  // their rings. Turn up from underneath, even on very wide screens.
+  const underName = !mobile && ["westerlands", "iron-islands", "riverlands"].includes(realm.id);
+  const turn = underName ? .15 : .48;
+  const cx = target.x + dx * turn + (portrait && mobile ? side * Math.min(55, Math.abs(dy) * .4) : 0);
+  const bendBelow = mobile
+    ? realm.id === "westerlands" || (!portrait && realm.id === "reach")
+    : !onLeft && !dragonstone;
+  const cy = bendBelow
+    ? target.y + Math.max(55, bend)
+    : target.y + dy * .45 + (below || dragonstone ? -bend : bend);
   const angle = Math.atan2(cy - target.y, cx - target.x);
   const endX = target.x + Math.cos(angle) * (radius + 5);
   const endY = target.y + Math.sin(angle) * (radius + 5);

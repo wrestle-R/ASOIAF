@@ -119,6 +119,44 @@ async function assertAnnotation(page, label, expectedSigilSize) {
   }
 }
 
+// Step through the settled frames while paused. The contrast masks feather out
+// past the printed words, so only test the central ink area of each window.
+async function checkLettering(page, label) {
+  await page.evaluate(() => document.fonts.ready);
+  for (const name of REALM_NAMES) {
+    await page.getByRole("button", { name, exact: true }).click();
+    await page.getByRole("heading", { name, exact: true }).waitFor();
+    const collisions = await page.evaluate(() => {
+      const rect = selector => document.querySelector(selector).getBoundingClientRect();
+      const overlaps = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+      const issues = [];
+      const title = rect(".realm-copy");
+      if (overlaps(title, rect(".house-ink"))) issues.push("title covers house name");
+      if (overlaps(title, rect(".realm-sigil"))) issues.push("title covers shield");
+      const labels = [...document.querySelectorAll(".realm-lettering")];
+      if (!labels.length) issues.push("no printed labels");
+      const ink = [...document.querySelectorAll(".story-stroke")].flatMap(path => {
+        const matrix = path.getScreenCTM();
+        const length = path.getTotalLength();
+        return Array.from({ length: 41 }, (_, i) => path.getPointAtLength(length * i / 40).matrixTransform(matrix));
+      });
+      const hasInk = area => ink.some(p => p.x > area.left && p.x < area.right && p.y > area.top && p.y < area.bottom);
+      if (hasInk(title)) issues.push("title covers arrow");
+      for (const node of labels) {
+        const { x, y, width, height } = node.getBoundingClientRect();
+        const area = { left: x + width * .2, right: x + width * .8, top: y + height * .3, bottom: y + height * .7 };
+        for (const selector of [".house-ink", ".realm-sigil", ".realm-copy", ".realm-controls", ".cinematic-header"]) {
+          if (overlaps(area, rect(selector))) issues.push(selector);
+        }
+        if (hasInk(area)) issues.push("arrow or ring");
+      }
+      return issues;
+    });
+    if (collisions.length) failures.push(`${label}: ${name} overlap with ${collisions.join(", ")}`);
+  }
+  await page.getByRole("button", { name: REALM_NAMES[0], exact: true }).click();
+}
+
 async function assertCompleteMap(page, label) {
   try {
     await page.getByRole("button", { name: "Replay", exact: true }).waitFor({ timeout: 40000 });
@@ -281,6 +319,7 @@ try {
       failures.push("tour-desktop: pause did not freeze the realm");
     }
     const pausedTransform = await page.locator(".realm-map-frame").evaluate((node) => getComputedStyle(node).transform);
+    await checkLettering(page, "tour-desktop");
     if (pausedTransform !== initialTransform) failures.push("tour-desktop: camera moved while paused");
     await page.getByRole("button", { name: "Continue", exact: true }).click();
     await page.getByRole("heading", { name: "The Vale", exact: true }).waitFor({ timeout: 5500 });
@@ -334,6 +373,7 @@ try {
       failures.push(`${viewport.name}: camera exposes an empty map edge`);
     }
     await page.screenshot({ path: new URL(`${viewport.name}-north.png`, outputDir).pathname });
+    await checkLettering(page, viewport.name);
     await page.getByRole("button", { name: "Continue", exact: true }).click();
     if (viewport.verifyComplete) {
       for (const [index, realmName] of REALM_NAMES.entries()) {
@@ -350,8 +390,10 @@ try {
     await closeVerifiedContext(context);
   }
 
-  for (const path of ["/map", "/the-page-that-was-promised"]) {
-    const label = path === "/map" ? "retired-map-route" : "unknown-route";
+  for (const path of ["/map", "/docs", "/docs/reading-a-journey", "/the-page-that-was-promised"]) {
+    const label = path.startsWith("/docs")
+      ? path.slice(1).replace("/", "-")
+      : path === "/map" ? "retired-map-route" : "unknown-route";
     const context = await newVerifiedContext({ viewport: { width: 1440, height: 900 } });
     const page = await context.newPage();
     const reportErrors = await collectErrors(page, label);
