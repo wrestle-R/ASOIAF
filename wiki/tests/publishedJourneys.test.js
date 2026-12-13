@@ -51,34 +51,35 @@ beforeAll(async () => {
 });
 
 describe("published character journeys", () => {
-  it("contains the full 203-character catalog and exact Stage 1 split", () => {
+  it("contains the full 203-character catalog and exact audited split", () => {
     const catalog = Object.values(JOURNEY_CATALOG);
     expect(JOURNEY_CATALOG_KEYS).toHaveLength(203);
     expect(new Set(JOURNEY_CATALOG_KEYS).size).toBe(203);
-    expect(catalog.filter((entry) => entry.journeyStatus === "published")).toHaveLength(175);
-    expect(catalog.filter((entry) => entry.journeyStatus === "deferred")).toHaveLength(28);
+    expect(catalog.filter((entry) => entry.journeyStatus === "published")).toHaveLength(203);
+    expect(catalog.filter((entry) => entry.journeyStatus === "deferred")).toHaveLength(0);
     expect(catalog.filter((entry) => entry.journeyStatus === "pending")).toHaveLength(0);
-    expect(PUBLISHED_JOURNEY_KEYS).toHaveLength(175);
-    expect(new Set(PUBLISHED_JOURNEY_KEYS).size).toBe(175);
+    expect(PUBLISHED_JOURNEY_KEYS).toHaveLength(203);
+    expect(new Set(PUBLISHED_JOURNEY_KEYS).size).toBe(203);
     expect(PUBLISHED_JOURNEY_KEYS.every((key) => JOURNEY_CATALOG[key]?.journeyStatus === "published")).toBe(true);
   });
 
-  it("loads aired HOTD routes and keeps unresolved television records deferred", async () => {
+  it("loads all aired HOTD maps with distinct context for offscreen characters", async () => {
     expect(journeys.every(Boolean)).toBe(true);
     for (const journey of journeys) {
       expect(journey.key).toBe(`${journey.seriesSlug}/${journey.characterSlug}`);
       expect(getJourneyCatalogEntry(journey.seriesSlug, journey.characterSlug)?.journeyStatus).toBe("published");
     }
     expect(await loadJourney("house-of-the-dragon", "viserys-i-targaryen")).toMatchObject({
-      coverage: { throughEpisode: "S3E8", completionReason: "series-complete" },
+      coverage: { throughEpisode: "S3E8", completionReason: "season-complete" },
     });
     expect(await loadJourney("house-of-the-dragon", "daeron-targaryen")).toBeTruthy();
-    expect(await loadJourney("house-of-the-dragon", "benjicot-blackwood")).toBeNull();
+    const benjicot = await loadJourney("house-of-the-dragon", "benjicot-blackwood");
+    expect(benjicot.seasons[0].stops[0].depiction).toBe("context");
     expect(getJourneyCatalogEntry("house-of-the-dragon", "viserys-i-targaryen")).toMatchObject({
       journeyStatus: "published",
       journeyCoverage: {
         throughEpisode: "S3E8",
-        completionReason: "series-complete",
+        completionReason: "season-complete",
       },
     });
   });
@@ -88,8 +89,8 @@ describe("published character journeys", () => {
       .filter((entry) => entry.seriesSlug === "house-of-the-dragon");
     const hotdJourneys = journeys.filter((journey) => journey.seriesSlug === "house-of-the-dragon");
     expect(hotdCatalog).toHaveLength(77);
-    expect(hotdJourneys).toHaveLength(74);
-    expect(hotdCatalog.filter((entry) => entry.journeyStatus === "deferred")).toHaveLength(3);
+    expect(hotdJourneys).toHaveLength(77);
+    expect(hotdCatalog.filter((entry) => entry.journeyStatus === "deferred")).toHaveLength(0);
     expect(hotdCatalog.every((entry) => entry.journeyCoverage.throughEpisode === "S3E8")).toBe(true);
     expect(hotdCatalog.every((entry) => entry.journeyCoverage.nextSeason === undefined)).toBe(true);
     expect(hotdJourneys.every((journey) => journey.seasons.every((season) => season.season <= 3))).toBe(true);
@@ -114,7 +115,7 @@ describe("published character journeys", () => {
       for (const season of journey.seasons) {
         expect(season.stops.length).toBeGreaterThan(0);
         for (const stop of season.stops) {
-          expect(["depicted", "officially_inferred"]).toContain(stop.depiction);
+          expect(["depicted", "officially_inferred", "context", "memorial"]).toContain(stop.depiction);
           expect(stop.reviewStatus).toBe("accepted");
           expect(stop.auditDate).toMatch(/^\d{4}-\d{2}-\d{2}$/);
           expect(stop.evidenceType.length).toBeGreaterThan(5);
@@ -196,8 +197,8 @@ describe("published character journeys", () => {
       expect(city.coordinateAudit.sources).toHaveLength(2);
       expect(new Set(city.coordinateAudit.sources.map((source) => source.url)).size).toBe(2);
     }
-    expect(PLACE_COORDINATE_AUDIT.braavos).toBeUndefined();
-    expect(PLACE_COORDINATE_AUDIT.volantis).toBeUndefined();
+    expect(PLACE_COORDINATE_AUDIT.braavos.precision).toBe("approximate");
+    expect(PLACE_COORDINATE_AUDIT.volantis.precision).toBe("approximate");
   });
 
   it("locks printed seats and formerly water-bound anchors", () => {
@@ -234,8 +235,9 @@ describe("published character journeys", () => {
     }
   });
 
-  it("keeps broad regions and transit candidates out of runtime", () => {
+  it("accepts regional stops only for specific episode events", () => {
     const forbiddenPlaceIds = new Set([
+      "green-fork", "southern-narrow-sea", "western-essos", "saltpans",
       "beyond-the-wall", "dorne", "dothraki-sea", "dothraki-sea-camp", "haunted-forest",
       "kingsroad", "lannister-camp", "narrow-sea", "north-road", "outside-castle-black",
       "outside-kings-landing", "red-fork", "riverlands", "shivering-sea", "stormlands",
@@ -243,7 +245,29 @@ describe("published character journeys", () => {
       "westerlands-road", "wildling-camp", "wolfswood",
     ]);
     const stops = journeys.flatMap((journey) => journey.seasons).flatMap((season) => season.stops);
-    expect(stops.every((stop) => !forbiddenPlaceIds.has(stop.placeId))).toBe(true);
+    const regionalEpisodes = {
+      "green-fork": ["S1E9"],
+      "southern-narrow-sea": ["S7E2"],
+      "western-essos": ["S2E8"],
+      "vale-road": ["S4E10"],
+      saltpans: ["S4E10"],
+      kingsroad: ["S2E1", "S2E2"],
+      "wildling-camp": ["S4E10"],
+      "the-gift": ["S3E7", "S3E9"],
+      "dothraki-sea": ["S5E10", "S6E1", "S6E6"],
+      "haunted-forest": ["S6E10", "S7E6", "S8E6"],
+      "summer-sea": ["S6E10"],
+      "sunset-sea": ["S8E6"],
+      "narrow-sea": ["S7E7"],
+      "red-fork": ["S3E1"],
+      riverlands: ["S2E1", "S6E7", "S6E8", "S3E5", "S3E7"],
+      vale: ["S2E8", "S3E1", "S3E2", "S3E6"],
+      wolfswood: ["S5E10"],
+    };
+    for (const stop of stops.filter(s => forbiddenPlaceIds.has(s.placeId))) {
+      expect(regionalEpisodes[stop.placeId], stop.scene).toContain(stop.episode);
+      expect(PLACE_COORDINATE_AUDIT[stop.placeId].precision).toBe("approximate");
+    }
     expect(stops.every((stop) => !/^(The North|The Wall);/.test(stop.scene))).toBe(true);
     expect(stops.every((stop) => stop.reviewStatus === "accepted")).toBe(true);
   });
