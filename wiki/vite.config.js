@@ -32,7 +32,7 @@ function preloadAtlas() {
             link.rel = as ? "preload" : "modulepreload";
             if (as) link.as = as;
             if (as === "image") link.fetchPriority = "high";
-            else link.crossOrigin = "anonymous";
+            if (as !== "image" || journey) link.crossOrigin = "anonymous";
             link.href = url;
             document.head.append(link);
           }

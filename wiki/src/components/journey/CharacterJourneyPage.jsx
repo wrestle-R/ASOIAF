@@ -24,9 +24,9 @@ import {
   getSeasonOrigin,
   getSeasonWaypoints,
   JOURNEY_MAP,
-  MAJOR_CITIES,
   loadJourney,
 } from "../../data/journeys/publishedJourneys.js";
+import { JourneyTerrain, RouteLabels, sizePins } from "./RouteLabels.jsx";
 import { useJourneyMotion } from "./useJourneyMotion.js";
 import { usePlaybackPaused } from "../../hooks/usePlaybackPaused.js";
 import { useCinematicViewport } from "../../hooks/useCinematicViewport.js";
@@ -52,14 +52,18 @@ function pointTransform(point) {
   return point ? `translate(${point.x} ${point.y})` : undefined;
 }
 
+function stopCaption(stop) {
+  return ["context", "memorial"].includes(stop.depiction) ? stop.evidenceType : "";
+}
+
 function completionCopy(journey) {
-  if (journey.coverage.completionReason === "season-complete") {
-    return `The television journey is verified through ${journey.coverage.throughEpisode}. The series is ongoing.`;
+  const last = journey.seasons.at(-1).stops.at(-1);
+  if (stopCaption(last)) {
+    return journey.seasons.length === 1
+      ? last.scene
+      : `${stopCaption(last)} · ${last.episode}. The final marker records this scene.`;
   }
-  if (journey.coverage.completionReason === "character-death") {
-    return `Their television journey is complete and verified through ${journey.coverage.throughEpisode}.`;
-  }
-  return `Their complete television journey is verified through ${journey.coverage.throughEpisode}.`;
+  return `Mapped stops through ${journey.coverage.throughEpisode}. Routes and unmarked locations are approximate.`;
 }
 
 function getUniqueSeasonWaypoints(season) {
@@ -113,6 +117,8 @@ function PendingJourneyPage({ catalogEntry, characterSlug, loadError, onRetry, s
   } : null);
   const [error, setError] = useState(null);
   const [characterLoadAttempt, setCharacterLoadAttempt] = useState(0);
+  const imageRef = useRef(null);
+  const [mapReady, setMapReady] = useState(false);
 
   useCinematicViewport({ enabled: phone });
 
@@ -142,7 +148,7 @@ function PendingJourneyPage({ catalogEntry, characterSlug, loadError, onRetry, s
   const name = character?.name ?? titleFromSlug(characterSlug);
   const unavailable = catalogEntry?.journeyStatus === "deferred";
   const statusCopy = unavailable
-    ? "No defensible on-screen map stop is available through the final Season 3 cutoff."
+    ? `No confirmed map location through ${catalogEntry.journeyCoverage.throughEpisode}.`
     : "This season-by-season journey is being prepared from verified appearances.";
   const statusLabel = unavailable
     ? "TV-canon route pending"
@@ -157,6 +163,9 @@ function PendingJourneyPage({ catalogEntry, characterSlug, loadError, onRetry, s
       <section className="journey-stage pending-journey-stage" aria-labelledby="pending-journey-title">
         <div className="journey-camera is-overview">
           <img
+            ref={imageRef}
+            onLoad={() => setMapReady(true)}
+            crossOrigin="anonymous"
             className="journey-map-image"
             src={JOURNEY_MAP.image}
             alt="Illustrated map of Westeros and Essos"
@@ -165,6 +174,7 @@ function PendingJourneyPage({ catalogEntry, characterSlug, loadError, onRetry, s
             fetchPriority="high"
             draggable="false"
           />
+          <JourneyTerrain imageRef={imageRef} ready={mapReady} />
         </div>
         <div className="journey-vignette" aria-hidden="true" />
         <div className="journey-copy pending-journey-copy">
@@ -224,18 +234,20 @@ function JourneyExperience({ journey }) {
   const overviewPointersRef = useRef(new Map());
   const overviewGestureRef = useRef(null);
   const season = journey.seasons[seasonIndex];
+  const caption = stopCaption(season.stops.at(-1));
   const waypoints = getSeasonWaypoints(season);
   const visibleSeasonStops = getUniqueSeasonWaypoints(season);
   const lastWaypoint = waypoints.at(-1) ?? waypoints[0];
-  const overviewStops = [...new Map(
-    journey.seasons
-      .flatMap((item) => getUniqueSeasonWaypoints(item))
-      .map((place) => [place.id, place]),
-  ).values()];
   const originSeason = complete ? journey.seasons[0] : season;
   const originPlace = getSeasonOrigin(originSeason);
   const originPlaceId = originSeason.continuity?.originPlaceId
     ?? originSeason.stops[0]?.placeId;
+
+  const stops = new Map([[originPlaceId, { ...originPlace, id: originPlaceId }]]);
+  const destinations = complete ? journey.seasons.flatMap(getUniqueSeasonWaypoints) : visibleSeasonStops;
+  for (const point of destinations) stops.set(point.id, point);
+  const routeStops = sizePins([...stops.values()], originPlaceId);
+  const west = routeStops.some(place => place.x < 455 && place.y > 386);
 
   useEffect(() => {
     document.title = `${journey.characterName}'s Journey | A Map of Ice and Fire`;
@@ -683,6 +695,7 @@ function JourneyExperience({ journey }) {
         >
           <img
             ref={mapImageRef}
+            crossOrigin="anonymous"
             className="journey-map-image"
             src={JOURNEY_MAP.image}
             alt="Illustrated map of Westeros and Essos"
@@ -697,26 +710,12 @@ function JourneyExperience({ journey }) {
             }}
             onErrorCapture={() => setMapFailed(true)}
           />
+          <JourneyTerrain imageRef={mapImageRef} ready={autoplayReady} />
           <svg
             className="journey-route-layer"
             viewBox={`0 0 ${JOURNEY_MAP.width} ${JOURNEY_MAP.height}`}
-            aria-label="Journey route and major city reference layer"
+            aria-label={complete ? "All journey stops" : `Season ${season.season} route map`}
           >
-            <g className="journey-city-layer" aria-label="Major cities">
-              {MAJOR_CITIES.map((city) => (
-                <g
-                  className="journey-city"
-                  data-city-id={city.id}
-                  key={city.id}
-                  tabIndex="0"
-                  aria-label={city.name}
-                >
-                  <title>{city.name}</title>
-                  <circle cx={city.x} cy={city.y} r="5" />
-                </g>
-              ))}
-            </g>
-
             {!complete && !reducedMotion && (
               <defs>
                 <mask id={`${maskId}-season-${season.season}`}>
@@ -754,34 +753,29 @@ function JourneyExperience({ journey }) {
               </>
             )}
 
-            {(complete ? overviewStops : visibleSeasonStops).map((place, index) => (
+            {routeStops.map((place) => (
               <circle
                 className={cn(
                   "journey-stop",
+                  place.radius < 13 && "is-close",
+                  place.radius < 6 && "is-small",
                   place.depiction === "officially_inferred" && "journey-stop-inferred",
                 )}
-                key={`${complete ? "all" : season.season}-${index}-${place.id ?? place.name}`}
+                key={place.id}
+                data-journey-origin={place.id === originPlaceId ? "" : undefined}
+                aria-label={place.name}
                 data-place-id={place.id}
                 cx={place.x}
                 cy={place.y}
-                r="13"
+                r={place.radius}
               />
             ))}
 
-            {originPlace && (
-              <circle
-                className="journey-stop"
-                data-journey-origin=""
-                data-place-id={originPlaceId}
-                cx={originPlace.x}
-                cy={originPlace.y}
-                r="13"
-              />
-            )}
+            <RouteLabels stops={routeStops} />
 
             {!complete && (
               <g ref={markerRef} className="journey-marker" transform={markerTransform}>
-                <circle r="8" />
+                <circle r={routeStops.some(place => place.radius < 9) ? 4 : 8} />
               </g>
             )}
           </svg>
@@ -798,14 +792,15 @@ function JourneyExperience({ journey }) {
           </div>
         )}
         <JourneyBackLink />
-        <div className={cn("journey-copy", complete ? "journey-complete-copy" : "story-note")} key={`copy-${complete ? "complete" : season.season}`}>
+        <div className={cn("journey-copy", complete ? "journey-complete-copy" : "story-note", west && !complete && "note-east")} key={`copy-${complete ? "complete" : season.season}`}>
           <p className={cn("journey-kicker", !complete && "story-tab")}>
             {complete
-              ? `Complete journey · verified through ${journey.coverage.throughEpisode}`
+              ? `Journey overview · through ${journey.coverage.throughEpisode}`
               : `Season ${season.season} of ${journey.totalSeasons}`}
           </p>
           <h1 id="journey-title">{journey.characterName}</h1>
           {complete && <p>{completionCopy(journey)}</p>}
+          {!complete && caption && <span className="journey-context">{caption}</span>}
           {!complete && (
             <ol aria-label={`Season ${season.season} route`}>
               {waypoints.map((place, index) => (

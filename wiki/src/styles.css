@@ -273,6 +273,7 @@ button {
 }
 
 .journey-map-image,
+.journey-terrain,
 .journey-route-layer {
   position: absolute;
   inset: 0;
@@ -281,7 +282,7 @@ button {
   height: 100%;
 }
 
-.journey-map-image {
+.journey-map-image, .journey-terrain {
   filter: saturate(0.86) brightness(0.76) contrast(1.04);
   user-select: none;
 }
@@ -350,35 +351,12 @@ button {
   stroke-width: 2;
 }
 
-.journey-city-layer {
-  pointer-events: none;
-}
-
-.journey-city {
-  color: #f3dfb7;
-  pointer-events: auto;
-}
-
-.journey-city circle {
-  fill: #261d16;
-  stroke: currentColor;
-  stroke-width: 2.5;
-}
-
-.journey-city:focus {
-  outline: none;
-}
-
-.journey-city:focus circle {
-  fill: var(--ice);
-  stroke-width: 4;
-}
-
-@media (max-width: 880px) {
-  .journey-city circle {
-    r: 7px;
-  }
-}
+.journey-terrain, .journey-label { pointer-events: none; }
+.journey-stop.is-close { stroke-width: 2.5; stroke-dasharray: 1.5 4; }
+.journey-stop.is-small { stroke-dasharray: none; fill: #191410; }
+.journey-stop[data-journey-origin] { stroke-dasharray: none; }
+.journey-label rect { fill: #171312e8; stroke: #e9cb8666; stroke-width: .8; }
+.journey-label text { font: 600 13px var(--display); fill: #fff3d8; }
 
 .journey-vignette {
   position: absolute;
