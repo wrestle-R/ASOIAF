@@ -81,3 +81,52 @@ catalogue; do not mutate a dataset through an existing connection.
 Filter state lives in the URL, including `status=published` for ready journeys.
 Obsolete catalogue requests are aborted so late responses cannot replace newer
 filter results.
+
+## Character journey data
+
+The catalogue covers 203 characters through Game of Thrones S8E6, House of
+the Dragon S3E8 and A Knight of the Seven Kingdoms S1E6. A season starts
+at the previous mapped endpoint. A gap in season numbers means that the map
+has no intervening stop. The connecting curve illustrates the transition
+and does not establish a particular road, flight or sailing route.
+
+Run these commands from `wiki` to regenerate the data and verify it.
+
+```bash
+npm run prepare:db
+npm run generate:journeys
+npm run check
+node scripts/export-journeys.mjs
+```
+
+The generator reads the Game of Thrones scene index from GitHub. To use a
+local snapshot, run `npm run generate:journeys -- --got-source=/path/to/episodes.json`.
+The v2.1.0 scene index has SHA-256
+`fe0a596f8015c48a0ae010cf9627597d66154369f2351cf89d94df6047a55277`.
+Update the generator and `scripts/journey-scene-reviews.json` when changing
+a stop. Regeneration replaces the character modules and writes a local
+decision log under `md/` in the repository root.
+
+The release export at `.data/journeys.json` contains the map dimensions, the
+places used by the routes and the journeys loaded by the app. Each stop
+includes episode references and source links. Some links establish only
+the episode or cast. The scene notes record stronger evidence and conflicts
+where available. Read `depiction` and `evidenceType` before treating a marker
+as travel. Context markers can identify a house seat or disguise, and
+memorials can mark a burial. The coordinate audit distinguishes printed
+symbols from approximate positions on the illustrated map.
+
+For the full browser audit, start the development server, then run the
+following in a second terminal from `wiki`. Set `VERIFY_BASE_URL` if Vite
+uses another port. Set `GEOMETRY_ONLY=1` to skip saving screenshots.
+
+```bash
+for round in 1 2 3; do
+  AUDIT_ROUND=$round node scripts/audit-journeys.mjs || exit 1
+done
+```
+
+The three rounds cover six viewport sizes. Each size checks 601 character
+seasons and 398 handoffs, including the marker position, visible labels,
+pin spacing and endpoint alignment. Reports go to
+`artifacts/screenshots/journey-recheck/` in the repository root.
