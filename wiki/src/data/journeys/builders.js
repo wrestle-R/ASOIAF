@@ -91,7 +91,7 @@ function freezeStop(stop, context) {
   ));
 
   const depiction = stop.depiction ?? "depicted";
-  if (!["depicted", "officially_inferred"].includes(depiction)) {
+  if (!["depicted", "officially_inferred", "context", "memorial"].includes(depiction)) {
     throw new Error(`${context} has an invalid depiction`);
   }
   if (stop.reviewStatus !== "accepted" || !/^\d{4}-\d{2}-\d{2}$/.test(stop.auditDate ?? "")) {
@@ -116,7 +116,39 @@ function freezeStop(stop, context) {
   });
 }
 
-export function schematicPath(placeIds) {
+// Bends are in illustration pixels. They keep extended sailings offshore
+// without turning a control point into a visit or a label.
+const sailings = {
+  "saltpans/braavos": "C 489 486 498 344 602 320 C 650 309 683 288",
+  "kings-landing/western-essos": "C 523 704 622 747",
+  "western-essos/gullet": "C 651 756 625 709",
+  "water-gardens/southern-narrow-sea": "C 550 966 567 892",
+  "kings-landing/southern-narrow-sea": "C 494 715 535 707",
+  "southern-narrow-sea/kings-landing": "C 535 707 494 715",
+  "qarth/astapor": "C 1218 1003 1140 1033 1105 941 C 1082 883 1157 846 1113 815 C 1072 786 1034 793",
+  "water-gardens/kings-landing": "C 536 958 568 901 554 807 C 546 707 515 704",
+  "kings-landing/water-gardens": "C 515 704 546 707 554 807 C 568 901 536 958",
+  "water-gardens/blackwater-bay": "C 536 958 568 901 554 807 C 550 767 542 737",
+  "blackwater-bay/water-gardens": "C 542 737 550 767 554 807 C 568 901 536 958",
+  "water-gardens/dragonstone": "C 548 959 571 904 578 788 C 582 731 594 643",
+  "off-tarth/water-gardens": "C 579 874 538 941",
+  "castle-stokeworth/off-tarth": "C 540 707 541 718",
+  "kings-landing/stepstones": "C 531 693 580 731",
+  "stepstones/kings-landing": "C 580 731 531 693",
+  "stepstones/driftmark": "C 570 825 553 736",
+  "pyke/volantis": "C 24 540 18 701 24 858 C 28 1040 619 1025 755 946 C 858 886 906 872",
+  "pyke/kings-landing": "C 24 540 18 701 24 858 C 28 1015 489 1030 555 924 C 621 810 537 696",
+  "dragonstone/casterly-rock": "C 534 772 614 972 449 986 C 233 1011 33 978 24 839 C 17 741 37 691",
+  "kings-landing/dragonstone": "C 517 724 550 689",
+  "dragonstone/kings-landing": "C 550 689 517 724",
+  "kings-landing/sunset-sea": "C 550 689 614 756 556 918 C 512 1011 167 1040 65 949 C 24 905 15 744",
+  "meereen/summer-sea": "C 1190 720 1160 949 1091 1036 C 1035 1058 951 1053 899 1002 C 851 959 755 947",
+  "summer-sea/dragonstone": "C 570 918 532 755",
+  "eastwatch/blackwater-bay": "C 575 133 534 529",
+  "eastwatch/kings-landing": "C 570 137 524 455 534 637 C 552 722 475 701",
+};
+
+export function schematicPath(placeIds, offset = 0) {
   const points = placeIds.map((placeId) => {
     const place = PLACES[placeId];
     if (!place) throw new Error(`Unknown journey place: ${placeId}`);
@@ -129,11 +161,13 @@ export function schematicPath(placeIds) {
 
   return points.slice(1).reduce((path, point, index) => {
     const previous = points[index];
+    const sailing = sailings[placeIds[index] + "/" + placeIds[index + 1]];
+    if (sailing) return `${path} ${sailing} ${point.x} ${point.y}`;
     const dx = point.x - previous.x;
     const dy = point.y - previous.y;
     const length = Math.max(Math.hypot(dx, dy), 1);
     const bend = Math.min(26, Math.max(7, length * 0.055))
-      * (index % 2 === 0 ? 1 : -1);
+      * ((index + offset) % 2 === 0 ? 1 : -1);
     const normalX = -dy / length;
     const normalY = dx / length;
     const controlOneX = previous.x + dx * 0.34 + normalX * bend;
@@ -171,9 +205,9 @@ function cameraFor(placeIds) {
   });
 }
 
-function makeSegment(fromPlaceId, toPlaceId, kind) {
+function makeSegment(fromPlaceId, toPlaceId, kind, index = 0) {
   const stationary = fromPlaceId === toPlaceId;
-  const path = schematicPath(stationary ? [fromPlaceId] : [fromPlaceId, toPlaceId]);
+  const path = schematicPath(stationary ? [fromPlaceId] : [fromPlaceId, toPlaceId], index);
 
   return Object.freeze({
     fromPlaceId,
@@ -228,6 +262,7 @@ function buildSeason(item, journeyKey, previousSeason = null) {
       stops[index].depiction === "officially_inferred"
         ? "officially-inferred-route"
         : "depicted-route",
+      routeSegments.length,
     ));
   }
 
