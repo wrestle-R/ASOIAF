@@ -49,7 +49,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -71,7 +71,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "crossroads-inn",
+          "appearances": [
+            {
+              "episode": "S1E4",
+              "scene": "The Riverlands — Crossroads Inn; scene begins 0:51:27.",
+              "source": {
+                "title": "Game of Thrones S1E4: “Cripples, Bastards, and Broken Things” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-1/4-cripples-bastards-and-broken-things"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S1E4",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "eyrie",
@@ -117,7 +139,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "the-twins",
@@ -139,10 +161,10 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
-          "placeId": "riverrun",
+          "placeId": "whispering-wood",
           "appearances": [
             {
               "episode": "S1E9",
@@ -161,7 +183,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -171,7 +193,7 @@ export default createJourney({
       "summary": "",
       "stops": [
         {
-          "placeId": "storms-end",
+          "placeId": "renlys-camp",
           "appearances": [
             {
               "episode": "S2E3",
@@ -214,7 +236,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -255,11 +277,23 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "riverrun",
           "appearances": [
+            {
+              "episode": "S3E3",
+              "scene": "The Riverlands — Riverrun; scene begins 0:01:55.",
+              "source": {
+                "title": "Game of Thrones S3E3: “Walk of Punishment” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/3-walk-of-punishment"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E3",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
             {
               "episode": "S3E5",
               "scene": "The Riverlands — Riverrun; scene begins 0:21:07.",
@@ -289,7 +323,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "the-twins",
@@ -311,7 +345,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

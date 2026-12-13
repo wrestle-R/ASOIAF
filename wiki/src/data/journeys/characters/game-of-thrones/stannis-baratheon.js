@@ -49,10 +49,10 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
-          "placeId": "storms-end",
+          "placeId": "renlys-camp",
           "appearances": [
             {
               "episode": "S2E4",
@@ -83,7 +83,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "blackwater-bay",
@@ -117,7 +117,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -139,7 +139,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "dragonstone",
@@ -161,7 +161,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -238,7 +238,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -279,7 +279,51 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "braavos",
+          "appearances": [
+            {
+              "episode": "S4E6",
+              "scene": "Braavos; scene begins 0:01:54.",
+              "source": {
+                "title": "Game of Thrones S4E6: “The Laws of Gods and Men” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/6-the-laws-of-gods-and-men"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "wildling-camp",
+          "appearances": [
+            {
+              "episode": "S4E10",
+              "scene": "North of the Wall — The Wall; scene begins 0:11:06.",
+              "source": {
+                "title": "Game of Thrones S4E10: “The Children” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/10-the-children"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "castle-black",
@@ -301,7 +345,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -378,7 +422,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "wolfswood",
+          "appearances": [
+            {
+              "episode": "S5E10",
+              "scene": "The North — The Wolfswood; scene begins 0:16:25.",
+              "source": {
+                "title": "Game of Thrones S5E10: “Mother's Mercy” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/10-mothers-mercy"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     }

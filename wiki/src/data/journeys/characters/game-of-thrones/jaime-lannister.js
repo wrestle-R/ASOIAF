@@ -37,7 +37,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winterfell",
@@ -71,7 +71,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -117,10 +117,10 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
-          "placeId": "riverrun",
+          "placeId": "whispering-wood",
           "appearances": [
             {
               "episode": "S1E9",
@@ -139,7 +139,36 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "season": 2,
+      "title": "Season 2",
+      "summary": "",
+      "stops": [
+        {
+          "placeId": "riverlands",
+          "appearances": [
+            {
+              "episode": "S2E1",
+              "scene": "The Riverlands — Camp of the North; scene begins 0:32:14.",
+              "source": {
+                "title": "Game of Thrones S2E1: “The North Remembers” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-2/1-the-north-remembers"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S2E1",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -151,6 +180,42 @@ export default createJourney({
         {
           "placeId": "harrenhal",
           "appearances": [
+            {
+              "episode": "S3E5",
+              "scene": "The Riverlands — Harrenhal; scene begins 0:12:24.",
+              "source": {
+                "title": "Game of Thrones S3E5: “Kissed by Fire” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/5-kissed-by-fire"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E5",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S3E6",
+              "scene": "The Riverlands — Harrenhal; scene begins 0:31:25.",
+              "source": {
+                "title": "Game of Thrones S3E6: “The Climb” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/6-the-climb"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S3E7",
+              "scene": "The Riverlands — Harrenhal; scene begins 0:32:19.",
+              "source": {
+                "title": "Game of Thrones S3E7: “The Bear and the Maiden Fair” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/7-the-bear-and-the-maiden-fair"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
             {
               "episode": "S3E7",
               "scene": "The Riverlands — Harrenhal; scene begins 0:52:11.",
@@ -168,7 +233,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -190,7 +255,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -315,7 +380,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -356,7 +421,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "castle-stokeworth",
@@ -378,10 +443,10 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
-          "placeId": "tarth",
+          "placeId": "off-tarth",
           "appearances": [
             {
               "episode": "S5E4",
@@ -400,7 +465,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "water-gardens",
@@ -446,7 +511,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -523,7 +588,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "riverrun",
@@ -557,7 +622,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "the-twins",
@@ -579,7 +644,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -601,7 +666,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -654,7 +719,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "highgarden",
@@ -688,7 +753,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "blackwater-rush",
@@ -722,7 +787,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -753,7 +818,31 @@ export default createJourney({
             },
             {
               "episode": "S7E7",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 0:15:18.",
+              "source": {
+                "title": "Game of Thrones S7E7: “The Dragon and the Wolf” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/7-the-dragon-and-the-wolf"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S7E7",
               "scene": "The Crownlands — King's Landing; scene begins 0:31:42.",
+              "source": {
+                "title": "Game of Thrones S7E7: “The Dragon and the Wolf” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/7-the-dragon-and-the-wolf"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S7E7",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 0:41:21.",
               "source": {
                 "title": "Game of Thrones S7E7: “The Dragon and the Wolf” — HBO",
                 "url": "https://www.hbo.com/game-of-thrones/season-7/7-the-dragon-and-the-wolf"
@@ -774,13 +863,25 @@ export default createJourney({
                 "title": "Scene-level location index for S7E7",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
+            },
+            {
+              "episode": "S7E7",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 1:07:06.",
+              "source": {
+                "title": "Game of Thrones S7E7: “The Dragon and the Wolf” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/7-the-dragon-and-the-wolf"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
             }
           ],
           "depiction": "depicted",
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -790,7 +891,7 @@ export default createJourney({
       "summary": "",
       "stops": [
         {
-          "placeId": "winter-town",
+          "placeId": "winterfell",
           "appearances": [
             {
               "episode": "S8E1",
@@ -803,17 +904,7 @@ export default createJourney({
                 "title": "Scene-level location index for S8E1",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "winterfell",
-          "appearances": [
+            },
             {
               "episode": "S8E1",
               "scene": "The North — Winterfell; scene begins 0:53:29.",
@@ -867,7 +958,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winter-town",
@@ -889,7 +980,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winterfell",
@@ -911,7 +1002,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -945,7 +1036,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

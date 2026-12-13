@@ -73,7 +73,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -138,7 +138,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "braavos",
+          "appearances": [
+            {
+              "episode": "S5E9",
+              "scene": "Braavos; scene begins 0:20:47.",
+              "source": {
+                "title": "Game of Thrones S5E9: “The Dance of Dragons” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/9-the-dance-of-dragons"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E9",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -203,7 +225,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

@@ -18,7 +18,7 @@ export default createJourney({
       "summary": "",
       "stops": [
         {
-          "placeId": "storms-end",
+          "placeId": "renlys-camp",
           "appearances": [
             {
               "episode": "S2E3",
@@ -61,7 +61,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -70,6 +70,52 @@ export default createJourney({
       "title": "Season 3",
       "summary": "",
       "stops": [
+        {
+          "placeId": "harrenhal",
+          "appearances": [
+            {
+              "episode": "S3E5",
+              "scene": "The Riverlands — Harrenhal; scene begins 0:12:24.",
+              "source": {
+                "title": "Game of Thrones S3E5: “Kissed by Fire” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/5-kissed-by-fire"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E5",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S3E6",
+              "scene": "The Riverlands — Harrenhal; scene begins 0:31:25.",
+              "source": {
+                "title": "Game of Thrones S3E6: “The Climb” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/6-the-climb"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S3E7",
+              "scene": "The Riverlands — Harrenhal; scene begins 0:32:19.",
+              "source": {
+                "title": "Game of Thrones S3E7: “The Bear and the Maiden Fair” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/7-the-bear-and-the-maiden-fair"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
         {
           "placeId": "kings-landing",
           "appearances": [
@@ -90,7 +136,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -143,7 +189,51 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "crossroads-inn",
+          "appearances": [
+            {
+              "episode": "S4E7",
+              "scene": "The Riverlands — Crossroads Inn; scene begins 0:31:09.",
+              "source": {
+                "title": "Game of Thrones S4E7: “Mockingbird” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/7-mockingbird"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "vale-road",
+          "appearances": [
+            {
+              "episode": "S4E10",
+              "scene": "Brienne and Podrick find Arya and the Hound on the road near the Eyrie; scene begins 0:41:22.",
+              "source": {
+                "title": "Game of Thrones S4E10 • The Children, screenplay, roadside encounter",
+                "url": "https://storyfactory.uk/wp-content/uploads/2019/05/Game-of-Thrones-S04E10-The-Children.pdf"
+              },
+              "evidence": {
+                "title": "Scene index for The Children",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "Regional placement",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -172,7 +262,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winter-town",
@@ -194,7 +284,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winterfell",
@@ -216,7 +306,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "wolfswood",
+          "appearances": [
+            {
+              "episode": "S5E10",
+              "scene": "The North — The Wolfswood; scene begins 0:17:57.",
+              "source": {
+                "title": "Game of Thrones S5E10: “Mother's Mercy” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/10-mothers-mercy"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -245,7 +357,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "moles-town",
@@ -267,7 +379,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "castle-black",
@@ -289,7 +401,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "riverrun",
@@ -311,7 +423,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -376,7 +488,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "kings-landing",
+          "appearances": [
+            {
+              "episode": "S7E7",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 0:09:57.",
+              "source": {
+                "title": "Game of Thrones S7E7: “The Dragon and the Wolf” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/7-the-dragon-and-the-wolf"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -441,11 +575,23 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
           "appearances": [
+            {
+              "episode": "S8E6",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 0:45:58.",
+              "source": {
+                "title": "Game of Thrones S8E6: “The Iron Throne” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-8/6-the-iron-throne"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S8E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
             {
               "episode": "S8E6",
               "scene": "The Crownlands — King's Landing; scene begins 1:05:55.",
@@ -463,7 +609,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

@@ -37,7 +37,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -102,7 +102,36 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "season": 6,
+      "title": "Season 6",
+      "summary": "",
+      "stops": [
+        {
+          "placeId": "riverlands",
+          "appearances": [
+            {
+              "episode": "S6E8",
+              "scene": "The Riverlands — Forest; scene begins 0:48:25.",
+              "source": {
+                "title": "Game of Thrones S6E8: “No One” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-6/8-no-one"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S6E8",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -125,7 +154,39 @@ export default createJourney({
                 "title": "Scene-level location index for S7E5",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
-            },
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "haunted-forest",
+          "appearances": [
+            {
+              "episode": "S7E6",
+              "scene": "North of the Wall — The Haunted Forest; scene begins 0:04:17.",
+              "source": {
+                "title": "Game of Thrones S7E6: “Beyond the Wall” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/6-beyond-the-wall"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "eastwatch",
+          "appearances": [
             {
               "episode": "S7E6",
               "scene": "The Wall — Eastwatch; scene begins 0:59:21.",
@@ -155,7 +216,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -184,7 +245,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winterfell",
@@ -230,7 +291,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

@@ -18,6 +18,40 @@ export default createJourney({
       "summary": "",
       "stops": [
         {
+          "placeId": "crossroads-inn",
+          "appearances": [
+            {
+              "episode": "S3E2",
+              "scene": "The Riverlands — Crossroads Inn; scene begins 0:48:46.",
+              "source": {
+                "title": "Game of Thrones S3E2: “Dark Wings, Dark Words” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/2-dark-wings-dark-words"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E2",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S3E3",
+              "scene": "The Riverlands — Crossroads Inn; scene begins 0:12:22.",
+              "source": {
+                "title": "Game of Thrones S3E3: “Walk of Punishment” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/3-walk-of-punishment"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E3",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
+        {
           "placeId": "hollow-hill",
           "appearances": [
             {
@@ -73,7 +107,36 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "season": 6,
+      "title": "Season 6",
+      "summary": "",
+      "stops": [
+        {
+          "placeId": "riverlands",
+          "appearances": [
+            {
+              "episode": "S6E8",
+              "scene": "The Riverlands — Forest; scene begins 0:48:25.",
+              "source": {
+                "title": "Game of Thrones S6E8: “No One” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-6/8-no-one"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S6E8",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -102,7 +165,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "haunted-forest",
+          "appearances": [
+            {
+              "episode": "S7E6",
+              "scene": "North of the Wall — The Haunted Forest; scene begins 0:04:17.",
+              "source": {
+                "title": "Game of Thrones S7E6: “Beyond the Wall” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/6-beyond-the-wall"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     }

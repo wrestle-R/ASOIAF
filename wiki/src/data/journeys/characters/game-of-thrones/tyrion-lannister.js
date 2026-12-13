@@ -49,7 +49,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "castle-black",
@@ -71,7 +71,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winterfell",
@@ -93,7 +93,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "crossroads-inn",
+          "appearances": [
+            {
+              "episode": "S1E4",
+              "scene": "The Riverlands — Crossroads Inn; scene begins 0:51:27.",
+              "source": {
+                "title": "Game of Thrones S1E4: “Cripples, Bastards, and Broken Things” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-1/4-cripples-bastards-and-broken-things"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S1E4",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "eyrie",
@@ -127,7 +149,53 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "green-fork",
+          "appearances": [
+            {
+              "episode": "S1E9",
+              "scene": "The Riverlands — Lannister Camp; scene begins 0:23:19.",
+              "source": {
+                "title": "Game of Thrones S1E9: “Baelor” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-1/9-baelor"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S1E9",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S1E9",
+              "scene": "The Riverlands — Battlefield; scene begins 0:44:52.",
+              "source": {
+                "title": "Game of Thrones S1E9: “Baelor” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-1/9-baelor"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S1E9",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S1E10",
+              "scene": "The Riverlands — Lannister Camp; scene begins 0:19:23.",
+              "source": {
+                "title": "Game of Thrones S1E10: “Fire and Blood” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-1/10-fire-and-blood"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S1E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -264,7 +332,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -389,7 +457,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -502,7 +570,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -525,16 +593,38 @@ export default createJourney({
                 "title": "Scene-level location index for S5E1",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
-            },
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "volantis",
+          "appearances": [
             {
-              "episode": "S5E2",
-              "scene": "Pentos — Pentos to Volantis; scene begins 0:28:34.",
+              "episode": "S5E3",
+              "scene": "Volantis; scene begins 0:52:42.",
               "source": {
-                "title": "Game of Thrones S5E2: “The House of Black and White” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-5/2-the-house-of-black-and-white"
+                "title": "Game of Thrones S5E3: “High Sparrow” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/3-high-sparrow"
               },
               "evidence": {
-                "title": "Scene-level location index for S5E2",
+                "title": "Scene-level location index for S5E3",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S5E4",
+              "scene": "Volantis; scene begins 0:03:27.",
+              "source": {
+                "title": "Game of Thrones S5E4: “Sons of the Harpy” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/4-sons-of-the-harpy"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E4",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
             }
@@ -543,7 +633,99 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "valyria",
+          "appearances": [
+            {
+              "episode": "S5E5",
+              "scene": "Valyria; scene begins 0:48:50.",
+              "source": {
+                "title": "Game of Thrones S5E5: “Kill the Boy” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/5-kill-the-boy"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E5",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S5E6",
+              "scene": "Valyria — Slaver's Bay; scene begins 0:09:41.",
+              "source": {
+                "title": "Game of Thrones S5E6: “Unbowed, Unbent, Unbroken” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/6-unbowed-unbent-unbroken"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "meereen",
+          "appearances": [
+            {
+              "episode": "S5E7",
+              "scene": "Meereen; scene begins 0:46:00.",
+              "source": {
+                "title": "Game of Thrones S5E7: “The Gift” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/7-the-gift"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S5E8",
+              "scene": "Meereen; scene begins 0:03:34.",
+              "source": {
+                "title": "Game of Thrones S5E8: “Hardhome” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/8-hardhome"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E8",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S5E9",
+              "scene": "Meereen; scene begins 0:37:02.",
+              "source": {
+                "title": "Game of Thrones S5E9: “The Dance of Dragons” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/9-the-dance-of-dragons"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E9",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S5E10",
+              "scene": "Meereen; scene begins 0:34:03.",
+              "source": {
+                "title": "Game of Thrones S5E10: “Mother's Mercy” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/10-mothers-mercy"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -656,7 +838,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "summer-sea",
+          "appearances": [
+            {
+              "episode": "S6E10",
+              "scene": "Tyrion, Varys and Missandei accompany Daenerys on the lead vessel as the fleet crosses the Summer Sea; scene begins 1:09:36.",
+              "source": {
+                "title": "Game of Thrones S6E10 • ScreenScripts, scene 69",
+                "url": "https://screenscripts.com/game-of-thrones/s06e10_the_winds_of_winter/#S69"
+              },
+              "evidence": {
+                "title": "Lancaster scene index",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "Scene cross-check",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -721,7 +925,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "blackwater-rush",
@@ -755,7 +959,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "dragonstone",
@@ -777,7 +981,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -799,7 +1003,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "dragonstone",
@@ -833,7 +1037,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "blackwater-bay",
@@ -855,14 +1059,38 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
           "appearances": [
             {
               "episode": "S7E7",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 0:09:23.",
+              "source": {
+                "title": "Game of Thrones S7E7: “The Dragon and the Wolf” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/7-the-dragon-and-the-wolf"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S7E7",
               "scene": "The Crownlands — King's Landing; scene begins 0:31:22.",
+              "source": {
+                "title": "Game of Thrones S7E7: “The Dragon and the Wolf” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/7-the-dragon-and-the-wolf"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S7E7",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 0:41:02.",
               "source": {
                 "title": "Game of Thrones S7E7: “The Dragon and the Wolf” — HBO",
                 "url": "https://www.hbo.com/game-of-thrones/season-7/7-the-dragon-and-the-wolf"
@@ -877,7 +1105,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "dragonstone",
@@ -899,7 +1127,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "narrow-sea",
+          "appearances": [
+            {
+              "episode": "S7E7",
+              "scene": "The Narrow Sea; scene begins 1:12:01.",
+              "source": {
+                "title": "Game of Thrones S7E7: “The Dragon and the Wolf” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/7-the-dragon-and-the-wolf"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -928,7 +1178,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winterfell",
@@ -986,7 +1236,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winter-town",
@@ -1008,7 +1258,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winterfell",
@@ -1030,7 +1280,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "dragonstone",
@@ -1052,7 +1302,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -1074,7 +1324,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "dragonstone",
@@ -1096,29 +1346,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "blackwater-bay",
           "appearances": [
             {
               "episode": "S8E5",
-              "scene": "The Crownlands — Blackwater Bay; scene begins 0:21:44.",
+              "scene": "Jon and Tyrion approach the shore by boat. Davos waits at the camp below the capital; scene begins 0:21:44.",
               "source": {
-                "title": "Game of Thrones S8E5: “The Bells” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-8/5-the-bells"
+                "title": "Game of Thrones S8E5 • ScreenScripts, scene 11",
+                "url": "https://screenscripts.com/game-of-thrones/s08e05_the_bells/#S11"
               },
               "evidence": {
-                "title": "Scene-level location index for S8E5",
+                "title": "Lancaster scene index",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
             }
           ],
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -1149,6 +1399,18 @@ export default createJourney({
             },
             {
               "episode": "S8E6",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 0:44:56.",
+              "source": {
+                "title": "Game of Thrones S8E6: “The Iron Throne” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-8/6-the-iron-throne"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S8E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S8E6",
               "scene": "The Crownlands — King's Landing; scene begins 0:58:29.",
               "source": {
                 "title": "Game of Thrones S8E6: “The Iron Throne” — HBO",
@@ -1164,7 +1426,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

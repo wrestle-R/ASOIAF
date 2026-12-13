@@ -31,49 +31,13 @@ export default createJourney({
                 "title": "Scene-level location index for S2E4",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
-            },
-            {
-              "episode": "S2E6",
-              "scene": "The Westerlands — Camp of the North; scene begins 0:41:50.",
-              "source": {
-                "title": "Game of Thrones S2E6: “The Old Gods and the New” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-2/6-the-old-gods-and-the-new"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S2E6",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            },
-            {
-              "episode": "S2E7",
-              "scene": "The Westerlands — Camp of the North; scene begins 0:18:54.",
-              "source": {
-                "title": "Game of Thrones S2E7: “A Man Without Honor” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-2/7-a-man-without-honor"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S2E7",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            },
-            {
-              "episode": "S2E8",
-              "scene": "The Westerlands — Camp of the North; scene begins 0:33:50.",
-              "source": {
-                "title": "Game of Thrones S2E8: “The Prince of Winterfell” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-2/8-the-prince-of-winterfell"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S2E8",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
             }
           ],
           "depiction": "depicted",
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -150,7 +114,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "the-twins",
@@ -184,7 +148,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -213,7 +177,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "moat-cailin",
@@ -235,7 +199,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -300,7 +264,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -341,7 +305,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

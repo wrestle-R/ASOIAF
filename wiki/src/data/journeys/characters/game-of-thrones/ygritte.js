@@ -73,7 +73,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -102,7 +102,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "the-fist",
@@ -124,10 +124,10 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
-          "placeId": "castle-black",
+          "placeId": "wall-crossing",
           "appearances": [
             {
               "episode": "S3E6",
@@ -146,7 +146,65 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "the-gift",
+          "appearances": [
+            {
+              "episode": "S3E7",
+              "scene": "The Wall — The Gift; scene begins 0:02:06.",
+              "source": {
+                "title": "Game of Thrones S3E7: “The Bear and the Maiden Fair” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/7-the-bear-and-the-maiden-fair"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S3E7",
+              "scene": "The North — The Gift; scene begins 0:09:28.",
+              "source": {
+                "title": "Game of Thrones S3E7: “The Bear and the Maiden Fair” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/7-the-bear-and-the-maiden-fair"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S3E9",
+              "scene": "The North — The Gift; scene begins 0:15:52.",
+              "source": {
+                "title": "Game of Thrones S3E9: “The Rains of Castamere” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/9-the-rains-of-castamere"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E9",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S3E10",
+              "scene": "The North — The Gift; scene begins 0:40:55.",
+              "source": {
+                "title": "Game of Thrones S3E10: “Mhysa” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/10-mhysa"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -175,7 +233,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "castle-black",
@@ -197,7 +255,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

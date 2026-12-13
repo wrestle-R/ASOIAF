@@ -49,7 +49,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "castle-black",
@@ -71,7 +71,65 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "season": 6,
+      "title": "Season 6",
+      "summary": "",
+      "stops": [
+        {
+          "placeId": "haunted-forest",
+          "appearances": [
+            {
+              "episode": "S6E10",
+              "scene": "North of the Wall — The Haunted Forest; scene begins 0:56:05.",
+              "source": {
+                "title": "Game of Thrones S6E10: “The Winds of Winter” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-6/10-the-winds-of-winter"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S6E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "season": 7,
+      "title": "Season 7",
+      "summary": "",
+      "stops": [
+        {
+          "placeId": "haunted-forest",
+          "appearances": [
+            {
+              "episode": "S7E6",
+              "scene": "North of the Wall — The Haunted Forest; scene begins 0:58:03.",
+              "source": {
+                "title": "Game of Thrones S7E6: “Beyond the Wall” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/6-beyond-the-wall"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     }

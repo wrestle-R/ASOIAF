@@ -37,7 +37,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "the-fist",
@@ -59,7 +59,48 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "season": 4,
+      "title": "Season 4",
+      "summary": "",
+      "stops": [
+        {
+          "placeId": "wildling-camp",
+          "appearances": [
+            {
+              "episode": "S4E10",
+              "scene": "North of the Wall — The Haunted Forest; scene begins 0:04:04.",
+              "source": {
+                "title": "Game of Thrones S4E10: “The Children” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/10-the-children"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S4E10",
+              "scene": "North of the Wall — The Wall; scene begins 0:09:18.",
+              "source": {
+                "title": "Game of Thrones S4E10: “The Children” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/10-the-children"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -88,7 +129,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

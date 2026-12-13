@@ -70,7 +70,7 @@ export default createJourney({
             },
             {
               "episode": "S1E4",
-              "scene": "The North — Winterfell; scene begins 0:01:47.",
+              "scene": "The North — Winterfell; scene begins 0:02:36.",
               "source": {
                 "title": "Game of Thrones S1E4: “Cripples, Bastards, and Broken Things” — HBO",
                 "url": "https://www.hbo.com/game-of-thrones/season-1/4-cripples-bastards-and-broken-things"
@@ -94,7 +94,7 @@ export default createJourney({
             },
             {
               "episode": "S1E6",
-              "scene": "The North — Winterfell; scene begins 0:07:50.",
+              "scene": "The North — Winterfell; scene begins 0:08:25.",
               "source": {
                 "title": "Game of Thrones S1E6: “A Golden Crown” — HBO",
                 "url": "https://www.hbo.com/game-of-thrones/season-1/6-a-golden-crown"
@@ -118,7 +118,7 @@ export default createJourney({
             },
             {
               "episode": "S1E10",
-              "scene": "The North — Winterfell; scene begins 0:03:25.",
+              "scene": "The North — Winterfell; scene begins 0:03:53.",
               "source": {
                 "title": "Game of Thrones S1E10: “Fire and Blood” — HBO",
                 "url": "https://www.hbo.com/game-of-thrones/season-1/10-fire-and-blood"
@@ -133,7 +133,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -222,7 +222,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -231,6 +231,28 @@ export default createJourney({
       "title": "Season 3",
       "summary": "",
       "stops": [
+        {
+          "placeId": "the-gift",
+          "appearances": [
+            {
+              "episode": "S3E9",
+              "scene": "The North — The Gift; scene begins 0:14:44.",
+              "source": {
+                "title": "Game of Thrones S3E9: “The Rains of Castamere” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/9-the-rains-of-castamere"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E9",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
         {
           "placeId": "nightfort",
           "appearances": [
@@ -251,7 +273,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -292,7 +314,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "three-eyed-raven-cave",
+          "appearances": [
+            {
+              "episode": "S4E10",
+              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:34:31.",
+              "source": {
+                "title": "Game of Thrones S4E10: “The Children” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/10-the-children"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -315,83 +359,7 @@ export default createJourney({
                 "title": "Scene-level location index for S6E2",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "winterfell",
-          "appearances": [
-            {
-              "episode": "S6E2",
-              "scene": "The North — Winterfell; scene begins 0:05:24.",
-              "source": {
-                "title": "Game of Thrones S6E2: “Home” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/2-home"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E2",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
-            {
-              "episode": "S6E2",
-              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:07:29.",
-              "source": {
-                "title": "Game of Thrones S6E2: “Home” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/2-home"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E2",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "tower-of-joy",
-          "appearances": [
-            {
-              "episode": "S6E3",
-              "scene": "Dorne — Tower of Joy; scene begins 0:15:04.",
-              "source": {
-                "title": "Game of Thrones S6E3: “Oathbreaker” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/3-oathbreaker"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E3",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
+            },
             {
               "episode": "S6E3",
               "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:20:27.",
@@ -421,564 +389,14 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
-          "placeId": "lands-of-always-winter",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Lands of Always Winter; scene begins 0:19:22.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:19:32.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "lands-of-always-winter",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Lands of Always Winter; scene begins 0:19:35.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:19:41.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "lands-of-always-winter",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Lands of Always Winter; scene begins 0:19:43.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:20:15.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "lands-of-always-winter",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Lands of Always Winter; scene begins 0:20:17.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:20:37.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "lands-of-always-winter",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Lands of Always Winter; scene begins 0:40:10.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:42:26.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "winterfell",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "The North — Winterfell; scene begins 0:50:44.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:50:57.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "winterfell",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "The North — Winterfell; scene begins 0:52:16.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:52:31.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "winterfell",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "The North — Winterfell; scene begins 0:53:21.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:53:26.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "winterfell",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "The North — Winterfell; scene begins 0:53:31.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:53:45.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "winterfell",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "The North — Winterfell; scene begins 0:55:06.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:55:20.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "winterfell",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "The North — Winterfell; scene begins 0:56:52.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:57:07.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "winterfell",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "The North — Winterfell; scene begins 0:57:20.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "three-eyed-raven-cave",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:57:44.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "winterfell",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "The North — Winterfell; scene begins 0:58:23.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "tower-of-joy",
+          "placeId": "haunted-forest",
           "appearances": [
             {
               "episode": "S6E10",
-              "scene": "Dorne — Tower of Joy; scene begins 0:58:17.",
+              "scene": "North of the Wall — The Haunted Forest; scene begins 0:56:05.",
               "source": {
                 "title": "Game of Thrones S6E10: “The Winds of Winter” — HBO",
                 "url": "https://www.hbo.com/game-of-thrones/season-6/10-the-winds-of-winter"
@@ -993,7 +411,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -1002,6 +420,28 @@ export default createJourney({
       "title": "Season 7",
       "summary": "",
       "stops": [
+        {
+          "placeId": "castle-black",
+          "appearances": [
+            {
+              "episode": "S7E1",
+              "scene": "North of the Wall — The Wall; scene begins 0:11:19.",
+              "source": {
+                "title": "Game of Thrones S7E1: “Dragonstone” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/1-dragonstone"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E1",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
         {
           "placeId": "winterfell",
           "appearances": [
@@ -1058,51 +498,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "tower-of-joy",
-          "appearances": [
-            {
-              "episode": "S7E7",
-              "scene": "Dorne — Tower of Joy; scene begins 1:12:11.",
-              "source": {
-                "title": "Game of Thrones S7E7: “The Dragon and the Wolf” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-7/7-the-dragon-and-the-wolf"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S7E7",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
-        {
-          "placeId": "winterfell",
-          "appearances": [
-            {
-              "episode": "S7E7",
-              "scene": "The North — Winterfell; scene begins 1:15:23.",
-              "source": {
-                "title": "Game of Thrones S7E7: “The Dragon and the Wolf” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-7/7-the-dragon-and-the-wolf"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S7E7",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -1167,11 +563,23 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
           "appearances": [
+            {
+              "episode": "S8E6",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 0:45:58.",
+              "source": {
+                "title": "Game of Thrones S8E6: “The Iron Throne” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-8/6-the-iron-throne"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S8E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
             {
               "episode": "S8E6",
               "scene": "The Crownlands — King's Landing; scene begins 1:02:47.",
@@ -1189,7 +597,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

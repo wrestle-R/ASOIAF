@@ -85,7 +85,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -111,7 +111,7 @@ export default createJourney({
             },
             {
               "episode": "S2E3",
-              "scene": "The North — Winterfell; scene begins 0:05:53.",
+              "scene": "The North — Winterfell; scene begins 0:06:11.",
               "source": {
                 "title": "Game of Thrones S2E3: “What Is Dead May Never Die” — HBO",
                 "url": "https://www.hbo.com/game-of-thrones/season-2/3-what-is-dead-may-never-die"
@@ -174,7 +174,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -183,6 +183,28 @@ export default createJourney({
       "title": "Season 3",
       "summary": "",
       "stops": [
+        {
+          "placeId": "the-gift",
+          "appearances": [
+            {
+              "episode": "S3E9",
+              "scene": "The North — The Gift; scene begins 0:14:44.",
+              "source": {
+                "title": "Game of Thrones S3E9: “The Rains of Castamere” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/9-the-rains-of-castamere"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E9",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
         {
           "placeId": "nightfort",
           "appearances": [
@@ -203,7 +225,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -244,7 +266,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "three-eyed-raven-cave",
+          "appearances": [
+            {
+              "episode": "S4E10",
+              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:34:31.",
+              "source": {
+                "title": "Game of Thrones S4E10: “The Children” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/10-the-children"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -285,7 +329,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

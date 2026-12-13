@@ -13,6 +13,59 @@ export default createJourney({
   },
   "seasons": [
     {
+      "season": 1,
+      "title": "Season 1",
+      "summary": "",
+      "stops": [
+        {
+          "placeId": "green-fork",
+          "appearances": [
+            {
+              "episode": "S1E9",
+              "scene": "The Riverlands — Lannister Camp; scene begins 0:23:19.",
+              "source": {
+                "title": "Game of Thrones S1E9: “Baelor” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-1/9-baelor"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S1E9",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S1E9",
+              "scene": "The Riverlands — Battlefield; scene begins 0:44:52.",
+              "source": {
+                "title": "Game of Thrones S1E9: “Baelor” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-1/9-baelor"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S1E9",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S1E10",
+              "scene": "The Riverlands — Lannister Camp; scene begins 0:19:23.",
+              "source": {
+                "title": "Game of Thrones S1E10: “Fire and Blood” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-1/10-fire-and-blood"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S1E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        }
+      ]
+    },
+    {
       "season": 2,
       "title": "Season 2",
       "summary": "",
@@ -85,7 +138,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -119,7 +172,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -232,7 +285,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -333,7 +386,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -358,11 +411,11 @@ export default createJourney({
               }
             }
           ],
-          "depiction": "depicted",
+          "depiction": "memorial",
           "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
+          "evidenceType": "Tywin’s funeral",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

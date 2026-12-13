@@ -61,7 +61,130 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "yunkai",
+          "appearances": [
+            {
+              "episode": "S3E9",
+              "scene": "Yunkai; scene begins 0:35:25.",
+              "source": {
+                "title": "Game of Thrones S3E9: “The Rains of Castamere” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/9-the-rains-of-castamere"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E9",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S3E10",
+              "scene": "Yunkai; scene begins 0:56:40.",
+              "source": {
+                "title": "Game of Thrones S3E10: “Mhysa” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/10-mhysa"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "season": 4,
+      "title": "Season 4",
+      "summary": "",
+      "stops": [
+        {
+          "placeId": "meereen",
+          "appearances": [
+            {
+              "episode": "S4E3",
+              "scene": "Meereen; scene begins 0:48:07.",
+              "source": {
+                "title": "Game of Thrones S4E3: “Breaker of Chains” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/3-breaker-of-chains"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E3",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S4E4",
+              "scene": "Meereen; scene begins 0:01:54.",
+              "source": {
+                "title": "Game of Thrones S4E4: “Oathkeeper” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/4-oathkeeper"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E4",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S4E5",
+              "scene": "Meereen; scene begins 0:06:40.",
+              "source": {
+                "title": "Game of Thrones S4E5: “First of His Name” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/5-first-of-his-name"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E5",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S4E6",
+              "scene": "Meereen; scene begins 0:19:48.",
+              "source": {
+                "title": "Game of Thrones S4E6: “The Laws of Gods and Men” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/6-the-laws-of-gods-and-men"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S4E8",
+              "scene": "Meereen; scene begins 0:08:43.",
+              "source": {
+                "title": "Game of Thrones S4E8: “The Mountain and the Viper” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/8-the-mountain-and-the-viper"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E8",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S4E10",
+              "scene": "Meereen; scene begins 0:21:03.",
+              "source": {
+                "title": "Game of Thrones S4E10: “The Children” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/10-the-children"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -162,7 +285,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -251,7 +374,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "summer-sea",
+          "appearances": [
+            {
+              "episode": "S6E10",
+              "scene": "Tyrion, Varys and Missandei accompany Daenerys on the lead vessel as the fleet crosses the Summer Sea; scene begins 1:09:36.",
+              "source": {
+                "title": "Game of Thrones S6E10 • ScreenScripts, scene 69",
+                "url": "https://screenscripts.com/game-of-thrones/s06e10_the_winds_of_winter/#S69"
+              },
+              "evidence": {
+                "title": "Lancaster scene index",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "Scene cross-check",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -316,7 +461,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "blackwater-bay",
@@ -338,7 +483,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "kings-landing",
+          "appearances": [
+            {
+              "episode": "S7E7",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 0:09:23.",
+              "source": {
+                "title": "Game of Thrones S7E7: “The Dragon and the Wolf” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/7-the-dragon-and-the-wolf"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "dragonstone",
@@ -360,7 +527,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -389,7 +556,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winterfell",
@@ -447,7 +614,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "dragonstone",
@@ -469,7 +636,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -491,7 +658,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

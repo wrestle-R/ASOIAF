@@ -33,6 +33,18 @@ export default createJourney({
               }
             },
             {
+              "episode": "S2E2",
+              "scene": "The Iron Islands — Pyke; scene begins 0:33:53.",
+              "source": {
+                "title": "Game of Thrones S2E2: “The Night Lands” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-2/2-the-night-lands"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S2E2",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
               "episode": "S2E3",
               "scene": "The Iron Islands — Pyke; scene begins 0:14:45.",
               "source": {
@@ -61,7 +73,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winterfell",
@@ -83,7 +95,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -112,7 +124,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -141,7 +153,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -194,7 +206,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "volantis",
+          "appearances": [
+            {
+              "episode": "S6E7",
+              "scene": "Volantis; scene begins 0:37:21.",
+              "source": {
+                "title": "Game of Thrones S6E7: “The Broken Man” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-6/7-the-broken-man"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S6E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "meereen",
@@ -216,7 +250,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "summer-sea",
+          "appearances": [
+            {
+              "episode": "S6E10",
+              "scene": "Theon and Yara sail together aboard a Greyjoy ship in Daenerys’s departing fleet; scene begins 1:08:03.",
+              "source": {
+                "title": "Game of Thrones S6E10 • ScreenScripts, scene 69",
+                "url": "https://screenscripts.com/game-of-thrones/s06e10_the_winds_of_winter/#S69"
+              },
+              "evidence": {
+                "title": "Lancaster scene index",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "Scene cross-check",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -245,7 +301,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "southern-narrow-sea",
+          "appearances": [
+            {
+              "episode": "S7E2",
+              "scene": "The Narrow Sea; scene begins 0:51:03.",
+              "source": {
+                "title": "Game of Thrones S7E2: “Stormborn” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/2-stormborn"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E2",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -267,7 +345,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -281,13 +359,35 @@ export default createJourney({
           "appearances": [
             {
               "episode": "S8E1",
-              "scene": "The Crownlands — Blackwater Bay; scene begins 0:19:22.",
+              "scene": "Theon frees Yara aboard Euron’s ship. The fleet lies offshore from King’s Landing; scene begins 0:19:22.",
               "source": {
-                "title": "Game of Thrones S8E1: “Winterfell” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-8/1-winterfell"
+                "title": "Game of Thrones S8E1 • ScreenScripts, scene 11",
+                "url": "https://screenscripts.com/game-of-thrones/s08e01_winterfell/#S11"
               },
               "evidence": {
-                "title": "Scene-level location index for S8E1",
+                "title": "Lancaster scene index",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "Scene cross-check",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "kings-landing",
+          "appearances": [
+            {
+              "episode": "S8E6",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 0:45:58.",
+              "source": {
+                "title": "Game of Thrones S8E6: “The Iron Throne” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-8/6-the-iron-throne"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S8E6",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
             }
@@ -296,7 +396,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

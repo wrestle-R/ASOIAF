@@ -37,7 +37,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -66,7 +66,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -75,28 +75,6 @@ export default createJourney({
       "title": "Season 6",
       "summary": "",
       "stops": [
-        {
-          "placeId": "lands-of-always-winter",
-          "appearances": [
-            {
-              "episode": "S6E5",
-              "scene": "North of the Wall — The Lands of Always Winter; scene begins 0:19:54.",
-              "source": {
-                "title": "Game of Thrones S6E5: “The Door” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E5",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
-            }
-          ],
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
-        },
         {
           "placeId": "three-eyed-raven-cave",
           "appearances": [
@@ -111,25 +89,13 @@ export default createJourney({
                 "title": "Scene-level location index for S6E5",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
-            },
-            {
-              "episode": "S6E6",
-              "scene": "North of the Wall — Outside the Three-Eyed Raven; scene begins 0:05:23.",
-              "source": {
-                "title": "Game of Thrones S6E6: “Blood of My Blood” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/6-blood-of-my-blood"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S6E6",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
             }
           ],
           "depiction": "depicted",
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -138,6 +104,28 @@ export default createJourney({
       "title": "Season 7",
       "summary": "",
       "stops": [
+        {
+          "placeId": "haunted-forest",
+          "appearances": [
+            {
+              "episode": "S7E6",
+              "scene": "North of the Wall — The Haunted Forest; scene begins 0:42:00.",
+              "source": {
+                "title": "Game of Thrones S7E6: “Beyond the Wall” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/6-beyond-the-wall"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
         {
           "placeId": "eastwatch",
           "appearances": [
@@ -158,7 +146,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -172,7 +160,7 @@ export default createJourney({
           "appearances": [
             {
               "episode": "S8E3",
-              "scene": "The North — Winterfell; scene begins 0:35:18.",
+              "scene": "The North — Winterfell; scene begins 0:35:37.",
               "source": {
                 "title": "Game of Thrones S8E3: “The Long Night” — HBO",
                 "url": "https://www.hbo.com/game-of-thrones/season-8/3-the-long-night"
@@ -187,7 +175,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

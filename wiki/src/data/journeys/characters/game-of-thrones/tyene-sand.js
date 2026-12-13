@@ -61,7 +61,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -102,7 +102,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -111,6 +111,28 @@ export default createJourney({
       "title": "Season 7",
       "summary": "",
       "stops": [
+        {
+          "placeId": "southern-narrow-sea",
+          "appearances": [
+            {
+              "episode": "S7E2",
+              "scene": "The Narrow Sea; scene begins 0:50:31.",
+              "source": {
+                "title": "Game of Thrones S7E2: “Stormborn” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/2-stormborn"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E2",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
         {
           "placeId": "kings-landing",
           "appearances": [
@@ -131,7 +153,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

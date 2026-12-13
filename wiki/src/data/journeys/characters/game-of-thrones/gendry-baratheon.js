@@ -49,7 +49,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -58,6 +58,52 @@ export default createJourney({
       "title": "Season 2",
       "summary": "",
       "stops": [
+        {
+          "placeId": "kingsroad",
+          "appearances": [
+            {
+              "episode": "S2E1",
+              "scene": "The Riverlands — The Kingsroad; scene begins 0:51:23.",
+              "source": {
+                "title": "Game of Thrones S2E1: “The North Remembers” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-2/1-the-north-remembers"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S2E1",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S2E2",
+              "scene": "The Riverlands — The Kingsroad; scene begins 0:02:08.",
+              "source": {
+                "title": "Game of Thrones S2E2: “The Night Lands” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-2/2-the-night-lands"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S2E2",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S2E3",
+              "scene": "The Riverlands — The Kingsroad; scene begins 0:42:11.",
+              "source": {
+                "title": "Game of Thrones S2E3: “What Is Dead May Never Die” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-2/3-what-is-dead-may-never-die"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S2E3",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
         {
           "placeId": "harrenhal",
           "appearances": [
@@ -96,25 +142,13 @@ export default createJourney({
                 "title": "Scene-level location index for S2E8",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
-            },
-            {
-              "episode": "S2E10",
-              "scene": "The Riverlands — Outside Harrenhal; scene begins 0:36:31.",
-              "source": {
-                "title": "Game of Thrones S2E10: “Valar Morghulis” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-2/10-valar-morghulis"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S2E10",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
             }
           ],
           "depiction": "depicted",
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -123,6 +157,40 @@ export default createJourney({
       "title": "Season 3",
       "summary": "",
       "stops": [
+        {
+          "placeId": "crossroads-inn",
+          "appearances": [
+            {
+              "episode": "S3E2",
+              "scene": "The Riverlands — Crossroads Inn; scene begins 0:48:46.",
+              "source": {
+                "title": "Game of Thrones S3E2: “Dark Wings, Dark Words” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/2-dark-wings-dark-words"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E2",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S3E3",
+              "scene": "The Riverlands — Crossroads Inn; scene begins 0:12:22.",
+              "source": {
+                "title": "Game of Thrones S3E3: “Walk of Punishment” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/3-walk-of-punishment"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E3",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
         {
           "placeId": "hollow-hill",
           "appearances": [
@@ -167,7 +235,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "blackwater-bay",
@@ -189,7 +257,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "dragonstone",
@@ -223,7 +291,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -252,7 +320,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "dragonstone",
@@ -274,7 +342,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "eastwatch",
@@ -296,7 +364,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "haunted-forest",
+          "appearances": [
+            {
+              "episode": "S7E6",
+              "scene": "North of the Wall — The Haunted Forest; scene begins 0:04:17.",
+              "source": {
+                "title": "Game of Thrones S7E6: “Beyond the Wall” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/6-beyond-the-wall"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -325,7 +415,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winterfell",
@@ -383,7 +473,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "kings-landing",
+          "appearances": [
+            {
+              "episode": "S8E6",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 0:45:58.",
+              "source": {
+                "title": "Game of Thrones S8E6: “The Iron Throne” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-8/6-the-iron-throne"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S8E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     }

@@ -109,7 +109,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -135,7 +135,7 @@ export default createJourney({
             },
             {
               "episode": "S2E3",
-              "scene": "The North — Winterfell; scene begins 0:05:53.",
+              "scene": "The North — Winterfell; scene begins 0:06:44.",
               "source": {
                 "title": "Game of Thrones S2E3: “What Is Dead May Never Die” — HBO",
                 "url": "https://www.hbo.com/game-of-thrones/season-2/3-what-is-dead-may-never-die"
@@ -210,7 +210,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

@@ -49,7 +49,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "crossroads-inn",
+          "appearances": [
+            {
+              "episode": "S1E2",
+              "scene": "The Riverlands — Crossroads Inn; scene begins 0:44:38.",
+              "source": {
+                "title": "Game of Thrones S1E2: “The Kingsroad” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-1/2-the-kingsroad"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S1E2",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -143,7 +165,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -152,6 +174,52 @@ export default createJourney({
       "title": "Season 2",
       "summary": "",
       "stops": [
+        {
+          "placeId": "kingsroad",
+          "appearances": [
+            {
+              "episode": "S2E1",
+              "scene": "The Riverlands — The Kingsroad; scene begins 0:51:23.",
+              "source": {
+                "title": "Game of Thrones S2E1: “The North Remembers” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-2/1-the-north-remembers"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S2E1",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S2E2",
+              "scene": "The Riverlands — The Kingsroad; scene begins 0:01:55.",
+              "source": {
+                "title": "Game of Thrones S2E2: “The Night Lands” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-2/2-the-night-lands"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S2E2",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S2E3",
+              "scene": "The Riverlands — The Kingsroad; scene begins 0:42:11.",
+              "source": {
+                "title": "Game of Thrones S2E3: “What Is Dead May Never Die” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-2/3-what-is-dead-may-never-die"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S2E3",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
         {
           "placeId": "harrenhal",
           "appearances": [
@@ -214,25 +282,13 @@ export default createJourney({
                 "title": "Scene-level location index for S2E8",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
-            },
-            {
-              "episode": "S2E10",
-              "scene": "The Riverlands — Outside Harrenhal; scene begins 0:36:31.",
-              "source": {
-                "title": "Game of Thrones S2E10: “Valar Morghulis” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-2/10-valar-morghulis"
-              },
-              "evidence": {
-                "title": "Scene-level location index for S2E10",
-                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
-              }
             }
           ],
           "depiction": "depicted",
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -241,6 +297,40 @@ export default createJourney({
       "title": "Season 3",
       "summary": "",
       "stops": [
+        {
+          "placeId": "crossroads-inn",
+          "appearances": [
+            {
+              "episode": "S3E2",
+              "scene": "The Riverlands — Crossroads Inn; scene begins 0:48:46.",
+              "source": {
+                "title": "Game of Thrones S3E2: “Dark Wings, Dark Words” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/2-dark-wings-dark-words"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E2",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S3E3",
+              "scene": "The Riverlands — Crossroads Inn; scene begins 0:12:22.",
+              "source": {
+                "title": "Game of Thrones S3E3: “Walk of Punishment” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/3-walk-of-punishment"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E3",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
         {
           "placeId": "hollow-hill",
           "appearances": [
@@ -297,7 +387,53 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "the-twins",
+          "appearances": [
+            {
+              "episode": "S3E9",
+              "scene": "The Riverlands — The Twins; scene begins 0:42:39.",
+              "source": {
+                "title": "Game of Thrones S3E9: “The Rains of Castamere” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/9-the-rains-of-castamere"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E9",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S3E10",
+              "scene": "The Riverlands — The Twins; scene begins 0:02:33.",
+              "source": {
+                "title": "Game of Thrones S3E10: “Mhysa” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/10-mhysa"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S3E10",
+              "scene": "The Riverlands — Away from the Twins; scene begins 0:38:45.",
+              "source": {
+                "title": "Game of Thrones S3E10: “Mhysa” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/10-mhysa"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -307,7 +443,7 @@ export default createJourney({
       "summary": "",
       "stops": [
         {
-          "placeId": "eyrie",
+          "placeId": "bloody-gate",
           "appearances": [
             {
               "episode": "S4E8",
@@ -326,7 +462,140 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "vale-road",
+          "appearances": [
+            {
+              "episode": "S4E10",
+              "scene": "Brienne and Podrick find Arya and the Hound on the road near the Eyrie; scene begins 0:42:11.",
+              "source": {
+                "title": "Game of Thrones S4E10 • The Children, screenplay, roadside encounter",
+                "url": "https://storyfactory.uk/wp-content/uploads/2019/05/Game-of-Thrones-S04E10-The-Children.pdf"
+              },
+              "evidence": {
+                "title": "Scene index for The Children",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "Regional placement",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "saltpans",
+          "appearances": [
+            {
+              "episode": "S4E10",
+              "scene": "Arya boards a ship for Braavos. The screenplay names Saltpans Harbor where the scene index uses the broader Vale coast; scene begins 1:02:12.",
+              "source": {
+                "title": "Game of Thrones S4E10 • The Children, screenplay, Saltpans Harbor",
+                "url": "https://storyfactory.uk/wp-content/uploads/2019/05/Game-of-Thrones-S04E10-The-Children.pdf#page=54"
+              },
+              "evidence": {
+                "title": "Scene index for The Children, coastal departure",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "Scripted port of departure",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "season": 5,
+      "title": "Season 5",
+      "summary": "",
+      "stops": [
+        {
+          "placeId": "braavos",
+          "appearances": [
+            {
+              "episode": "S5E2",
+              "scene": "Braavos; scene begins 0:03:30.",
+              "source": {
+                "title": "Game of Thrones S5E2: “The House of Black and White” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/2-the-house-of-black-and-white"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E2",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S5E3",
+              "scene": "Braavos; scene begins 0:03:24.",
+              "source": {
+                "title": "Game of Thrones S5E3: “High Sparrow” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/3-high-sparrow"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E3",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S5E6",
+              "scene": "Braavos; scene begins 0:03:41.",
+              "source": {
+                "title": "Game of Thrones S5E6: “Unbowed, Unbent, Unbroken” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/6-unbowed-unbent-unbroken"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S5E8",
+              "scene": "Braavos; scene begins 0:09:44.",
+              "source": {
+                "title": "Game of Thrones S5E8: “Hardhome” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/8-hardhome"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E8",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S5E9",
+              "scene": "Braavos; scene begins 0:19:31.",
+              "source": {
+                "title": "Game of Thrones S5E9: “The Dance of Dragons” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/9-the-dance-of-dragons"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E9",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S5E10",
+              "scene": "Braavos; scene begins 0:24:28.",
+              "source": {
+                "title": "Game of Thrones S5E10: “Mother's Mercy” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-5/10-mothers-mercy"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S5E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -335,6 +604,100 @@ export default createJourney({
       "title": "Season 6",
       "summary": "",
       "stops": [
+        {
+          "placeId": "braavos",
+          "appearances": [
+            {
+              "episode": "S6E1",
+              "scene": "Braavos; scene begins 0:46:28.",
+              "source": {
+                "title": "Game of Thrones S6E1: “The Red Woman” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-6/1-the-red-woman"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S6E1",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S6E2",
+              "scene": "Braavos; scene begins 0:29:56.",
+              "source": {
+                "title": "Game of Thrones S6E2: “Home” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-6/2-home"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S6E2",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S6E3",
+              "scene": "Braavos; scene begins 0:41:21.",
+              "source": {
+                "title": "Game of Thrones S6E3: “Oathbreaker” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-6/3-oathbreaker"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S6E3",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S6E5",
+              "scene": "Braavos; scene begins 0:09:58.",
+              "source": {
+                "title": "Game of Thrones S6E5: “The Door” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-6/5-the-door"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S6E5",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S6E6",
+              "scene": "Braavos; scene begins 0:26:46.",
+              "source": {
+                "title": "Game of Thrones S6E6: “Blood of My Blood” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-6/6-blood-of-my-blood"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S6E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S6E7",
+              "scene": "Braavos; scene begins 0:47:40.",
+              "source": {
+                "title": "Game of Thrones S6E7: “The Broken Man” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-6/7-the-broken-man"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S6E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S6E8",
+              "scene": "Braavos; scene begins 0:08:36.",
+              "source": {
+                "title": "Game of Thrones S6E8: “No One” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-6/8-no-one"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S6E8",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
         {
           "placeId": "the-twins",
           "appearances": [
@@ -355,7 +718,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -384,7 +747,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "crossroads-inn",
+          "appearances": [
+            {
+              "episode": "S7E2",
+              "scene": "The Riverlands — Crossroads Inn; scene begins 0:36:49.",
+              "source": {
+                "title": "Game of Thrones S7E2: “Stormborn” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/2-stormborn"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E2",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winterfell",
@@ -442,7 +827,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -471,7 +856,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "winterfell",
@@ -529,7 +914,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -560,6 +945,18 @@ export default createJourney({
             },
             {
               "episode": "S8E6",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 0:45:58.",
+              "source": {
+                "title": "Game of Thrones S8E6: “The Iron Throne” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-8/6-the-iron-throne"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S8E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            },
+            {
+              "episode": "S8E6",
               "scene": "The Crownlands — King's Landing; scene begins 1:02:47.",
               "source": {
                 "title": "Game of Thrones S8E6: “The Iron Throne” — HBO",
@@ -575,7 +972,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "sunset-sea",
+          "appearances": [
+            {
+              "episode": "S8E6",
+              "scene": "The Sunset Sea; scene begins 1:14:49.",
+              "source": {
+                "title": "Game of Thrones S8E6: “The Iron Throne” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-8/6-the-iron-throne"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S8E6",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     }

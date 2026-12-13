@@ -49,7 +49,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -72,7 +72,39 @@ export default createJourney({
                 "title": "Scene-level location index for S7E1",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
-            },
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "southern-narrow-sea",
+          "appearances": [
+            {
+              "episode": "S7E2",
+              "scene": "The Narrow Sea; scene begins 0:53:15.",
+              "source": {
+                "title": "Game of Thrones S7E2: “Stormborn” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/2-stormborn"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E2",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "kings-landing",
+          "appearances": [
             {
               "episode": "S7E3",
               "scene": "The Crownlands — King's Landing; scene begins 0:21:19.",
@@ -84,13 +116,25 @@ export default createJourney({
                 "title": "Scene-level location index for S7E3",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
+            },
+            {
+              "episode": "S7E7",
+              "scene": "The Crownlands — Outside King's Landing; scene begins 0:15:18.",
+              "source": {
+                "title": "Game of Thrones S7E7: “The Dragon and the Wolf” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/7-the-dragon-and-the-wolf"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E7",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
             }
           ],
           "depiction": "depicted",
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -104,22 +148,22 @@ export default createJourney({
           "appearances": [
             {
               "episode": "S8E1",
-              "scene": "The Crownlands — Blackwater Bay; scene begins 0:19:04.",
+              "scene": "Euron looks toward King’s Landing from the Iron Fleet before visiting his prisoner below deck; scene begins 0:19:04.",
               "source": {
-                "title": "Game of Thrones S8E1: “Winterfell” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-8/1-winterfell"
+                "title": "Game of Thrones S8E1 • ScreenScripts, scene 6",
+                "url": "https://screenscripts.com/game-of-thrones/s08e01_winterfell/#S6"
               },
               "evidence": {
-                "title": "Scene-level location index for S8E1",
+                "title": "Lancaster scene index",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
             }
           ],
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "scene-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -141,7 +185,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "dragonstone",
@@ -163,7 +207,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -185,7 +229,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "blackwater-bay",
@@ -207,7 +251,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         },
         {
           "placeId": "kings-landing",
@@ -229,7 +273,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }

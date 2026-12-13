@@ -18,6 +18,28 @@ export default createJourney({
       "summary": "",
       "stops": [
         {
+          "placeId": "the-gift",
+          "appearances": [
+            {
+              "episode": "S3E9",
+              "scene": "The North — The Gift; scene begins 0:14:44.",
+              "source": {
+                "title": "Game of Thrones S3E9: “The Rains of Castamere” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-3/9-the-rains-of-castamere"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S3E9",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
+        {
           "placeId": "nightfort",
           "appearances": [
             {
@@ -37,7 +59,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -78,7 +100,29 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "three-eyed-raven-cave",
+          "appearances": [
+            {
+              "episode": "S4E10",
+              "scene": "North of the Wall — The Three-Eyed Raven; scene begins 0:34:31.",
+              "source": {
+                "title": "Game of Thrones S4E10: “The Children” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-4/10-the-children"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S4E10",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -113,16 +157,26 @@ export default createJourney({
                 "title": "Scene-level location index for S6E5",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
-            },
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
+        {
+          "placeId": "haunted-forest",
+          "appearances": [
             {
-              "episode": "S6E6",
-              "scene": "North of the Wall — Outside the Three-Eyed Raven; scene begins 0:04:58.",
+              "episode": "S6E10",
+              "scene": "North of the Wall — The Haunted Forest; scene begins 0:56:05.",
               "source": {
-                "title": "Game of Thrones S6E6: “Blood of My Blood” — HBO",
-                "url": "https://www.hbo.com/game-of-thrones/season-6/6-blood-of-my-blood"
+                "title": "Game of Thrones S6E10: “The Winds of Winter” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-6/10-the-winds-of-winter"
               },
               "evidence": {
-                "title": "Scene-level location index for S6E6",
+                "title": "Scene-level location index for S6E10",
                 "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
               }
             }
@@ -131,7 +185,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     },
@@ -140,6 +194,28 @@ export default createJourney({
       "title": "Season 7",
       "summary": "",
       "stops": [
+        {
+          "placeId": "castle-black",
+          "appearances": [
+            {
+              "episode": "S7E1",
+              "scene": "North of the Wall — The Wall; scene begins 0:11:19.",
+              "source": {
+                "title": "Game of Thrones S7E1: “Dragonstone” — HBO",
+                "url": "https://www.hbo.com/game-of-thrones/season-7/1-dragonstone"
+              },
+              "evidence": {
+                "title": "Scene-level location index for S7E1",
+                "url": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json"
+              }
+            }
+          ],
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "scene-level depiction",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13"
+        },
         {
           "placeId": "winterfell",
           "appearances": [
@@ -172,7 +248,7 @@ export default createJourney({
           "reviewStatus": "accepted",
           "evidenceType": "scene-level depiction",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05"
+          "auditDate": "2026-12-13"
         }
       ]
     }
