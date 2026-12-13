@@ -98,7 +98,7 @@ async function assertFiltersAndAllCharacters(page, label) {
   await runAfterCharacterRequest(page, () => ready.check());
   if (new URL(page.url()).searchParams.get("status") !== "published") fail(label, "ready filter was not preserved in the URL");
   if (await page.locator('[data-journey-status="deferred"]').count()) fail(label, "ready filter includes unavailable routes");
-  if (!await page.getByLabel("175 matching characters", { exact: true }).count()) fail(label, "ready filter does not report the published catalogue size");
+  if (!await page.getByLabel("203 matching characters", { exact: true }).count()) fail(label, "ready filter does not report the published catalogue size");
   await runAfterCharacterRequest(page, () => ready.uncheck());
   const search = page.getByRole("searchbox", { name: "Find a character" });
   await runAfterCharacterRequest(page, () => search.fill("Stark"));
@@ -144,8 +144,8 @@ async function assertFiltersAndAllCharacters(page, label) {
   const mappedCount = await cards.filter({ has: page.locator('[data-status="published"]') }).count();
   const deferredCount = await cards.filter({ has: page.locator('[data-status="deferred"]') }).count();
   const pendingCount = await cards.filter({ has: page.locator('[data-status="pending"]') }).count();
-  if (mappedCount !== 175) fail(label, `expected 175 mapped cards, found ${mappedCount}`);
-  if (deferredCount !== 28) fail(label, `expected 28 deferred cards, found ${deferredCount}`);
+  if (mappedCount !== 203) fail(label, `expected 203 mapped cards, found ${mappedCount}`);
+  if (deferredCount !== 0) fail(label, `expected 0 deferred cards, found ${deferredCount}`);
   if (pendingCount !== 0) fail(label, `expected no pending cards, found ${pendingCount}`);
 }
 
@@ -160,20 +160,10 @@ async function assertCardDestinations(page, label) {
 
   await page.goto(new URL("/home?series=house-of-the-dragon", baseUrl).href, { waitUntil: "networkidle" });
   await waitForCatalogue(page);
-  while (!await page.locator('[data-journey-status="deferred"]').count()) {
-    const loadMore = page.getByRole("button", { name: /Show more characters|Charting more characters/ });
-    if (!await loadMore.count()) break;
-    await runAfterCharacterRequest(page, () => loadMore.click());
-  }
-  const pendingCard = page.locator('[data-journey-status="deferred"]').first();
-  const pendingHref = await pendingCard.locator(":scope > a").getAttribute("href");
-  await pendingCard.locator(":scope > a").click();
-  await page.locator(".pending-journey-stage").waitFor();
-  if (new URL(page.url()).pathname !== pendingHref) {
-    fail(label, `ongoing card navigated to ${new URL(page.url()).pathname}`);
-  }
-  await page.getByText("TV-canon route pending", { exact: true }).waitFor({ timeout: 10_000 })
-    .catch(() => fail(label, "ongoing card does not open an honest deferred state"));
+  const search = page.getByRole("searchbox", { name: "Find a character" });
+  await runAfterCharacterRequest(page, () => search.fill("Benjicot"));
+  await page.getByRole("link", { name: /Benjicot Blackwood/ }).click();
+  await page.getByText("House seat only", { exact: true }).waitFor();
   if (await page.getByRole("link", { name: "Back to Home", exact: true }).getAttribute("href") !== "/home") {
     fail(label, "ongoing journey does not return to the catalogue");
   }

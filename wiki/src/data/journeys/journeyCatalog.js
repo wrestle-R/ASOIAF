@@ -1266,7 +1266,7 @@ const entries = [
     "seriesName": "Game of Thrones",
     "characterSlug": "the-waif",
     "characterName": "The Waif",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S8E6",
       "throughDate": "2019-05-19",
@@ -1309,7 +1309,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1322,7 +1322,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1335,7 +1335,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1348,7 +1348,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1361,7 +1361,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1374,7 +1374,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1387,7 +1387,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1400,7 +1400,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1413,7 +1413,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1426,7 +1426,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1439,7 +1439,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1452,7 +1452,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1465,7 +1465,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1478,7 +1478,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1491,7 +1491,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1504,7 +1504,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1517,7 +1517,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1530,7 +1530,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1543,7 +1543,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1556,7 +1556,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1569,7 +1569,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1582,7 +1582,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1595,7 +1595,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1608,7 +1608,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1621,7 +1621,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1634,7 +1634,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1647,7 +1647,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1660,7 +1660,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1673,7 +1673,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1686,7 +1686,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1699,7 +1699,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1712,7 +1712,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1725,7 +1725,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1738,7 +1738,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1751,7 +1751,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1764,7 +1764,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1777,7 +1777,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1790,7 +1790,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1803,7 +1803,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1816,7 +1816,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1829,7 +1829,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1842,7 +1842,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1851,11 +1851,11 @@ const entries = [
     "seriesName": "House of the Dragon",
     "characterSlug": "benjicot-blackwood",
     "characterName": "Benjicot Blackwood",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1868,7 +1868,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1881,7 +1881,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1894,7 +1894,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1907,7 +1907,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1920,7 +1920,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1933,7 +1933,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1946,7 +1946,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1959,7 +1959,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1968,11 +1968,11 @@ const entries = [
     "seriesName": "House of the Dragon",
     "characterSlug": "grover-tully",
     "characterName": "Grover Tully",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1985,7 +1985,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -1998,7 +1998,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2011,7 +2011,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2024,7 +2024,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2037,7 +2037,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2050,7 +2050,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2063,7 +2063,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2076,7 +2076,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2089,7 +2089,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2102,7 +2102,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2115,7 +2115,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2128,7 +2128,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2141,7 +2141,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2154,7 +2154,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2167,7 +2167,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2180,7 +2180,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2193,7 +2193,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2206,7 +2206,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2219,7 +2219,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2232,7 +2232,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2245,7 +2245,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2254,11 +2254,11 @@ const entries = [
     "seriesName": "House of the Dragon",
     "characterSlug": "craghas-drahar",
     "characterName": "Craghas Drahar",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2271,7 +2271,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2284,7 +2284,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2297,7 +2297,7 @@ const entries = [
     "journeyCoverage": {
       "throughEpisode": "S3E8",
       "throughDate": "2026-08-09",
-      "completionReason": "series-complete"
+      "completionReason": "season-complete"
     }
   },
   {
@@ -2332,7 +2332,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "prince-baelor-targaryen",
     "characterName": "Prince Baelor Targaryen",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2345,7 +2345,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "prince-maekar-targaryen",
     "characterName": "Prince Maekar Targaryen",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2358,7 +2358,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "prince-aerion-targaryen",
     "characterName": "Prince Aerion Targaryen",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2371,7 +2371,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "prince-daeron-targaryen",
     "characterName": "Prince Daeron Targaryen",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2384,7 +2384,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "prince-valarr-targaryen",
     "characterName": "Prince Valarr Targaryen",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2397,7 +2397,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "ser-lyonel-baratheon",
     "characterName": "Ser Lyonel Baratheon",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2410,7 +2410,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "ser-steffon-fossoway",
     "characterName": "Ser Steffon Fossoway",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2423,7 +2423,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "ser-raymun-fossoway",
     "characterName": "Ser Raymun Fossoway",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2436,7 +2436,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "tanselle",
     "characterName": "Tanselle",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2449,7 +2449,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "steely-pate",
     "characterName": "Steely Pate",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2462,7 +2462,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "plummer",
     "characterName": "Plummer",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2475,7 +2475,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "beony",
     "characterName": "Beony",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2488,7 +2488,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "rowan-fossoway",
     "characterName": "Rowan Fossoway",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2501,7 +2501,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "gwin-ashford",
     "characterName": "Gwin Ashford",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2514,7 +2514,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "ser-arlan-of-pennytree",
     "characterName": "Ser Arlan of Pennytree",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2527,7 +2527,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "ser-manfred-dondarrion",
     "characterName": "Ser Manfred Dondarrion",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2540,7 +2540,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "ser-humfrey-hardyng",
     "characterName": "Ser Humfrey Hardyng",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2553,7 +2553,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "lord-ashford",
     "characterName": "Lord Ashford",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2566,7 +2566,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "ser-roland-crakehall",
     "characterName": "Ser Roland Crakehall",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2579,7 +2579,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "ser-humfrey-beesbury",
     "characterName": "Ser Humfrey Beesbury",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2592,7 +2592,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "ser-robyn-rhysling",
     "characterName": "Ser Robyn Rhysling",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2605,7 +2605,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "lord-medgar-tully",
     "characterName": "Lord Medgar Tully",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2618,7 +2618,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "leo-tyrell",
     "characterName": "Leo Tyrell",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",
@@ -2631,7 +2631,7 @@ const entries = [
     "seriesName": "A Knight of the Seven Kingdoms",
     "characterSlug": "ser-donnel-of-duskendale",
     "characterName": "Ser Donnel of Duskendale",
-    "journeyStatus": "deferred",
+    "journeyStatus": "published",
     "journeyCoverage": {
       "throughEpisode": "S1E6",
       "throughDate": "2026-02-22",

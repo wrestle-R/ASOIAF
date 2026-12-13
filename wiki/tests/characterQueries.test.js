@@ -46,11 +46,11 @@ describe("character catalogue queries", () => {
     );
   });
 
-  it("publishes the exact Stage 1 split and orders available characters by prominence", () => {
+  it("publishes the exact audited split and orders available characters by prominence", () => {
     const result = getCharacters(database, { limit: 60 });
 
-    expect(result.published).toBe(175);
-    expect(result.deferred).toBe(28);
+    expect(result.published).toBe(203);
+    expect(result.deferred).toBe(0);
     expect(result.pending).toBe(0);
     expect(
       result.characters.slice(0, 6).map((character) => character.name),
@@ -85,13 +85,13 @@ describe("character catalogue queries", () => {
     const stark = getCharacters(database, { search: "stark", limit: 2 });
 
     expect(gameOfThrones.total).toBe(100);
-    expect(gameOfThrones.published).toBe(99);
+    expect(gameOfThrones.published).toBe(100);
     expect(gameOfThrones.pending).toBe(0);
     expect(houseOfTheDragon.total).toBe(77);
-    expect(houseOfTheDragon.published).toBe(74);
-    expect(houseOfTheDragon.deferred).toBe(3);
+    expect(houseOfTheDragon.published).toBe(77);
+    expect(houseOfTheDragon.deferred).toBe(0);
     expect(knight.total).toBe(26);
-    expect(knight.published).toBe(2);
+    expect(knight.published).toBe(26);
     expect(stark.total).toBeGreaterThan(2);
     expect(stark.characters).toHaveLength(2);
     expect(
@@ -123,12 +123,12 @@ describe("character catalogue queries", () => {
 
   it("filters ready routes before pagination and rejects invalid statuses", () => {
     const ready = getCharacters(database, { status: "published", limit: 60, offset: 60 });
-    expect(ready.total).toBe(175);
+    expect(ready.total).toBe(203);
     expect(ready.characters).toHaveLength(60);
     expect(ready.characters.every((character) => character.journeyStatus === "published")).toBe(true);
     const deferred = getCharacters(database, { status: "deferred", series: "house-of-the-dragon" });
-    expect(deferred.total).toBe(3);
-    expect(deferred.characters.every((character) => character.seriesSlug === "house-of-the-dragon" && character.journeyStatus === "deferred")).toBe(true);
+    expect(deferred.total).toBe(0);
+    expect(deferred.characters).toEqual([]);
     expect(() => getCharacters(database, { status: "ready" })).toThrow(CharacterQueryError);
     expect(() => getCharacters(database, { status: ["published"] })).toThrow(CharacterQueryError);
   });
