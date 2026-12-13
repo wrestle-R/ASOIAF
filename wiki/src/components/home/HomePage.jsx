@@ -51,13 +51,9 @@ export function HomePage() {
   const series = SERIES.some((item) => item.id === requestedSeries)
     ? requestedSeries
     : "all";
-  const urlReadyOnly = searchParams.get("status") === "published";
-  const [readyOnly, setReadyOnly] = useState(urlReadyOnly);
   const requestRef = useRef(null);
   const [characters, setCharacters] = useState([]);
   const [total, setTotal] = useState(0);
-  const [published, setPublished] = useState(0);
-  const [deferred, setDeferred] = useState(0);
   const [loading, setLoading] = useState(true);
   const [loadingMore, setLoadingMore] = useState(false);
   const [error, setError] = useState(null);
@@ -86,26 +82,29 @@ export function HomePage() {
     setSearchInput(search);
   }, [search]);
 
+  // Keep searches and series selections from old catalogue bookmarks.
   useEffect(() => {
-    setReadyOnly(urlReadyOnly);
-  }, [urlReadyOnly]);
+    if (!searchParams.has("status")) return;
+    const next = new URLSearchParams(searchParams);
+    next.delete("status");
+    setSearchParams(next, { replace: true });
+  }, [searchParams, setSearchParams]);
 
-  function updateFilter(key, value) {
+  function selectSeries(id) {
     setSearchParams((current) => {
       const next = new URLSearchParams(current);
-      if (value) next.set(key, value);
-      else next.delete(key);
+      if (id === "all") next.delete("series");
+      else next.set("series", id);
       return next;
     });
   }
 
   function clearFilters() {
     setSearchInput("");
-    setReadyOnly(false);
     setSearchParams({});
   }
 
-  const hasFilters = Boolean(search || series !== "all" || readyOnly);
+  const hasFilters = Boolean(search || series !== "all");
 
   const loadCharacters = useCallback(
     async ({ append = false, offset = 0, signal } = {}) => {
@@ -127,7 +126,6 @@ export function HomePage() {
           {
             search,
             series,
-            status: readyOnly ? "published" : undefined,
             limit: PAGE_SIZE,
             offset,
           },
@@ -140,8 +138,6 @@ export function HomePage() {
             : (payload.characters ?? []),
         );
         setTotal(payload.total ?? 0);
-        setPublished(payload.published ?? 0);
-        setDeferred(payload.deferred ?? 0);
       } catch (reason) {
         if (reason.name !== "AbortError") setError(reason.message);
       } finally {
@@ -152,7 +148,7 @@ export function HomePage() {
         }
       }
     },
-    [search, series, readyOnly],
+    [search, series],
   );
 
   useEffect(() => {
@@ -225,42 +221,28 @@ export function HomePage() {
           </div>
         </div>
 
-        <div className="catalog-toolbar" aria-label="Character filters">
-          <label className="catalog-search">
-            <span>Find a character</span>
-            <div>
-              <SearchIcon aria-hidden="true" />
-              <input
-                type="search"
-                name="character-search"
-                autoComplete="off"
-                value={searchInput}
-                onChange={(event) => setSearchInput(event.target.value)}
-                placeholder="A name, title, or house…"
-              />
-              {searchInput && (
-                <button
-                  type="button"
-                  onClick={() => setSearchInput("")}
-                  aria-label="Clear search"
-                >
-                  <XIcon aria-hidden="true" />
-                </button>
-              )}
-            </div>
-          </label>
-
-          <label className="ready-filter">
+        <div className="catalog-toolbar" role="group" aria-label="Character filters">
+          <div className="catalog-search">
+            <SearchIcon aria-hidden="true" />
             <input
-              type="checkbox"
-              checked={readyOnly}
-              onChange={(event) => {
-                setReadyOnly(event.target.checked);
-                updateFilter("status", event.target.checked ? "published" : null);
-              }}
+              type="search"
+              name="character-search"
+              aria-label="Find a character"
+              autoComplete="off"
+              value={searchInput}
+              onChange={(event) => setSearchInput(event.target.value)}
+              placeholder="Name, title, or house…"
             />
-            Ready journeys only
-          </label>
+            {searchInput && (
+              <button
+                type="button"
+                onClick={() => setSearchInput("")}
+                aria-label="Clear search"
+              >
+                <XIcon aria-hidden="true" />
+              </button>
+            )}
+          </div>
 
           <div
             className="series-tabs"
@@ -273,9 +255,7 @@ export function HomePage() {
                 key={item.id}
                 className={series === item.id ? "is-active" : ""}
                 aria-pressed={series === item.id}
-                onClick={() =>
-                  updateFilter("series", item.id === "all" ? null : item.id)
-                }
+                onClick={() => selectSeries(item.id)}
               >
                 <span className="series-tab-number" aria-hidden="true">
                   0{index + 1}
@@ -287,36 +267,29 @@ export function HomePage() {
         </div>
 
         <div className="catalog-result-heading" aria-live="polite">
-          <div className="catalog-result-copy">
-            <h2>
-              {search ? (
-                <>Results for <strong>“{search}”</strong></>
-              ) : series === "all" ? (
-                "The character index"
-              ) : (
-                SERIES.find((item) => item.id === series).label
-              )}
+          <h2>
+            {search ? (
+              <span>Results for “{search}”</span>
+            ) : series === "all" ? (
+              "The character index"
+            ) : (
+              SERIES.find((item) => item.id === series).label
+            )}
+            {!error && (
               <span
                 className="catalog-result-count"
-                aria-label={`${total} matching characters`}
+                aria-label={loading
+                  ? "Loading characters"
+                  : `${total} matching ${total === 1 ? "character" : "characters"}`}
               >
                 {loading ? "…" : total}
               </span>
-            </h2>
-            <p>
-              {loading
-                ? "Opening the catalogue…"
-                : `${published} journeys to explore${deferred ? ` · ${deferred} routes in progress` : ""}`}
-            </p>
-          </div>
-          {hasFilters ? (
+            )}
+          </h2>
+          {hasFilters && (
             <button className="catalog-reset" type="button" onClick={clearFilters}>
               <XIcon aria-hidden="true" /> Clear filters
             </button>
-          ) : (
-            <span className="catalog-browse-hint">
-              Select a portrait to open the map.
-            </span>
           )}
         </div>
 
@@ -358,32 +331,34 @@ export function HomePage() {
                 />
               ))}
             </div>
-            <div className="catalog-pagination">
-              <p>
-                Showing <strong>{characters.length}</strong> of{" "}
-                <strong>{total}</strong> characters
-              </p>
-              <progress
-                value={characters.length}
-                max={total}
-                aria-label="Characters shown"
-              />
-              {characters.length < total && (
-                <Button
-                  type="button"
-                  variant="outline"
-                  className="load-more"
-                  disabled={loading || loadingMore}
-                  onClick={() =>
-                    loadCharacters({ append: true, offset: characters.length })
-                  }
-                >
-                  {loadingMore
-                    ? "Loading more characters…"
-                    : "Show more characters"}
-                </Button>
-              )}
-            </div>
+            {total > PAGE_SIZE && (
+              <div className="catalog-pagination">
+                <p>
+                  Showing <strong>{characters.length}</strong> of{" "}
+                  <strong>{total}</strong> characters
+                </p>
+                <progress
+                  value={characters.length}
+                  max={total}
+                  aria-label="Characters shown"
+                />
+                {characters.length < total && (
+                  <Button
+                    type="button"
+                    variant="outline"
+                    className="load-more"
+                    disabled={loading || loadingMore}
+                    onClick={() =>
+                      loadCharacters({ append: true, offset: characters.length })
+                    }
+                  >
+                    {loadingMore
+                      ? "Loading more characters…"
+                      : "Show more characters"}
+                  </Button>
+                )}
+              </div>
+            )}
           </>
         ) : (
           <div className="catalog-empty">

@@ -59,23 +59,18 @@ async function audit(width, height) {
   });
   const dir = new URL(`${width}/`, output);
   await mkdir(dir, {recursive:true});
-  for (const [index, { key, characterName, journeyStatus }] of roster.entries()) {
+  for (const [index, { key, characterName }] of roster.entries()) {
     const prefix = key.replace("/", "__");
     await page.evaluate(key => {
       history.pushState({}, "", "/journeys/" + key);
       dispatchEvent(new PopStateEvent("popstate"));
     },key);
-    const pending = journeyStatus === "deferred";
-    await page.waitForFunction(({pending, characterName}) => {
-      const stage = document.querySelector(pending ? ".pending-journey-stage" : ".journey-stage:has(.is-following)");
-      return stage?.querySelector("h1")?.textContent === characterName;
-    },{pending,characterName},{polling:25,timeout:6500});
+    await page.waitForFunction(name => {
+      const stage = document.querySelector(".journey-stage:has(.is-following)");
+      return stage?.querySelector("h1")?.textContent === name;
+    }, characterName, {polling:25,timeout:6500});
     await page.evaluate(()=>document.fonts.ready);
-    if (pending) await page.waitForFunction(() => {
-      const ctx = document.querySelector(".journey-terrain")?.getContext("2d");
-      return ctx && ctx.getImageData(0,0,1,1).data[3] > 0;
-    }, null, {polling: 25, timeout: 6000});
-    const seasons = await page.evaluate(k => window.journeys[k]?.seasons.map(s => s.season) ?? [0],key);
+    const seasons = await page.evaluate(k => window.journeys[k].seasons.map(s => s.season),key);
     let previous = null;
     for (const [i,number] of seasons.entries()) {
       const result = await page.evaluate(({key,i,previous,stepMs})=>{
@@ -84,10 +79,6 @@ async function audit(width, height) {
         const rect = selector => stage.querySelector(selector)?.getBoundingClientRect();
         const overlay = [".journey-copy", ".cinematic-header a", ".atlas-nav", ".journey-controls"].map(rect).filter(Boolean);
         if (overlay.some(r=> r.left< -1 || r.right>innerWidth+1 || r.top< -1 || r.bottom>innerHeight+1)) errors.push("controls clipped");
-        if (!window.journeys[key]) {
-          if (stage.querySelector(".journey-stop, .journey-label, .journey-marker")) errors.push("unmapped pin");
-          return {errors};
-        }
         const s = window.journeys[key].seasons[i];
         const marker = stage.querySelector(".journey-marker");
         const path = stage.querySelector(".journey-route-reveal");

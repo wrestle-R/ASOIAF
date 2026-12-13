@@ -2,9 +2,9 @@
 
 A map-led React experience for character journeys across Westeros and Essos.
 
-- `/` — the nine-realm tour.
-- `/home` — the searchable character index, with series and ready-journey filters.
-- `/journeys/:seriesSlug/:characterSlug` — a character's published journey or coverage status.
+- `/` opens the nine-realm tour.
+- `/home` lets you search by name, title or house and filter by series.
+- `/journeys/:seriesSlug/:characterSlug` opens a character's season-by-season map.
 
 ## Development
 
@@ -78,7 +78,7 @@ Successful public responses use `max-age=60`, `s-maxage=300`, and
 `stale-while-revalidate=600`. Closing and replacing a connection creates a fresh
 catalogue; do not mutate a dataset through an existing connection.
 
-Filter state lives in the URL, including `status=published` for ready journeys.
+The URL keeps the search text and selected series. Every card opens a journey.
 Obsolete catalogue requests are aborted so late responses cannot replace newer
 filter results.
 

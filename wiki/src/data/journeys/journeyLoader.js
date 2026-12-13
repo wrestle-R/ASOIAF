@@ -1,5 +1,3 @@
-import { getJourneyCatalogEntry } from "./journeyCatalog.js";
-
 const journeyModules = import.meta.glob("./characters/**/*.js");
 const loaders = new Map(
   Object.entries(journeyModules).map(([path, loader]) => {
@@ -16,11 +14,8 @@ export function hasPublishedJourney(seriesSlug, characterSlug) {
 }
 
 export async function loadJourney(seriesSlug, characterSlug) {
-  const key = `${seriesSlug}/${characterSlug}`;
-  const catalogEntry = getJourneyCatalogEntry(seriesSlug, characterSlug);
-  const loader = loaders.get(key);
-
-  if (catalogEntry?.journeyStatus !== "published" || !loader) return null;
+  const loader = loaders.get(`${seriesSlug}/${characterSlug}`);
+  if (!loader) return null;
 
   const module = await loader();
   return module.default ?? null;

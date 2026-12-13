@@ -419,15 +419,38 @@
 }
 .series-tabs button.is-active { border-bottom-color: transparent; }
 .series-tabs button.is-active::after { scale: 1; }
-.site-theme .catalog-result-count { font: 14px/1.2 var(--story-type); }
-.site-theme .catalog-result-count {
+.catalog-result-count {
   background: var(--paint) center / 100% 100% no-repeat;
   padding: .36em .9em .18em;
   color: var(--story-ink);
+  font: 14px/1.2 var(--story-type);
   rotate: -3deg;
-  border: none;
 }
 .character-card figcaption { font-size: .72rem; }
+.character-explore {
+  display: inline-flex;
+  align-items: center;
+  gap: .6em;
+  max-width: 100%;
+  margin-top: auto;
+  padding: .76em 1.05em .56em;
+  mask: var(--sheet) center / 100% 100% no-repeat;
+  background: var(--site-raised);
+  color: var(--story-paper);
+  font: .92rem/1 var(--story-type);
+}
+.character-explore svg {
+  width: 2.35em;
+  margin-top: -.2em;
+  color: var(--story-gold);
+}
+.character-card a:is(:hover, :focus-visible, :active) .character-explore {
+  background: var(--story-gold);
+  color: var(--story-ink);
+}
+.character-card a:is(:hover, :focus-visible, :active) .character-explore svg {
+  color: inherit;
+}
 
 .not-found-page .not-found-code {
   display: flex;
@@ -473,6 +496,7 @@
   .site-header .site-brand .brand-mark { width: 32px; height: 32px; }
 
   .character-card figcaption { font-size: .6rem; }
+  .character-explore { font-size: .83rem; }
   .series-tabs button::after { bottom: -2px; }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -488,6 +512,7 @@
   :is(.catalog-featured-character, .not-found-code span):nth-child(3) { animation-delay: 90ms; }
 
   .series-tabs button::after { transition: scale 160ms var(--ease-out); }
+  .character-explore { transition: background-color 150ms ease, color 150ms ease; }
   .site-theme :is(button, .not-found-actions a, .atlas-nav a), .realm-progress button,
   .realm-controls > *, .journey-controls > * { transition: scale 150ms var(--ease-out), color 150ms ease; }
   :is(.site-theme, .realm-stage, .journey-stage) :is(button, .not-found-actions a, .atlas-nav a):active { scale: .97; }
@@ -496,7 +521,8 @@
   .catalog-featured-character { transition: transform 180ms var(--ease-out); }
   .catalog-featured-character:hover { transform: translateY(-4px); }
   .character-card > a:hover .portrait img { transform: scale(1.025); }
-  .character-card a:hover .character-portrait-action { transform: rotate(45deg); }
+  .character-explore svg { transition: transform 180ms var(--ease-out); }
+  .character-card a:is(:hover, :focus-visible) .character-explore svg { transform: translateX(.28em); }
   .atlas-text-link svg { transition: transform 160ms var(--ease-out); }
   .atlas-text-link:hover svg { transform: translateX(4px); }
 
@@ -538,7 +564,7 @@
   mask-composite: intersect;
 }
 
-.journey-stage:not(.is-complete,.pending-journey-stage) .journey-vignette {
+.journey-stage:not(.is-complete) .journey-vignette {
   background: linear-gradient(180deg, #07090cdc, transparent 17%, transparent 79%, #07090cc7),
     radial-gradient(ellipse at center, transparent 55%, #07090c66);
 }

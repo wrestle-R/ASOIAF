@@ -25,6 +25,12 @@ async function runAfterCharacterRequest(page, action) {
 
 function collectBrowserErrors(page, label) {
   const errors = [];
+  page.on("request", (request) => {
+    const url = new URL(request.url());
+    if (url.pathname === "/api/characters" && url.searchParams.has("status")) {
+      fail(label, "catalogue request still filters by journey status");
+    }
+  });
   page.on("console", (message) => {
     if (message.type() === "error") errors.push(message.text());
   });
@@ -32,6 +38,19 @@ function collectBrowserErrors(page, label) {
   return () => {
     if (errors.length) fail(label, `browser errors: ${errors.join(" | ")}`);
   };
+}
+
+async function assertJourneyLinks(page, label, expected) {
+  const grid = page.locator(".character-grid");
+  const journeys = grid.getByRole("link", { name: /^Explore .+'s journey$/ });
+  const actions = journeys.getByText("Explore", { exact: true }).filter({ visible: true });
+  if (await journeys.count() !== expected || await actions.count() !== expected) {
+    fail(label, `expected ${expected} named journeys with a visible Explore action`);
+  }
+  const copy = await page.locator(".catalog-index").innerText();
+  if (/ready journeys only|journey ready|routes? in progress|journeys to explore|view status|verified route/i.test(copy)) {
+    fail(label, "the catalogue still displays journey readiness");
+  }
 }
 
 async function assertInitialCatalogue(page, label) {
@@ -47,9 +66,13 @@ async function assertInitialCatalogue(page, label) {
   if (await page.locator(".character-card").count() !== 30) {
     fail(label, `first page should contain 30 cards, found ${await page.locator(".character-card").count()}`);
   }
-  if (await page.locator('[data-journey-status="published"]').count() !== 30) {
-    fail(label, "published journeys are not presented first");
+  if (await page.getByRole("checkbox", { name: "Ready journeys only" }).count()) {
+    fail(label, "the obsolete readiness filter is still available");
   }
+  if (!await page.getByLabel("203 matching characters", { exact: true }).count()) {
+    fail(label, "the full catalogue count is missing");
+  }
+  await assertJourneyLinks(page, label, 30);
 
   const portraits = page.locator(".character-grid .portrait img");
   await portraits.first().scrollIntoViewIfNeeded();
@@ -94,13 +117,7 @@ async function assertDarkMode(page, label) {
 }
 
 async function assertFiltersAndAllCharacters(page, label) {
-  const ready = page.getByRole("checkbox", { name: "Ready journeys only" });
-  await runAfterCharacterRequest(page, () => ready.check());
-  if (new URL(page.url()).searchParams.get("status") !== "published") fail(label, "ready filter was not preserved in the URL");
-  if (await page.locator('[data-journey-status="deferred"]').count()) fail(label, "ready filter includes unavailable routes");
-  if (!await page.getByLabel("203 matching characters", { exact: true }).count()) fail(label, "ready filter does not report the published catalogue size");
-  await runAfterCharacterRequest(page, () => ready.uncheck());
-  const search = page.getByRole("searchbox", { name: "Find a character" });
+  const search = page.getByRole("searchbox", { name: "Find a character", exact: true });
   await runAfterCharacterRequest(page, () => search.fill("Stark"));
   if (new URL(page.url()).searchParams.get("search") !== "Stark") {
     fail(label, "search was not preserved in the URL");
@@ -121,7 +138,7 @@ async function assertFiltersAndAllCharacters(page, label) {
 
   await runAfterCharacterRequest(page, () => page.getByRole("button", { name: "All characters", exact: true }).click());
   for (let pageNumber = 0; pageNumber < 7; pageNumber += 1) {
-    const loadMore = page.getByRole("button", { name: /Show more characters|Charting more characters/ });
+    const loadMore = page.getByRole("button", { name: "Show more characters" });
     if (!await loadMore.count()) break;
     const countBefore = await page.locator(".character-card").count();
     await runAfterCharacterRequest(page, () => loadMore.click());
@@ -141,32 +158,38 @@ async function assertFiltersAndAllCharacters(page, label) {
   if (hrefs.some((href) => !/^\/journeys\/[a-z0-9-]+\/[a-z0-9-]+$/.test(href ?? ""))) {
     fail(label, "one or more cards has a non-canonical journey URL");
   }
-  const mappedCount = await cards.filter({ has: page.locator('[data-status="published"]') }).count();
-  const deferredCount = await cards.filter({ has: page.locator('[data-status="deferred"]') }).count();
-  const pendingCount = await cards.filter({ has: page.locator('[data-status="pending"]') }).count();
-  if (mappedCount !== 203) fail(label, `expected 203 mapped cards, found ${mappedCount}`);
-  if (deferredCount !== 0) fail(label, `expected 0 deferred cards, found ${deferredCount}`);
-  if (pendingCount !== 0) fail(label, `expected no pending cards, found ${pendingCount}`);
+  await assertJourneyLinks(page, label, 203);
 }
 
 async function assertCardDestinations(page, label) {
-  const mappedCard = page.locator('[data-journey-status="published"]').first();
-  const mappedHref = await mappedCard.locator(":scope > a").getAttribute("href");
-  await mappedCard.locator(":scope > a").click();
-  await page.locator(".journey-stage:not(.pending-journey-stage)").waitFor();
-  if (new URL(page.url()).pathname !== mappedHref) {
-    fail(label, `mapped card navigated to ${new URL(page.url()).pathname}`);
+  const firstLink = page.locator(".character-grid").getByRole("link").first();
+  const href = await firstLink.getAttribute("href");
+  await firstLink.getByText("Explore", { exact: true }).click();
+  await page.locator(".journey-route").waitFor({ state: "attached" });
+  if (new URL(page.url()).pathname !== href) {
+    fail(label, `Explore navigated to ${new URL(page.url()).pathname}`);
   }
 
-  await page.goto(new URL("/home?series=house-of-the-dragon", baseUrl).href, { waitUntil: "networkidle" });
+  const bookmark = new URL("/home?series=house-of-the-dragon&status=published&search=Benjicot", baseUrl);
+  await page.goto(bookmark.href, { waitUntil: "networkidle" });
   await waitForCatalogue(page);
-  const search = page.getByRole("searchbox", { name: "Find a character" });
-  await runAfterCharacterRequest(page, () => search.fill("Benjicot"));
-  await page.getByRole("link", { name: /Benjicot Blackwood/ }).click();
+  const params = new URL(page.url()).searchParams;
+  if (params.has("status") || params.get("series") !== "house-of-the-dragon" || params.get("search") !== "Benjicot") {
+    fail(label, "an old bookmark did not retain just its search and series filters");
+  }
+  if (await page.getByRole("searchbox", { name: "Find a character", exact: true }).inputValue() !== "Benjicot"
+      || !await page.getByLabel("1 matching character", { exact: true }).count()
+      || await page.getByRole("progressbar", { name: "Characters shown" }).count()) {
+    fail(label, "the saved search should show one result without pagination");
+  }
+  await page.getByRole("link", { name: "Explore Benjicot Blackwood's journey" }).press("Enter");
   await page.getByText("House seat only", { exact: true }).waitFor();
   if (await page.getByRole("link", { name: "Back to Home", exact: true }).getAttribute("href") !== "/home") {
-    fail(label, "ongoing journey does not return to the catalogue");
+    fail(label, "journey does not return to the catalogue");
   }
+
+  await page.goto(new URL("/journeys/game-of-thrones/unknown-character", baseUrl).href);
+  await page.getByRole("heading", { name: "This page has been lost to history." }).waitFor();
 }
 
 async function assertPhoneGrid(page, label) {
@@ -222,6 +245,10 @@ try {
       path: new URL("catalog-phone.png", outputDir).pathname,
       fullPage: true,
     });
+    await page.locator(".character-grid").getByRole("link", { name: "Explore Arya Stark's journey" })
+      .getByText("Explore", { exact: true }).tap();
+    await page.getByRole("heading", { name: "Arya Stark", exact: true }).waitFor();
+    await page.locator(".journey-route").waitFor({ state: "attached" });
     reportErrors();
     await context.close();
   }

@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef } from "react";
-import { JOURNEY_MAP, JOURNEY_ROUTE_SPEED } from "../../data/journeys/publishedJourneys.js";
+import { JOURNEY_MAP } from "../../data/journeys/places.js";
+import { JOURNEY_ROUTE_SPEED } from "../../data/journeys/builders.js";
 import { ease, zoom } from "../../lib/mapMotion.js";
 
 const HOLD_MS = 650;

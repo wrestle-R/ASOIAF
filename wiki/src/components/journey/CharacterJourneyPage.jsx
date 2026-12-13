@@ -18,14 +18,9 @@ import {
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { fetchCharacter } from "../../data/characterApi.js";
-import {
-  getJourneyCatalogEntry,
-  getSeasonOrigin,
-  getSeasonWaypoints,
-  JOURNEY_MAP,
-  loadJourney,
-} from "../../data/journeys/publishedJourneys.js";
+import { NotFoundPage } from "../not-found/NotFoundPage.jsx";
+import { hasPublishedJourney, loadJourney } from "../../data/journeys/journeyLoader.js";
+import { getSeasonOrigin, getSeasonWaypoints, JOURNEY_MAP } from "../../data/journeys/places.js";
 import { JourneyTerrain, RouteLabels, sizePins } from "./RouteLabels.jsx";
 import { useJourneyMotion } from "./useJourneyMotion.js";
 import { usePlaybackPaused } from "../../hooks/usePlaybackPaused.js";
@@ -81,14 +76,6 @@ function getUniqueSeasonWaypoints(season) {
   return [...pointsByPlace.values()];
 }
 
-function titleFromSlug(slug) {
-  return slug
-    .split("-")
-    .filter(Boolean)
-    .map((part) => `${part.charAt(0).toUpperCase()}${part.slice(1)}`)
-    .join(" ");
-}
-
 function JourneyBackLink() {
   return (
     <CinematicHeader>
@@ -105,106 +92,6 @@ function JourneyBackLink() {
         <span>Characters</span>
       </Link>
     </CinematicHeader>
-  );
-}
-
-function PendingJourneyPage({ catalogEntry, characterSlug, loadError, onRetry, seriesSlug }) {
-  useDismissOpening();
-  const phone = useMediaQuery(MOBILE_CAMERA_QUERY);
-  const [character, setCharacter] = useState(() => catalogEntry ? {
-    name: catalogEntry.characterName,
-    seriesName: catalogEntry.seriesName,
-  } : null);
-  const [error, setError] = useState(null);
-  const [characterLoadAttempt, setCharacterLoadAttempt] = useState(0);
-  const imageRef = useRef(null);
-  const [mapReady, setMapReady] = useState(false);
-
-  useCinematicViewport({ enabled: phone });
-
-  useEffect(() => {
-    if (catalogEntry) {
-      setCharacter({
-        name: catalogEntry.characterName,
-        seriesName: catalogEntry.seriesName,
-      });
-      setError(null);
-      return undefined;
-    }
-
-    const controller = new AbortController();
-    setCharacter(null);
-    setError(null);
-
-    fetchCharacter(seriesSlug, characterSlug, controller.signal)
-      .then((payload) => setCharacter(payload.character ?? payload))
-      .catch((reason) => {
-        if (reason.name !== "AbortError") setError(reason.message);
-      });
-
-    return () => controller.abort();
-  }, [catalogEntry, characterLoadAttempt, characterSlug, seriesSlug]);
-
-  const name = character?.name ?? titleFromSlug(characterSlug);
-  const unavailable = catalogEntry?.journeyStatus === "deferred";
-  const statusCopy = unavailable
-    ? `No confirmed map location through ${catalogEntry.journeyCoverage.throughEpisode}.`
-    : "This season-by-season journey is being prepared from verified appearances.";
-  const statusLabel = unavailable
-    ? "TV-canon route pending"
-    : "Journey coming soon";
-
-  useEffect(() => {
-    document.title = `${name} | A Map of Ice and Fire`;
-  }, [name]);
-
-  return (
-    <main className="journey-page pending-journey-page">
-      <section className="journey-stage pending-journey-stage" aria-labelledby="pending-journey-title">
-        <div className="journey-camera is-overview">
-          <img
-            ref={imageRef}
-            onLoad={() => setMapReady(true)}
-            crossOrigin="anonymous"
-            className="journey-map-image"
-            src={JOURNEY_MAP.image}
-            alt="Illustrated map of Westeros and Essos"
-            width={JOURNEY_MAP.width}
-            height={JOURNEY_MAP.height}
-            fetchPriority="high"
-            draggable="false"
-          />
-          <JourneyTerrain imageRef={imageRef} ready={mapReady} />
-        </div>
-        <div className="journey-vignette" aria-hidden="true" />
-        <div className="journey-copy pending-journey-copy">
-          <p className="journey-kicker">{character?.seriesName ?? "Character journey"}</p>
-          <h1 id="pending-journey-title">{name}</h1>
-          <p>
-            {error || loadError
-              ? "This journey could not be opened. Please try again."
-              : statusCopy}
-          </p>
-          <span className="pending-journey-status" role="status" aria-live="polite">
-            {error || loadError ? "Journey unavailable" : statusLabel}
-          </span>
-          {(error || loadError) && (
-            <Button
-              type="button"
-              variant="outline"
-              className="journey-retry-control"
-              onClick={() => {
-                if (loadError && onRetry) onRetry();
-                else setCharacterLoadAttempt((attempt) => attempt + 1);
-              }}
-            >
-              Try again
-            </Button>
-          )}
-        </div>
-        <JourneyBackLink />
-      </section>
-    </main>
   );
 }
 
@@ -952,10 +839,6 @@ function JourneyExperience({ journey }) {
 export function CharacterJourneyPage() {
   const navigate = useNavigate();
   const { characterSlug = "", seriesSlug = "" } = useParams();
-  const catalogEntry = getJourneyCatalogEntry(seriesSlug, characterSlug);
-  const [journey, setJourney] = useState(null);
-  const [loading, setLoading] = useState(catalogEntry?.journeyStatus === "published");
-  const [loadError, setLoadError] = useState(null);
 
   useEffect(() => {
     const handleEscape = (event) => {
@@ -967,52 +850,53 @@ export function CharacterJourneyPage() {
     window.addEventListener("keydown", handleEscape);
     return () => window.removeEventListener("keydown", handleEscape);
   }, [navigate]);
-  const [loadAttempt, setLoadAttempt] = useState(0);
+
+  if (!hasPublishedJourney(seriesSlug, characterSlug)) return <NotFoundPage />;
+
+  return (
+    <JourneyRoute
+      key={`${seriesSlug}/${characterSlug}`}
+      seriesSlug={seriesSlug}
+      characterSlug={characterSlug}
+    />
+  );
+}
+
+function JourneyRoute({ seriesSlug, characterSlug }) {
+  const [journey, setJourney] = useState(null);
+  const [loadFailed, setLoadFailed] = useState(false);
+  useDismissOpening(loadFailed);
 
   useEffect(() => {
     let active = true;
-    setJourney(null);
-    setLoadError(null);
-
-    if (catalogEntry?.journeyStatus !== "published") {
-      setLoading(false);
-      return () => {
-        active = false;
-      };
-    }
-
-    setLoading(true);
     loadJourney(seriesSlug, characterSlug)
       .then((loadedJourney) => {
         if (!active) return;
-        if (!loadedJourney) throw new Error("Published journey module is missing");
-        setJourney(loadedJourney);
+        if (loadedJourney) setJourney(loadedJourney);
+        else setLoadFailed(true);
       })
-      .catch((reason) => {
-        if (active) setLoadError(reason);
-      })
-      .finally(() => {
-        if (active) setLoading(false);
+      .catch(() => {
+        if (active) setLoadFailed(true);
       });
 
     return () => {
       active = false;
     };
-  }, [catalogEntry, characterSlug, loadAttempt, seriesSlug]);
+  }, [characterSlug, seriesSlug]);
 
-  if (loading) return <PageLoading />;
-
-  if (!journey) {
+  if (loadFailed) {
     return (
-      <PendingJourneyPage
-        catalogEntry={catalogEntry}
-        characterSlug={characterSlug}
-        loadError={loadError}
-        onRetry={loadError ? () => setLoadAttempt((attempt) => attempt + 1) : undefined}
-        seriesSlug={seriesSlug}
-      />
+      <main className="journey-page">
+        <JourneyBackLink />
+        <div className="journey-map-error" role="alert">
+          <strong>This journey could not be opened.</strong>
+          <Button type="button" variant="outline" onClick={() => window.location.reload()}>
+            Try again
+          </Button>
+        </div>
+      </main>
     );
   }
 
-  return <JourneyExperience key={journey.key} journey={journey} />;
+  return journey ? <JourneyExperience journey={journey} /> : <PageLoading />;
 }

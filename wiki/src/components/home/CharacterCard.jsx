@@ -3,26 +3,14 @@ import { Link } from "react-router-dom";
 import { Portrait } from "./Portrait.jsx";
 
 export const CharacterCard = memo(function CharacterCard({ character, index }) {
-  const available = character.journeyStatus === "published";
-  const deferred = character.journeyStatus === "deferred";
-  const actionLabel = available
-    ? `Open ${character.name}'s season journey`
-    : deferred
-      ? `View ${character.name}'s journey status`
-      : `Preview ${character.name}'s journey status`;
-
   return (
     <article
       className="character-card"
-      data-journey-status={character.journeyStatus}
       style={{ "--entry-delay": `${(index < 4 ? index * 30 : 0)}ms` }}
     >
-      <Link to={character.journeyUrl} aria-label={actionLabel}>
+      <Link to={character.journeyUrl} aria-label={`Explore ${character.name}'s journey`}>
         <figure>
           <Portrait src={character.portrait?.url} name={character.name} />
-          <span className="character-portrait-action" aria-hidden="true">
-            ↗
-          </span>
           <figcaption>{character.seriesName}</figcaption>
         </figure>
         <div className="character-card-copy">
@@ -30,23 +18,20 @@ export const CharacterCard = memo(function CharacterCard({ character, index }) {
             <h2>{character.name}</h2>
             <p>{character.title || character.family || "Season journey"}</p>
           </div>
-          <div className="character-card-footer">
-            <span
-              className="journey-status"
-              data-status={character.journeyStatus}
+          <span className="character-explore" aria-hidden="true">
+            Explore
+            <svg
+              viewBox="0 0 38 16"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
             >
-              {available
-                ? `Journey ready · ${character.journeyCoverage?.throughEpisode || "Verified route"}`
-                : "Route in progress"}
-            </span>
-            <span className="character-card-arrow" aria-hidden="true">
-              {available
-                ? "Explore ↗"
-                : deferred
-                  ? "View status ↗"
-                  : "Preview ↗"}
-            </span>
-          </div>
+              <path d="M2 10C14 21 17 0 35 7" strokeDasharray="1 4" />
+              <path d="m30 2 6 5-7 4" />
+            </svg>
+          </span>
         </div>
       </Link>
     </article>

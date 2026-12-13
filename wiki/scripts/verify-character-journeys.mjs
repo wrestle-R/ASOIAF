@@ -517,7 +517,7 @@ async function openJourney(page, journey) {
   await gotoWithRetry(page, new URL(pathFor(journey), baseUrl).href, {
     waitUntil: "networkidle",
   });
-  await page.locator(".journey-stage:not(.pending-journey-stage)").waitFor();
+  await page.locator(".journey-stage").waitFor();
   await page.locator(".journey-kicker").filter({ hasText: /^Season \d+ of \d+$/ }).waitFor();
 
   return {
@@ -549,7 +549,6 @@ async function verifyPublishedDesktop(browser) {
     }
     const dash = await page.locator(".journey-route:not(.journey-route-dragon)").evaluate((element) => getComputedStyle(element).strokeDasharray);
     if (dash === "none") fail(label, "route is not dotted");
-    if (await page.locator(".pending-journey-stage").count()) fail(label, "published journey opened a pending state");
 
     await page.waitForTimeout(180);
     await page.keyboard.press("Space");
@@ -769,15 +768,9 @@ async function verifyEveryCharacterRoute(browser, characters) {
       waitUntil: "domcontentloaded",
     });
 
-    if (character.journeyStatus === "published") {
-      await page.locator(".journey-stage:not(.pending-journey-stage)").waitFor();
-      await page.locator(".journey-route").waitFor({ state: "attached" });
-      await page.waitForFunction((name) => document.title.includes(name), character.name);
-    } else {
-      await page.locator(".pending-journey-stage").waitFor();
-      await page.getByRole("heading", { name: character.name, exact: true }).waitFor();
-      await page.getByText("TV-canon route pending", { exact: true }).waitFor();
-    }
+    await page.locator(".journey-route").waitFor({ state: "attached" });
+    await page.getByRole("heading", { name: character.name, exact: true }).waitFor();
+    await page.waitForFunction((name) => document.title.includes(name), character.name);
 
     const backLinks = page.locator("a.journey-back-control[href='/home']");
     if (await backLinks.count() !== 1) {

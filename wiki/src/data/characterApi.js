@@ -17,18 +17,9 @@ export async function fetchCharacters(options = {}, signal) {
   if (options.series && options.series !== "all") {
     parameters.set("series", options.series);
   }
-  if (options.status) parameters.set("status", options.status);
   parameters.set("limit", String(options.limit ?? 30));
   parameters.set("offset", String(options.offset ?? 0));
 
   const response = await fetch(`/api/characters?${parameters}`, { signal });
-  return readJson(response);
-}
-
-export async function fetchCharacter(seriesSlug, characterSlug, signal) {
-  const response = await fetch(
-    `/api/characters/${encodeURIComponent(seriesSlug)}/${encodeURIComponent(characterSlug)}`,
-    { signal },
-  );
   return readJson(response);
 }
