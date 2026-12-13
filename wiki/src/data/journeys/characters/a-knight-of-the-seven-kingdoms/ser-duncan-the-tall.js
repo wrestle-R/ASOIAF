@@ -19,22 +19,22 @@ export default createJourney({
       "stops": [
         {
           "placeId": "ashford-meadow",
-          "depiction": "officially_inferred",
+          "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "official synopsis endpoint",
+          "evidenceType": "tournament scene and episode credit",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S1E1",
-              "scene": "The official synopsis states that Dunk travels to Ashford for a tournament.",
+              "scene": "Dunk enters the tourney grounds",
               "source": {
                 "title": "A Knight of the Seven Kingdoms S1E1: “The Hedge Knight” — HBO",
                 "url": "https://press.wbd.com/na/property/knight-seven-kingdoms/synopses"
               },
               "evidence": {
-                "title": "Ser Duncan the Tall — television character record",
-                "url": "https://gameofthrones.fandom.com/wiki/Duncan_the_Tall"
+                "title": "Ser Duncan the Tall — episode cast",
+                "url": "https://www.tvmaze.com/episodes/3391836/a-knight-of-the-seven-kingdoms-1x01-the-hedge-knight"
               }
             }
           ]

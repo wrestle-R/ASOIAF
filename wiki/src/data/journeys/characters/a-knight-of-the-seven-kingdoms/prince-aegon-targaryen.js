@@ -19,22 +19,22 @@ export default createJourney({
       "stops": [
         {
           "placeId": "ashford-meadow",
-          "depiction": "officially_inferred",
+          "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "official synopsis endpoint",
+          "evidenceType": "tournament scene and episode credit",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
-              "episode": "S1E1",
-              "scene": "The official synopsis places Egg's meeting with Dunk at Ashford.",
+              "episode": "S1E2",
+              "scene": "Dunk and Egg seek equipment at the tourney",
               "source": {
-                "title": "A Knight of the Seven Kingdoms S1E1: “The Hedge Knight” — HBO",
+                "title": "A Knight of the Seven Kingdoms S1E2: “Hard Salt Beef” — HBO",
                 "url": "https://press.wbd.com/na/property/knight-seven-kingdoms/synopses"
               },
               "evidence": {
-                "title": "Prince Aegon Targaryen — television character record",
-                "url": "https://gameofthrones.fandom.com/wiki/Aegon_Targaryen"
+                "title": "Prince Aegon Targaryen — episode cast",
+                "url": "https://www.tvmaze.com/episodes/3391838/a-knight-of-the-seven-kingdoms-1x02-hard-salt-beef"
               }
             }
           ]
