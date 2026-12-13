@@ -1,0 +1,1267 @@
+{
+  "a-knight-of-the-seven-kingdoms/prince-daeron-targaryen/S1E5/ashford-meadow": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Daeron_Targaryen_(son_of_Maekar)",
+    "evidenceTitle": "Wiki of Westeros, Prince Daeron Targaryen",
+    "note": "Daeron joins Aerion’s side at Ashford. His earlier encounter with Dunk was at an inn.",
+    "source": "https://www.theringer.com/2026/02/06/a-knight-of-the-seven-kingdoms/a-knight-of-the-seven-kingdoms-episode-4-recap-trial-of-seven",
+    "sourceTitle": "The Ringer, trial participants at Ashford Meadow"
+  },
+  "a-knight-of-the-seven-kingdoms/rowan-fossoway/S1E1/ashford-meadow": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Rowan_Fossoway",
+    "evidenceTitle": "Wiki of Westeros, Rowan Fossoway",
+    "note": "Dunk meets Red, later Rowan Fossoway, with Beony at Manfred’s camp at Ashford.",
+    "source": "https://screenscripts.com/a-knight-of-the-seven-kingdoms/s01e01_the_hedge_knight/#S3",
+    "sourceTitle": "ScreenScripts, scene 3"
+  },
+  "a-knight-of-the-seven-kingdoms/ser-humfrey-beesbury/S1E5/ashford-meadow": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Humfrey_Beesbury",
+    "evidenceTitle": "Wiki of Westeros, Ser Humfrey Beesbury",
+    "note": "Beesbury fights alongside his brother-in-law Hardyng on Dunk’s side. Dunk hears of both deaths after the trial.",
+    "source": "https://screenscripts.com/a-knight-of-the-seven-kingdoms/s01e05_in_the_name_of_the_mother/#S20",
+    "sourceTitle": "ScreenScripts, scene 20"
+  },
+  "a-knight-of-the-seven-kingdoms/ser-humfrey-hardyng/S1E5/ashford-meadow": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Humfrey_Hardyng",
+    "evidenceTitle": "Wiki of Westeros, Ser Humfrey Hardyng",
+    "note": "Hardyng joins Dunk’s side after his earlier joust against Aerion. Dunk hears of his death after the trial.",
+    "source": "https://screenscripts.com/a-knight-of-the-seven-kingdoms/s01e05_in_the_name_of_the_mother/#S20",
+    "sourceTitle": "ScreenScripts, scene 20"
+  },
+  "a-knight-of-the-seven-kingdoms/ser-robyn-rhysling/S1E5/ashford-meadow": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Robyn_Rhysling",
+    "evidenceTitle": "Wiki of Westeros, Ser Robyn Rhysling",
+    "note": "Robyn fights for Dunk at Ashford and unhorses Daeron in the first charge.",
+    "source": "https://www.theringer.com/2026/02/06/a-knight-of-the-seven-kingdoms/a-knight-of-the-seven-kingdoms-episode-4-recap-trial-of-seven",
+    "sourceTitle": "The Ringer, trial participants at Ashford Meadow"
+  },
+  "a-knight-of-the-seven-kingdoms/ser-roland-crakehall/S1E2/ashford-meadow": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Roland_Crakehall",
+    "evidenceTitle": "Wiki of Westeros, Ser Roland Crakehall",
+    "note": "Roland Crakehall accompanies the royal party to the tourney. Dunk approaches the Kingsguard at Ashford.",
+    "source": "https://www.sky.com/watch/a-knight-of-the-seven-kingdoms/season-1-episode-2",
+    "sourceTitle": "Sky episode guide"
+  },
+  "game-of-thrones/arya-stark/S4E10/saltpans": {
+    "basis": "Scripted port of departure",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Scene index for The Children, coastal departure",
+    "note": "Arya boards a ship for Braavos. The screenplay names Saltpans Harbor where the scene index uses the broader Vale coast.",
+    "source": "https://storyfactory.uk/wp-content/uploads/2019/05/Game-of-Thrones-S04E10-The-Children.pdf#page=54",
+    "sourceTitle": "The Children, screenplay, Saltpans Harbor"
+  },
+  "game-of-thrones/arya-stark/S4E10/vale-road": {
+    "basis": "Regional placement",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Scene index for The Children",
+    "note": "Brienne and Podrick find Arya and the Hound on the road near the Eyrie.",
+    "source": "https://storyfactory.uk/wp-content/uploads/2019/05/Game-of-Thrones-S04E10-The-Children.pdf",
+    "sourceTitle": "The Children, screenplay, roadside encounter"
+  },
+  "game-of-thrones/brienne-of-tarth/S4E10/vale-road": {
+    "basis": "Regional placement",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Scene index for The Children",
+    "note": "Brienne and Podrick find Arya and the Hound on the road near the Eyrie.",
+    "source": "https://storyfactory.uk/wp-content/uploads/2019/05/Game-of-Thrones-S04E10-The-Children.pdf",
+    "sourceTitle": "The Children, screenplay, roadside encounter"
+  },
+  "game-of-thrones/davos-seaworth/S7E7/blackwater-bay": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Davos approaches the capital with Jon’s party by ship before the Dragonpit meeting.",
+    "source": "https://gameofthrones.fandom.com/wiki/The_Dragon_and_the_Wolf",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "game-of-thrones/euron-greyjoy/S8E1/blackwater-bay": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Euron looks toward King’s Landing from the Iron Fleet before visiting his prisoner below deck.",
+    "source": "https://screenscripts.com/game-of-thrones/s08e01_winterfell/#S6",
+    "sourceTitle": "ScreenScripts, scene 6"
+  },
+  "game-of-thrones/grey-worm/S6E10/summer-sea": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Grey Worm sails with the Unsullied aboard a ship in the convoy.",
+    "source": "https://screenscripts.com/game-of-thrones/s06e10_the_winds_of_winter/#S69",
+    "sourceTitle": "ScreenScripts, scene 69"
+  },
+  "game-of-thrones/jon-snow/S8E5/blackwater-bay": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Jon and Tyrion approach the shore by boat. Davos waits at the camp below the capital.",
+    "source": "https://screenscripts.com/game-of-thrones/s08e05_the_bells/#S11",
+    "sourceTitle": "ScreenScripts, scene 11"
+  },
+  "game-of-thrones/jorah-mormont/S7E7/blackwater-bay": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Jorah stands with Jon on the foredeck of the ship approaching King’s Landing.",
+    "source": "https://screenscripts.com/game-of-thrones/s07e07_the_dragon_and_the_wolf/#S3",
+    "sourceTitle": "ScreenScripts, scene 3"
+  },
+  "game-of-thrones/missandei/S6E10/summer-sea": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Tyrion, Varys and Missandei accompany Daenerys on the lead vessel as the fleet crosses the Summer Sea.",
+    "source": "https://screenscripts.com/game-of-thrones/s06e10_the_winds_of_winter/#S69",
+    "sourceTitle": "ScreenScripts, scene 69"
+  },
+  "game-of-thrones/petyr-baelish/S4E3/blackwater-bay": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Dontos rows Sansa from the capital to Petyr’s waiting ship. The marker represents the bay, not a known anchorage.",
+    "source": "https://screenscripts.com/game-of-thrones/s04e03_breaker_of_chains/#S4",
+    "sourceTitle": "ScreenScripts, scene 4"
+  },
+  "game-of-thrones/podrick-payne/S4E10/vale-road": {
+    "basis": "Regional placement",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Scene index for The Children",
+    "note": "Brienne and Podrick find Arya and the Hound on the road near the Eyrie.",
+    "source": "https://storyfactory.uk/wp-content/uploads/2019/05/Game-of-Thrones-S04E10-The-Children.pdf",
+    "sourceTitle": "The Children, screenplay, roadside encounter"
+  },
+  "game-of-thrones/sandor-clegane/S4E10/vale-road": {
+    "basis": "Regional placement",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Scene index for The Children",
+    "note": "Brienne and Podrick find Arya and the Hound on the road near the Eyrie.",
+    "source": "https://storyfactory.uk/wp-content/uploads/2019/05/Game-of-Thrones-S04E10-The-Children.pdf",
+    "sourceTitle": "The Children, screenplay, roadside encounter"
+  },
+  "game-of-thrones/sansa-stark/S4E3/blackwater-bay": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Dontos rows Sansa from the capital to Petyr’s waiting ship. The marker represents the bay, not a known anchorage.",
+    "source": "https://screenscripts.com/game-of-thrones/s04e03_breaker_of_chains/#S4",
+    "sourceTitle": "ScreenScripts, scene 4"
+  },
+  "game-of-thrones/theon-greyjoy/S6E10/summer-sea": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Theon and Yara sail together aboard a Greyjoy ship in Daenerys’s departing fleet.",
+    "source": "https://screenscripts.com/game-of-thrones/s06e10_the_winds_of_winter/#S69",
+    "sourceTitle": "ScreenScripts, scene 69"
+  },
+  "game-of-thrones/theon-greyjoy/S8E1/blackwater-bay": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Theon frees Yara aboard Euron’s ship. The fleet lies offshore from King’s Landing.",
+    "source": "https://screenscripts.com/game-of-thrones/s08e01_winterfell/#S11",
+    "sourceTitle": "ScreenScripts, scene 11"
+  },
+  "game-of-thrones/tyrion-lannister/S6E10/summer-sea": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Tyrion, Varys and Missandei accompany Daenerys on the lead vessel as the fleet crosses the Summer Sea.",
+    "source": "https://screenscripts.com/game-of-thrones/s06e10_the_winds_of_winter/#S69",
+    "sourceTitle": "ScreenScripts, scene 69"
+  },
+  "game-of-thrones/tyrion-lannister/S8E5/blackwater-bay": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Jon and Tyrion approach the shore by boat. Davos waits at the camp below the capital.",
+    "source": "https://screenscripts.com/game-of-thrones/s08e05_the_bells/#S11",
+    "sourceTitle": "ScreenScripts, scene 11"
+  },
+  "game-of-thrones/varys/S6E10/summer-sea": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Tyrion, Varys and Missandei accompany Daenerys on the lead vessel as the fleet crosses the Summer Sea.",
+    "source": "https://screenscripts.com/game-of-thrones/s06e10_the_winds_of_winter/#S69",
+    "sourceTitle": "ScreenScripts, scene 69"
+  },
+  "game-of-thrones/yara-greyjoy/S6E10/summer-sea": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Theon and Yara sail together aboard a Greyjoy ship in Daenerys’s departing fleet.",
+    "source": "https://screenscripts.com/game-of-thrones/s06e10_the_winds_of_winter/#S69",
+    "sourceTitle": "ScreenScripts, scene 69"
+  },
+  "game-of-thrones/yara-greyjoy/S8E1/blackwater-bay": {
+    "basis": "Scene cross-check",
+    "evidence": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/episodes.json",
+    "evidenceTitle": "Lancaster scene index",
+    "note": "Theon frees Yara aboard Euron’s ship. The fleet lies offshore from King’s Landing.",
+    "source": "https://screenscripts.com/game-of-thrones/s08e01_winterfell/#S11",
+    "sourceTitle": "ScreenScripts, scene 11"
+  },
+  "house-of-the-dragon/addam-of-hull/S3E1/isle-of-faces": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.gamesradar.com/entertainment/fantasy-shows/house-of-the-dragon-season-3-isle-of-faces/",
+    "evidenceTitle": "GamesRadar+, island ambush",
+    "note": "Addam, Hugh and Ulf wait for Vhagar near Harrenhal. The island marker represents their camp on the Gods Eye.",
+    "source": "https://comicon.com/2026/06/26/fire-blood-files-the-significance-of-the-dragonseeds-campsite/",
+    "sourceTitle": "Comicon, campsite on the Gods Eye"
+  },
+  "house-of-the-dragon/addam-of-hull/S3E6/vale": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Rhaena sees Moondancer and Seasmoke over the Vale. The search flight does not establish a stop inside the Eyrie.",
+    "source": "https://gameofthrones.fandom.com/wiki/Faceless_Men_(episode)",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "house-of-the-dragon/aegon-ii-targaryen/S1E7/driftmark": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Aegon_II_Targaryen",
+    "evidenceTitle": "Wiki of Westeros, Aegon II Targaryen",
+    "note": "Aegon drinks at Laena’s funeral on Driftmark. Alicent later questions him after the fight.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e07_driftmark/#S2",
+    "sourceTitle": "ScreenScripts, scene 2"
+  },
+  "house-of-the-dragon/aegon-ii-targaryen/S1E8/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Aegon_II_Targaryen",
+    "evidenceTitle": "Wiki of Westeros, Aegon II Targaryen",
+    "note": "The elder Aegon taunts Jace at the family dinner. He is Alicent’s son.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e08_the_lord_of_the_tides/#S31",
+    "sourceTitle": "ScreenScripts, scene 31"
+  },
+  "house-of-the-dragon/aegon-targaryen/S1E8/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Lord_of_the_Tides",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Rhaenyra introduces her sons Aegon and Viserys to their grandfather in the king’s chambers.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e08_the_lord_of_the_tides/#S9",
+    "sourceTitle": "ScreenScripts, scene 9"
+  },
+  "house-of-the-dragon/aegon-targaryen/S2E3/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.kpcw.org/npr-top-stories/2024-06-30/house-of-the-dragon-season-2-episode-3-make-it-make-sense",
+    "evidenceTitle": "NPR, departure for the Vale",
+    "note": "Rhaenyra entrusts her two youngest sons to Rhaena. They leave Dragonstone by ship with the Vale party.",
+    "source": "https://gameofthrones.fandom.com/wiki/The_Burning_Mill",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "house-of-the-dragon/aegon-targaryen/S2E6/eyrie": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Aegon_Targaryen_(son_of_Rhaenyra)",
+    "evidenceTitle": "Wiki of Westeros, Aegon Targaryen",
+    "note": "The younger princes play with Stormcloud in Jeyne’s household. Use the episode showing them there, not the earlier discussion of their arrival.",
+    "source": "https://www.dexerto.com/tv-movies/house-of-the-dragon-stormcloud-and-riders-explained-2832865/",
+    "sourceTitle": "Dexerto, Stormcloud at the Eyrie"
+  },
+  "house-of-the-dragon/aegon-targaryen/S2E7/bloody-gate": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Jeyne sees the younger boys’ party leave through the Bloody Gate. Their intended destination is not shown.",
+    "source": "https://winteriscoming.net/posts/house-of-the-dragon-episode-207-the-red-sowing-easter-eggs-and-secrets-01j3y0f34rgr",
+    "sourceTitle": "Winter Is Coming, departure through the Bloody Gate"
+  },
+  "house-of-the-dragon/aemond-targaryen/S1E7/driftmark": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Driftmark_(episode)",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Aemond claims Vhagar on Driftmark and loses an eye in the fight with the other children.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e07_driftmark/#S14",
+    "sourceTitle": "ScreenScripts, scene 14"
+  },
+  "house-of-the-dragon/aemond-targaryen/S1E8/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Lord_of_the_Tides",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Aemond’s toast to his nephews provokes a fight at the royal supper.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e08_the_lord_of_the_tides/#S33",
+    "sourceTitle": "ScreenScripts, scene 33"
+  },
+  "house-of-the-dragon/alfred-broome/S2E2/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Alfred_Broome",
+    "evidenceTitle": "Wiki of Westeros, Alfred Broome",
+    "note": "Alfred challenges the reports surrounding Jaehaerys’s death at the council on Dragonstone.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e02_rhaenyra_the_cruel/#S9",
+    "sourceTitle": "ScreenScripts, scene 9"
+  },
+  "house-of-the-dragon/alfred-broome/S2E8/harrenhal": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Alfred arrives at Harrenhal to speak privately with Daemon about the succession.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e08_the_queen_who_ever_was/#S6",
+    "sourceTitle": "ScreenScripts, scene 6"
+  },
+  "house-of-the-dragon/alicent-hightower/S1E8/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Lord_of_the_Tides",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Alicent receives Dyana in private at the Red Keep before confronting her son.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e08_the_lord_of_the_tides/#S12",
+    "sourceTitle": "ScreenScripts, scene 12"
+  },
+  "house-of-the-dragon/alyn-of-hull/S3E1/gullet": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Salt_and_Sea%2C_Fire_and_Blood",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Alyn directs his crew during the naval battle in the Gullet.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e01_salt_and_sea_fire_and_blood/#S28",
+    "sourceTitle": "ScreenScripts, scene 28"
+  },
+  "house-of-the-dragon/alyn-of-hull/S3E3/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Rhaenyra_Triumphant",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Alyn attends Rhaenyra’s dinner with Corlys and Addam in the capital. Corlys acknowledges the brothers as his sons.",
+    "source": "https://www.sky.com/watch/house-of-the-dragon/season-3-episode-3-explained",
+    "sourceTitle": "Sky episode guide"
+  },
+  "house-of-the-dragon/alys-rivers/S2E3/harrenhal": {
+    "basis": "Scene cross-check",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s02e03_the_burning_mill/#S25",
+    "evidenceTitle": "ScreenScripts, scene 25",
+    "note": "Alys observes the surrender of Harrenhal and later speaks to Daemon in the godswood.",
+    "source": "https://gameofthrones.fandom.com/wiki/Alys_Rivers",
+    "sourceTitle": "Wiki of Westeros, Alys Rivers"
+  },
+  "house-of-the-dragon/alysanne-blackwood/S3E1/red-fork": {
+    "basis": "Scene and setting",
+    "evidence": "https://www.tvmaze.com/episodes/3605061/house-of-the-dragon-3x01-salt-and-sea-fire-and-blood",
+    "evidenceTitle": "TVmaze episode credits",
+    "note": "Alysanne joins the Riverlands campaign and witnesses the arrival of the Winter Wolves.",
+    "source": "https://gameofthrones.fandom.com/wiki/Alysanne_Blackwood",
+    "sourceTitle": "Wiki of Westeros, Alysanne Blackwood"
+  },
+  "house-of-the-dragon/alysanne-blackwood/S3E8/tumbleton": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.nataliebochenski.com/season-three-recaps-1/2026/8/14/s3e8-the-treasons-at-tumbleton",
+    "evidenceTitle": "Natalie Bochenski, Tumbleton recap",
+    "note": "Alysanne commands Riverlanders with Oscar during the attack on a gate at Tumbleton.",
+    "source": "https://gameofthrones.fandom.com/wiki/The_Treasons_at_Tumbleton",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "house-of-the-dragon/amos-bracken/S2E7/harrenhal": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Amos_Bracken",
+    "evidenceTitle": "Wiki of Westeros, Amos Bracken",
+    "note": "Amos appears with his son before Oscar and Daemon at Harrenhal for the judgment of Willem Blackwood.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e07_the_red_sowing/#S10",
+    "sourceTitle": "ScreenScripts, scene 10"
+  },
+  "house-of-the-dragon/baela-targaryen/S1E8/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Lord_of_the_Tides",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Baela and Rhaena attend the family supper at the Red Keep after the succession hearing.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e08_the_lord_of_the_tides/#S32",
+    "sourceTitle": "ScreenScripts, scene 32"
+  },
+  "house-of-the-dragon/baela-targaryen/S2E3/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Burning_Mill",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Baela says goodbye to Rhaena at the departure from Dragonstone and stays in the queen’s service.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e03_the_burning_mill/#S14",
+    "sourceTitle": "ScreenScripts, scene 14"
+  },
+  "house-of-the-dragon/baela-targaryen/S3E6/vale": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Rhaena sees Moondancer and Seasmoke over the Vale. The search flight does not establish a stop inside the Eyrie.",
+    "source": "https://gameofthrones.fandom.com/wiki/Faceless_Men_(episode)",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "house-of-the-dragon/bartimos-celtigar/S1E10/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Bartimos_Celtigar",
+    "evidenceTitle": "Wiki of Westeros, Bartimos Celtigar",
+    "note": "Bartimos reports news of Corlys and discusses the ravens at the Black Council on Dragonstone.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e10_the_black_queen/#S8",
+    "sourceTitle": "ScreenScripts, scene 8"
+  },
+  "house-of-the-dragon/bartimos-celtigar/S2E1/dragonstone": {
+    "basis": "Scene and setting",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s02e01_a_son_for_a_son/#S20",
+    "evidenceTitle": "ScreenScripts, scene 20",
+    "note": "Bartimos Celtigar attends the Black Council when Rhaenyra returns from searching for Luke. The individual account identifies the attendee and the episode establishes Dragonstone.",
+    "source": "https://gameofthrones.fandom.com/wiki/Bartimos_Celtigar",
+    "sourceTitle": "Wiki of Westeros, Bartimos Celtigar"
+  },
+  "house-of-the-dragon/bartimos-celtigar/S2E3/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Burning_Mill",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Bartimos warns the queen that Cole could call on a dragon after Baela reports to the council.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e03_the_burning_mill/#S23",
+    "sourceTitle": "ScreenScripts, scene 23"
+  },
+  "house-of-the-dragon/bartimos-celtigar/S3E2/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Gerardys and Bartimos raise their objections on Dragonstone as Rhaenyra and Daemon prepare to fly to the capital.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e02_queens_landing/#S19",
+    "sourceTitle": "ScreenScripts, scene 19"
+  },
+  "house-of-the-dragon/blood/S2E1/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://time.com/6988172/house-of-the-dragon-season-2-premiere-jaehaerys-blood-and-cheese/",
+    "evidenceTitle": "TIME, the twins in the Red Keep",
+    "note": "Blood and Cheese enter the royal apartments through the palace passages and find Helaena with the twins.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e01_a_son_for_a_son/#S30",
+    "sourceTitle": "ScreenScripts, scene 30"
+  },
+  "house-of-the-dragon/cheese/S2E1/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://time.com/6988172/house-of-the-dragon-season-2-premiere-jaehaerys-blood-and-cheese/",
+    "evidenceTitle": "TIME, the twins in the Red Keep",
+    "note": "Blood and Cheese enter the royal apartments through the palace passages and find Helaena with the twins.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e01_a_son_for_a_son/#S30",
+    "sourceTitle": "ScreenScripts, scene 30"
+  },
+  "house-of-the-dragon/corlys-velaryon/S2E7/driftmark": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Corlys instructs Alyn to arrange fishing boats at the Driftmark docks.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e07_the_red_sowing/#S17",
+    "sourceTitle": "ScreenScripts, scene 17"
+  },
+  "house-of-the-dragon/daemon-targaryen/S3E1/red-fork": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Daemon and Oscar survey the aftermath of the Riverlords’ ambush at the Red Fork. The later Lakeshore battle is a separate event.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e01_salt_and_sea_fire_and_blood/#S8",
+    "sourceTitle": "ScreenScripts, scene 8"
+  },
+  "house-of-the-dragon/daemon-targaryen/S3E4/eyrie": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Daemon negotiates with Jeyne Arryn at the Eyrie before his encounter with Rhaena away from the castle.",
+    "source": "https://gameofthrones.fandom.com/wiki/Tumbleton_(episode)",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "house-of-the-dragon/daeron-targaryen/S3E4/tumbleton": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Daeron attends Ormund at Tumbleton during the occupation and hears the dispute involving Kat’s family.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e04_tumbleton/#S5",
+    "sourceTitle": "ScreenScripts, scene 5"
+  },
+  "house-of-the-dragon/dyana/S1E8/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Dyana",
+    "evidenceTitle": "Wiki of Westeros, Dyana",
+    "note": "Dyana describes her encounter with Aegon to Alicent inside the Red Keep.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e08_the_lord_of_the_tides/#S10",
+    "sourceTitle": "ScreenScripts, scene 10"
+  },
+  "house-of-the-dragon/dyana/S2E3/kings-landing": {
+    "basis": "Scene and setting",
+    "evidence": "https://www.tvmaze.com/episodes/2803513/house-of-the-dragon-2x03-the-burning-mill",
+    "evidenceTitle": "TVmaze episode credits",
+    "note": "Dyana works at a tavern after leaving the Red Keep.",
+    "source": "https://gameofthrones.fandom.com/wiki/Dyana",
+    "sourceTitle": "Wiki of Westeros, Dyana"
+  },
+  "house-of-the-dragon/dyana/S2E5/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Dyana recognizes Elinda at her door in King’s Landing. This contact follows Dyana’s earlier tavern appearance.",
+    "source": "https://gameofthrones.fandom.com/wiki/Dyana",
+    "sourceTitle": "Wiki of Westeros, Dyana"
+  },
+  "house-of-the-dragon/elinda-massey/S1E6/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Elinda_Massey",
+    "evidenceTitle": "Wiki of Westeros, Elinda Massey",
+    "note": "Elinda relays Alicent’s summons in Rhaenyra’s chambers after Joffrey’s birth.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e06_the_princess_and_the_queen/#S2",
+    "sourceTitle": "ScreenScripts, scene 2"
+  },
+  "house-of-the-dragon/elinda-massey/S1E8/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://wikiofthrones.com/who-is-joffrey-velaryon-in-house-of-the-dragon",
+    "evidenceTitle": "Wiki of Thrones, Joffrey’s childhood",
+    "note": "Elinda entertains Joffrey with a book while Gerardys tutors Jace at Dragonstone.",
+    "source": "https://gameofthrones.fandom.com/wiki/Elinda_Massey",
+    "sourceTitle": "Wiki of Westeros, Elinda Massey"
+  },
+  "house-of-the-dragon/elinda-massey/S2E2/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Elinda_Massey",
+    "evidenceTitle": "Wiki of Westeros, Elinda Massey",
+    "note": "Elinda is attending Rhaenyra at Dragonstone when Arryk enters. She leaves the room to summon help.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e02_rhaenyra_the_cruel/#S39",
+    "sourceTitle": "ScreenScripts, scene 39"
+  },
+  "house-of-the-dragon/elinda-massey/S3E3/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Elinda resumes attending Rhaenyra in the Red Keep after working in the city.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e03_rhaenyra_triumphant/#S11",
+    "sourceTitle": "ScreenScripts, scene 11"
+  },
+  "house-of-the-dragon/erryk-cargyll/S2E1/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Erryk_Cargyll",
+    "evidenceTitle": "Wiki of Westeros, Erryk Cargyll",
+    "note": "Erryk brings the captured Mysaria before Daemon at Dragonstone after boarding the blockade runner.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e01_a_son_for_a_son/#S19",
+    "sourceTitle": "ScreenScripts, scene 19"
+  },
+  "house-of-the-dragon/erryk-cargyll/S2E1/gullet": {
+    "basis": "Scene cross-check",
+    "evidence": "https://blackgirlnerds.com/house-of-the-dragon-recap-s2-episode-1-a-son-for-a-son/",
+    "evidenceTitle": "Black Girl Nerds, blockade recap",
+    "note": "Erryk boards a vessel caught in the Velaryon blockade and discovers Mysaria.",
+    "source": "https://gameofthrones.fandom.com/wiki/Erryk_Cargyll",
+    "sourceTitle": "Wiki of Westeros, Erryk Cargyll"
+  },
+  "house-of-the-dragon/gerardys/S1E8/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Lord_of_the_Tides",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Gerardys tutors Jace in High Valyrian at Dragonstone before the journey to court.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e08_the_lord_of_the_tides/#S4",
+    "sourceTitle": "ScreenScripts, scene 4"
+  },
+  "house-of-the-dragon/gerardys/S2E1/dragonstone": {
+    "basis": "Scene and setting",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s02e01_a_son_for_a_son/#S20",
+    "evidenceTitle": "ScreenScripts, scene 20",
+    "note": "Gerardys attends the Black Council when Rhaenyra returns from searching for Luke. The individual account identifies the attendee and the episode establishes Dragonstone.",
+    "source": "https://gameofthrones.fandom.com/wiki/Gerardys",
+    "sourceTitle": "Wiki of Westeros, Gerardys"
+  },
+  "house-of-the-dragon/gerardys/S2E2/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Rhaenyra_the_Cruel",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Gerardys reports the news of Jaehaerys’s death to Rhaenyra at Dragonstone.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e02_rhaenyra_the_cruel/#S9",
+    "sourceTitle": "ScreenScripts, scene 9"
+  },
+  "house-of-the-dragon/gerardys/S3E2/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Gerardys and Bartimos raise their objections on Dragonstone as Rhaenyra and Daemon prepare to fly to the capital.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e02_queens_landing/#S19",
+    "sourceTitle": "ScreenScripts, scene 19"
+  },
+  "house-of-the-dragon/gormon-massey/S2E1/dragonstone": {
+    "basis": "Scene and setting",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s02e01_a_son_for_a_son/#S20",
+    "evidenceTitle": "ScreenScripts, scene 20",
+    "note": "Gormon Massey attends the Black Council when Rhaenyra returns from searching for Luke. The individual account identifies the attendee and the episode establishes Dragonstone.",
+    "source": "https://gameofthrones.fandom.com/wiki/Gormon_Massey",
+    "sourceTitle": "Wiki of Westeros, Gormon Massey"
+  },
+  "house-of-the-dragon/gormon-massey/S2E3/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Burning_Mill",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Gormon responds to Simon’s request to fortify Rook’s Rest during the council meeting on Dragonstone.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e03_the_burning_mill/#S23",
+    "sourceTitle": "ScreenScripts, scene 23"
+  },
+  "house-of-the-dragon/gwayne-hightower/S1E1/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s01e01_the_heirs_of_the_dragon/#S13",
+    "evidenceTitle": "ScreenScripts, scene 13",
+    "note": "Daemon chooses Gwayne as his opponent at the heir’s tourney in the capital.",
+    "source": "https://tvwriting.co.uk/tv_scripts/2021/Drama/House_of_the_Dragon_1x01_-_The_Heirs_of_the_Dragon.pdf",
+    "sourceTitle": "The Heirs of the Dragon, shooting script"
+  },
+  "house-of-the-dragon/harwin-strong/S1E5/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/We_Light_the_Way",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Harwin carries Rhaenyra out of the crowd during the disturbance at the wedding feast.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e05_we_light_the_way/#S28",
+    "sourceTitle": "ScreenScripts, scene 28"
+  },
+  "house-of-the-dragon/harwin-strong/S1E6/harrenhal": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Princess_and_the_Queen",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Harwin returns to Harrenhal with his father. They die in the castle fire.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e06_the_princess_and_the_queen/#S39",
+    "sourceTitle": "ScreenScripts, scene 39"
+  },
+  "house-of-the-dragon/helaena-targaryen/S1E6/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s01e06_the_princess_and_the_queen/#S11",
+    "evidenceTitle": "ScreenScripts, scene 11",
+    "note": "Helaena studies a millipede in the royal apartments while Alicent questions Aemond.",
+    "source": "https://gameofthrones.fandom.com/wiki/Helaena_Targaryen",
+    "sourceTitle": "Wiki of Westeros, Helaena Targaryen"
+  },
+  "house-of-the-dragon/hobert-hightower/S1E1/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s01e01_the_heirs_of_the_dragon/#S26",
+    "evidenceTitle": "ScreenScripts, scene 26",
+    "note": "Hobert attends the oaths in the throne room at the Red Keep.",
+    "source": "https://gameofthrones.fandom.com/wiki/Hobert_Hightower",
+    "sourceTitle": "Wiki of Westeros, Hobert Hightower"
+  },
+  "house-of-the-dragon/hobert-hightower/S1E3/kings-landing": {
+    "basis": "Scene and setting",
+    "evidence": "https://awoiaf.westeros.org/index.php/Second_of_His_Name",
+    "evidenceTitle": "A Wiki of Ice and Fire, TV episode summary",
+    "note": "Hobert presses Otto about Aegon’s claim before the party reaches the hunting camp.",
+    "source": "https://gameofthrones.fandom.com/wiki/Hobert_Hightower",
+    "sourceTitle": "Wiki of Westeros, Hobert Hightower"
+  },
+  "house-of-the-dragon/hobert-hightower/S1E5/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Hobert_Hightower",
+    "evidenceTitle": "Wiki of Westeros, Hobert Hightower",
+    "note": "The herald announces Hobert at the wedding feast in King’s Landing.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e05_we_light_the_way/#S18",
+    "sourceTitle": "ScreenScripts, scene 18"
+  },
+  "house-of-the-dragon/hugh-the-hammer/S2E1/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/A_Son_for_a_Son",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Hugh addresses Aegon about payment for the smiths during petitions in the Red Keep.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e01_a_son_for_a_son/#S15",
+    "sourceTitle": "ScreenScripts, scene 15"
+  },
+  "house-of-the-dragon/hugh-the-hammer/S3E1/isle-of-faces": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.gamesradar.com/entertainment/fantasy-shows/house-of-the-dragon-season-3-isle-of-faces/",
+    "evidenceTitle": "GamesRadar+, island ambush",
+    "note": "Addam, Hugh and Ulf wait for Vhagar near Harrenhal. The island marker represents their camp on the Gods Eye.",
+    "source": "https://comicon.com/2026/06/26/fire-blood-files-the-significance-of-the-dragonseeds-campsite/",
+    "sourceTitle": "Comicon, campsite on the Gods Eye"
+  },
+  "house-of-the-dragon/hugh-the-hammer/S3E2/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.sky.com/watch/house-of-the-dragon/season-3-episode-2-explained",
+    "evidenceTitle": "Sky episode guide",
+    "note": "Daemon confronts Hugh and Ulf on Dragonstone before they escort the royal couple to King’s Landing.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e02_queens_landing/#S13",
+    "sourceTitle": "ScreenScripts, scene 13"
+  },
+  "house-of-the-dragon/hugh-the-hammer/S3E2/gullet": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Hugh and Ulf attack the remaining Triarchy ships at the Gullet before returning to Dragonstone.",
+    "source": "https://gameofthrones.fandom.com/wiki/Queen's_Landing",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "house-of-the-dragon/jacaerys-velaryon/S2E1/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Jace returns from the Wall to Dragonstone and reports the Vale’s pledge to Rhaenyra.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e01_a_son_for_a_son/#S21",
+    "sourceTitle": "ScreenScripts, scene 21"
+  },
+  "house-of-the-dragon/jacaerys-velaryon/S2E8/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Jace rebukes Ulf at Dragonstone before the queen dines with the riders.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e08_the_queen_who_ever_was/#S5",
+    "sourceTitle": "ScreenScripts, scene 5"
+  },
+  "house-of-the-dragon/jaehaera-targaryen/S2E1/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://time.com/6988172/house-of-the-dragon-season-2-premiere-jaehaerys-blood-and-cheese/",
+    "evidenceTitle": "TIME, the twins in the Red Keep",
+    "note": "Jaehaera is in the Red Keep nursery with her twin brother when the intruders enter.",
+    "source": "https://gameofthrones.fandom.com/wiki/Jaehaera_Targaryen",
+    "sourceTitle": "Wiki of Westeros, Jaehaera Targaryen"
+  },
+  "house-of-the-dragon/jaehaera-targaryen/S3E2/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://en.wikipedia.org/wiki/House_of_the_Dragon_season_3#Episodes",
+    "evidenceTitle": "Television season synopsis",
+    "note": "Jaehaera is with Alicent and Helaena during their failed escape from the capital.",
+    "source": "https://gameofthrones.fandom.com/wiki/Jaehaera_Targaryen",
+    "sourceTitle": "Wiki of Westeros, Jaehaera Targaryen"
+  },
+  "house-of-the-dragon/jason-lannister/S1E5/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/We_Light_the_Way",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "The herald announces Jason as the Lannisters enter the wedding feast.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e05_we_light_the_way/#S18",
+    "sourceTitle": "ScreenScripts, scene 18"
+  },
+  "house-of-the-dragon/jason-lannister/S3E1/red-fork": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Jason’s force breaks at the Red Fork. The regional pin includes the retreat and does not locate his exact death.",
+    "source": "https://gameofthrones.fandom.com/wiki/Jason_Lannister",
+    "sourceTitle": "Wiki of Westeros, Jason Lannister"
+  },
+  "house-of-the-dragon/jasper-wylde/S1E6/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s01e06_the_princess_and_the_queen/#S26",
+    "evidenceTitle": "ScreenScripts, scene 26",
+    "note": "Jasper discusses the boundary dispute during the king’s small council meeting.",
+    "source": "https://gameofthrones.fandom.com/wiki/Jasper_Wylde",
+    "sourceTitle": "Wiki of Westeros, Jasper Wylde"
+  },
+  "house-of-the-dragon/jasper-wylde/S1E8/kings-landing": {
+    "basis": "Scene and setting",
+    "evidence": "https://www.tvmaze.com/episodes/2304473/house-of-the-dragon-1x08-the-lord-of-the-tides",
+    "evidenceTitle": "TVmaze episode credits",
+    "note": "Jasper sits on the small council during Alicent’s regency as the court prepares to hear the succession claims.",
+    "source": "https://gameofthrones.fandom.com/wiki/Jasper_Wylde",
+    "sourceTitle": "Wiki of Westeros, Jasper Wylde"
+  },
+  "house-of-the-dragon/jasper-wylde/S2E5/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Regent_(episode)",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Jasper, addressed as Ironrod, takes part in the small council debate over who will act as regent.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e05_regent/#S17",
+    "sourceTitle": "ScreenScripts, scene 17"
+  },
+  "house-of-the-dragon/jasper-wylde/S3E1/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Jasper, also called Ironrod, interrupts Aemond to report that Larys is missing from the capital.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e01_salt_and_sea_fire_and_blood/#S1",
+    "sourceTitle": "ScreenScripts, scene 1"
+  },
+  "house-of-the-dragon/joffrey-velaryon/S1E8/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Joffrey_Velaryon",
+    "evidenceTitle": "Wiki of Westeros, Joffrey Velaryon",
+    "note": "Joffrey leaves the lesson room at his mother’s request when Daemon arrives on Dragonstone.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e08_the_lord_of_the_tides/#S5",
+    "sourceTitle": "ScreenScripts, scene 5"
+  },
+  "house-of-the-dragon/joffrey-velaryon/S2E1/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://wikiofthrones.com/things-missed-house-of-the-dragon-season-2-episode-1",
+    "evidenceTitle": "Wiki of Thrones, Luke’s funeral",
+    "note": "At Luke’s funeral on Dragonstone, Joffrey offers his brother’s toy horse while Jace holds him.",
+    "source": "https://gameofthrones.fandom.com/wiki/Joffrey_Velaryon",
+    "sourceTitle": "Wiki of Westeros, Joffrey Velaryon"
+  },
+  "house-of-the-dragon/joffrey-velaryon/S2E6/eyrie": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Joffrey walks with Rhaena in the Vale outside the castle. The Eyrie is his place of residence, not the exact position of the walk.",
+    "source": "https://www.dexerto.com/tv-movies/house-of-the-dragon-season-2-episode-6-recap-2831870/",
+    "sourceTitle": "Dexerto, Joffrey’s walk with Rhaena"
+  },
+  "house-of-the-dragon/joffrey-velaryon/S3E5/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Joffrey returns from the Vale to the Red Keep. His mother visits his chambers after he falls asleep.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e05_unbowed_and_unbent/#S8",
+    "sourceTitle": "ScreenScripts, scene 8"
+  },
+  "house-of-the-dragon/jon-roxton/S3E4/tumbleton": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Roxton carries a message from Storm’s End to Ormund at the Footly residence in Tumbleton. His later mission takes him away from the town.",
+    "source": "https://gameofthrones.fandom.com/wiki/Jon_Roxton",
+    "sourceTitle": "Wiki of Westeros, Jon Roxton"
+  },
+  "house-of-the-dragon/kat/S2E2/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Rhaenyra_the_Cruel",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Kat and Hugh discuss their sick daughter and the city’s shortages at home in King’s Landing.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e02_rhaenyra_the_cruel/#S23",
+    "sourceTitle": "ScreenScripts, scene 23"
+  },
+  "house-of-the-dragon/kat/S3E4/tumbleton": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Kat petitions the Footlys in occupied Tumbleton about the treatment of her household.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e04_tumbleton/#S16",
+    "sourceTitle": "ScreenScripts, scene 16"
+  },
+  "house-of-the-dragon/laena-velaryon/S1E1/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s01e01_the_heirs_of_the_dragon/#S15",
+    "evidenceTitle": "ScreenScripts, scene 15",
+    "note": "Young Laena watches the tourney with her brother Laenor.",
+    "source": "https://tvwriting.co.uk/tv_scripts/2021/Drama/House_of_the_Dragon_1x01_-_The_Heirs_of_the_Dragon.pdf",
+    "sourceTitle": "The Heirs of the Dragon, shooting script"
+  },
+  "house-of-the-dragon/laena-velaryon/S1E5/driftmark": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/We_Light_the_Way",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Laena greets the king’s delegation at High Tide before the wedding.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e05_we_light_the_way/#S6",
+    "sourceTitle": "ScreenScripts, scene 6"
+  },
+  "house-of-the-dragon/laena-velaryon/S1E5/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Laena_Velaryon",
+    "evidenceTitle": "Wiki of Westeros, Laena Velaryon",
+    "note": "Laena dances with Daemon at the wedding celebrations in the capital.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e05_we_light_the_way/#S26",
+    "sourceTitle": "ScreenScripts, scene 26"
+  },
+  "house-of-the-dragon/laenor-velaryon/S1E1/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s01e01_the_heirs_of_the_dragon/#S15",
+    "evidenceTitle": "ScreenScripts, scene 15",
+    "note": "Young Laenor watches the joust with Laena in the royal gallery.",
+    "source": "https://tvwriting.co.uk/tv_scripts/2021/Drama/House_of_the_Dragon_1x01_-_The_Heirs_of_the_Dragon.pdf",
+    "sourceTitle": "The Heirs of the Dragon, shooting script"
+  },
+  "house-of-the-dragon/larys-strong/S1E5/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/We_Light_the_Way",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Larys explains the significance of Alicent’s green dress at the Red Keep wedding feast.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e05_we_light_the_way/#S21",
+    "sourceTitle": "ScreenScripts, scene 21"
+  },
+  "house-of-the-dragon/lorent-marbrand/S1E10/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Black_Queen",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Lorent announces Rhaenys’s arrival to Rhaenyra and escorts her in on Dragonstone.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e10_the_black_queen/#S2",
+    "sourceTitle": "ScreenScripts, scene 2"
+  },
+  "house-of-the-dragon/lorent-marbrand/S2E1/dragonstone": {
+    "basis": "Scene and setting",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s02e01_a_son_for_a_son/#S20",
+    "evidenceTitle": "ScreenScripts, scene 20",
+    "note": "Lorent Marbrand attends the Black Council when Rhaenyra returns from searching for Luke. The individual account identifies the attendee and the episode establishes Dragonstone.",
+    "source": "https://gameofthrones.fandom.com/wiki/Lorent_Marbrand",
+    "sourceTitle": "Wiki of Westeros, Lorent Marbrand"
+  },
+  "house-of-the-dragon/lorent-marbrand/S2E2/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Rhaenyra_the_Cruel",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Lorent guards the queen’s chambers during the attack by Arryk. Elinda brings him back to the room.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e02_rhaenyra_the_cruel/#S39",
+    "sourceTitle": "ScreenScripts, scene 39"
+  },
+  "house-of-the-dragon/lorent-marbrand/S3E2/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Lorent_Marbrand",
+    "evidenceTitle": "Wiki of Westeros, Lorent Marbrand",
+    "note": "Lorent offers his life to Rhaenyra on Dragonstone after Baela returns with Jace’s body.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e02_queens_landing/#S3",
+    "sourceTitle": "ScreenScripts, scene 3"
+  },
+  "house-of-the-dragon/lyonel-strong/S1E1/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s01e01_the_heirs_of_the_dragon/#S5",
+    "evidenceTitle": "ScreenScripts, scene 5",
+    "note": "Lyonel advises Viserys at the Red Keep’s small council table as master of laws.",
+    "source": "https://tvwriting.co.uk/tv_scripts/2021/Drama/House_of_the_Dragon_1x01_-_The_Heirs_of_the_Dragon.pdf",
+    "sourceTitle": "The Heirs of the Dragon, shooting script"
+  },
+  "house-of-the-dragon/mysaria/S1E4/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/King_of_the_Narrow_Sea_(episode)",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Daemon wakes in Mysaria’s rooms after his night out in King’s Landing.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e04_king_of_the_narrow_sea/#S21",
+    "sourceTitle": "ScreenScripts, scene 21"
+  },
+  "house-of-the-dragon/orwyle/S1E6/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.theringer.com/2022/09/27/house-of-the-dragon/house-of-the-dragon-episode-6-breakdown",
+    "evidenceTitle": "The Ringer, changes to the small council",
+    "note": "Orwyle attends the Red Keep council as Grand Maester during the Blackwood and Bracken dispute.",
+    "source": "https://gameofthrones.fandom.com/wiki/Orwyle",
+    "sourceTitle": "Wiki of Westeros, Orwyle"
+  },
+  "house-of-the-dragon/orwyle/S2E4/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.radiotimes.com/tv/fantasy/house-of-dragon-season-2-episode-4-alicent-drink-explained/",
+    "evidenceTitle": "Radio Times, Orwyle and Alicent",
+    "note": "Orwyle personally delivers the requested tea to Alicent in the Red Keep.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e04_the_red_dragon_and_the_gold/#S5",
+    "sourceTitle": "ScreenScripts, scene 5"
+  },
+  "house-of-the-dragon/oscar-tully/S3E1/red-fork": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Daemon and Oscar survey the aftermath of the Riverlords’ ambush at the Red Fork. The later Lakeshore battle is a separate event.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e01_salt_and_sea_fire_and_blood/#S8",
+    "sourceTitle": "ScreenScripts, scene 8"
+  },
+  "house-of-the-dragon/otto-hightower/S1E3/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.washingtonpost.com/tv/2022/09/04/house-dragon-recap-episode-3/",
+    "evidenceTitle": "Washington Post, royal hunt",
+    "note": "Otto discusses the succession with his elder brother during preparations at court.",
+    "source": "https://gameofthrones.fandom.com/wiki/Second_of_His_Name",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "house-of-the-dragon/otto-hightower/S1E7/driftmark": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Otto_Hightower",
+    "evidenceTitle": "Wiki of Westeros, Otto Hightower",
+    "note": "Otto attends the funeral gathering as Hand and later speaks privately with Alicent on the island.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e07_driftmark/#S19",
+    "sourceTitle": "ScreenScripts, scene 19"
+  },
+  "house-of-the-dragon/rhaena-targaryen/S1E7/driftmark": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Rhaena_Targaryen",
+    "evidenceTitle": "Wiki of Westeros, Rhaena Targaryen",
+    "note": "Rhaena mourns her mother on Driftmark and confronts Aemond after he claims Vhagar.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e07_driftmark/#S15",
+    "sourceTitle": "ScreenScripts, scene 15"
+  },
+  "house-of-the-dragon/rhaena-targaryen/S1E8/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Lord_of_the_Tides",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Baela and Rhaena attend the family supper at the Red Keep after the succession hearing.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e08_the_lord_of_the_tides/#S32",
+    "sourceTitle": "ScreenScripts, scene 32"
+  },
+  "house-of-the-dragon/rhaena-targaryen/S2E7/bloody-gate": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Rhaena slips away from the royal party after passing through the Bloody Gate.",
+    "source": "https://winteriscoming.net/posts/house-of-the-dragon-episode-207-the-red-sowing-easter-eggs-and-secrets-01j3y0f34rgr",
+    "sourceTitle": "Winter Is Coming, departure through the Bloody Gate"
+  },
+  "house-of-the-dragon/rhaena-targaryen/S2E8/vale": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Rhaena searches the Vale for the wild dragon and finds it in the wilderness.",
+    "source": "https://gameofthrones.fandom.com/wiki/The_Queen_Who_Ever_Was",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "house-of-the-dragon/rhaena-targaryen/S3E1/gullet": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Salt_and_Sea%2C_Fire_and_Blood",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Sheepstealer carries Rhaena into the fighting above the Gullet. The route records the battle, not a landing.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e01_salt_and_sea_fire_and_blood/#S42",
+    "sourceTitle": "ScreenScripts, scene 42"
+  },
+  "house-of-the-dragon/rhaena-targaryen/S3E1/vale": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.sky.com/watch/house-of-the-dragon/season-3-episode-1-explained",
+    "evidenceTitle": "Sky episode guide",
+    "note": "Rhaena feeds Sheepstealer in the Vale before the flight to the Gullet.",
+    "source": "https://gameofthrones.fandom.com/wiki/Salt_and_Sea%2C_Fire_and_Blood",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "house-of-the-dragon/rhaena-targaryen/S3E2/vale": {
+    "basis": "Regional agreement",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Rhaena seeks asylum from Jeyne in the Vale. Accounts differ on whether the meeting is at the gate or inside the Eyrie.",
+    "source": "https://www.sky.com/watch/house-of-the-dragon/season-3-episode-2-explained",
+    "sourceTitle": "Sky episode guide"
+  },
+  "house-of-the-dragon/rhaena-targaryen/S3E6/eyrie": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.sky.com/watch/house-of-the-dragon/season-3-episode-6-explained",
+    "evidenceTitle": "Sky episode guide",
+    "note": "Jeyne’s guards bring Rhaena to the Eyrie after the sighting of Sheepstealer.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e06_faceless_men/#S11",
+    "sourceTitle": "ScreenScripts, scene 11"
+  },
+  "house-of-the-dragon/rhaena-targaryen/S3E7/riverlands": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Daemon forces Rhaena and Sheepstealer down in the Riverlands. The area is known, not the exact landing spot.",
+    "source": "https://gameofthrones.fandom.com/wiki/The_Dragon_in_Winter",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "house-of-the-dragon/rhaenyra-targaryen/S1E3/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.washingtonpost.com/tv/2022/09/04/house-dragon-recap-episode-3/",
+    "evidenceTitle": "Washington Post, royal hunt",
+    "note": "Alicent finds Rhaenyra reading in the Red Keep’s godswood before the royal hunt.",
+    "source": "https://gameofthrones.fandom.com/wiki/Second_of_His_Name",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "house-of-the-dragon/rhaenys-targaryen/S1E7/driftmark": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Rhaenys_Targaryen_(daughter_of_Aemon)",
+    "evidenceTitle": "Wiki of Westeros, Rhaenys Targaryen",
+    "note": "Rhaenys mourns Laena on Driftmark and comforts her granddaughters after the children’s fight.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e07_driftmark/#S15",
+    "sourceTitle": "ScreenScripts, scene 15"
+  },
+  "house-of-the-dragon/rickard-thorne/S2E3/kings-landing": {
+    "basis": "Scene and setting",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s02e03_the_burning_mill/#S27",
+    "evidenceTitle": "ScreenScripts, scene 27",
+    "note": "Rickard escorts Alicent to the Grand Sept. Her talk with Rhaenyra inside takes place away from her guards.",
+    "source": "https://gameofthrones.fandom.com/wiki/Rickard_Thorne",
+    "sourceTitle": "Wiki of Westeros, Rickard Thorne"
+  },
+  "house-of-the-dragon/rickard-thorne/S2E6/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Smallfolk_(episode)",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Rickard escorts the queens away from the Grand Sept when the crowd turns on them.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e06_smallfolk/#S22",
+    "sourceTitle": "ScreenScripts, scene 22"
+  },
+  "house-of-the-dragon/rickard-thorne/S2E7/kingswood": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Rickard camps with Alicent in the Kingswood during her retreat from court.",
+    "source": "https://gameofthrones.fandom.com/wiki/Rickard_Thorne",
+    "sourceTitle": "Wiki of Westeros, Rickard Thorne"
+  },
+  "house-of-the-dragon/rickard-thorne/S2E8/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Rickard accompanies Alicent on her secret crossing. The private audience is Alicent’s. The following episode shows the pair returning together.",
+    "source": "https://gameofthrones.fandom.com/wiki/Rickard_Thorne",
+    "sourceTitle": "Wiki of Westeros, Rickard Thorne"
+  },
+  "house-of-the-dragon/rickard-thorne/S2E8/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s02e08_the_queen_who_ever_was/#S7",
+    "evidenceTitle": "ScreenScripts, scene 7",
+    "note": "Rickard reports the return of Aemond to Alicent and Helaena before leaving for Dragonstone.",
+    "source": "https://gameofthrones.fandom.com/wiki/Rickard_Thorne",
+    "sourceTitle": "Wiki of Westeros, Rickard Thorne"
+  },
+  "house-of-the-dragon/rickard-thorne/S3E1/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Rickard returns with Alicent from Dragonstone in the morning.",
+    "source": "https://gameofthrones.fandom.com/wiki/Rickard_Thorne",
+    "sourceTitle": "Wiki of Westeros, Rickard Thorne"
+  },
+  "house-of-the-dragon/rickard-thorne/S3E2/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Rickard confronts the arriving royal couple at the Red Keep before the Gold Cloaks intervene.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e02_queens_landing/#S16",
+    "sourceTitle": "ScreenScripts, scene 16"
+  },
+  "house-of-the-dragon/roderick-dustin/S3E1/red-fork": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Roderick joins Daemon and Oscar after the Red Fork fighting, presenting the outcome of the Winter Wolves’ pursuit.",
+    "source": "https://gameofthrones.fandom.com/wiki/Roderick_Dustin",
+    "sourceTitle": "Wiki of Westeros, Roderick Dustin"
+  },
+  "house-of-the-dragon/sharako-lohar/S2E8/western-essos": {
+    "basis": "Regional placement",
+    "evidence": "https://www.gamesradar.com/entertainment/fantasy-shows/who-are-the-triarchy-lohar-in-the-house-of-the-dragon-season-2-finale-explained/",
+    "evidenceTitle": "GamesRadar+, the Triarchy in the season finale",
+    "note": "Tyland meets Admiral Lohar in Essos before the fleet sails for the Gullet. The marker represents the region.",
+    "source": "https://nerdist.com/article/house-of-the-dragon-battle-of-the-gullet-explained-spoiler-free/",
+    "sourceTitle": "Nerdist, the Triarchy and the Gullet"
+  },
+  "house-of-the-dragon/simon-staunton/S1E10/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Simon_Staunton",
+    "evidenceTitle": "Wiki of Westeros, Simon Staunton",
+    "note": "Simon Staunton debates the war with Bartimos at the Black Council on Dragonstone.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e10_the_black_queen/#S19",
+    "sourceTitle": "ScreenScripts, scene 19"
+  },
+  "house-of-the-dragon/simon-staunton/S2E1/dragonstone": {
+    "basis": "Scene and setting",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s02e01_a_son_for_a_son/#S20",
+    "evidenceTitle": "ScreenScripts, scene 20",
+    "note": "Simon Staunton attends the Black Council when Rhaenyra returns from searching for Luke. The individual account identifies the attendee and the episode establishes Dragonstone.",
+    "source": "https://gameofthrones.fandom.com/wiki/Simon_Staunton",
+    "sourceTitle": "Wiki of Westeros, Simon Staunton"
+  },
+  "house-of-the-dragon/simon-staunton/S2E3/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Burning_Mill",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Simon asks the queen for permission to fortify Rook’s Rest after Baela reports Cole’s movements.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e03_the_burning_mill/#S23",
+    "sourceTitle": "ScreenScripts, scene 23"
+  },
+  "house-of-the-dragon/sylvi/S1E9/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Sylvi",
+    "evidenceTitle": "Wiki of Westeros, Sylvi",
+    "note": "Aemond and Criston question Sylvi on the Street of Silk during the search for Aegon.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e09_the_green_council/#S9",
+    "sourceTitle": "ScreenScripts, scene 9"
+  },
+  "house-of-the-dragon/sylvi/S2E2/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Sylvi",
+    "evidenceTitle": "Wiki of Westeros, Sylvi",
+    "note": "Sylvi speaks privately with Aemond in her rooms in King’s Landing.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e02_rhaenyra_the_cruel/#S23",
+    "sourceTitle": "ScreenScripts, scene 23"
+  },
+  "house-of-the-dragon/talya/S1E6/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Talya",
+    "evidenceTitle": "Wiki of Westeros, Talya",
+    "note": "Alicent asks Talya to fetch a cushion for Rhaenyra in the queen’s apartments.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e06_the_princess_and_the_queen/#S5",
+    "sourceTitle": "ScreenScripts, scene 5"
+  },
+  "house-of-the-dragon/torrhen-manderly/S3E3/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Torrhen Manderly approaches the queen during her banquet for the capital’s merchants and nobles.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e03_rhaenyra_triumphant/#S18",
+    "sourceTitle": "ScreenScripts, scene 18"
+  },
+  "house-of-the-dragon/tyland-lannister/S2E8/western-essos": {
+    "basis": "Regional placement",
+    "evidence": "https://www.gamesradar.com/entertainment/fantasy-shows/who-are-the-triarchy-lohar-in-the-house-of-the-dragon-season-2-finale-explained/",
+    "evidenceTitle": "GamesRadar+, the Triarchy in the season finale",
+    "note": "Tyland meets Admiral Lohar in Essos before the fleet sails for the Gullet. The marker represents the region.",
+    "source": "https://nerdist.com/article/house-of-the-dragon-battle-of-the-gullet-explained-spoiler-free/",
+    "sourceTitle": "Nerdist, the Triarchy and the Gullet"
+  },
+  "house-of-the-dragon/ulf-the-white/S3E1/isle-of-faces": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.gamesradar.com/entertainment/fantasy-shows/house-of-the-dragon-season-3-isle-of-faces/",
+    "evidenceTitle": "GamesRadar+, island ambush",
+    "note": "Addam, Hugh and Ulf wait for Vhagar near Harrenhal. The island marker represents their camp on the Gods Eye.",
+    "source": "https://comicon.com/2026/06/26/fire-blood-files-the-significance-of-the-dragonseeds-campsite/",
+    "sourceTitle": "Comicon, campsite on the Gods Eye"
+  },
+  "house-of-the-dragon/ulf-the-white/S3E2/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.sky.com/watch/house-of-the-dragon/season-3-episode-2-explained",
+    "evidenceTitle": "Sky episode guide",
+    "note": "Daemon confronts Hugh and Ulf on Dragonstone before they escort the royal couple to King’s Landing.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s03e02_queens_landing/#S13",
+    "sourceTitle": "ScreenScripts, scene 13"
+  },
+  "house-of-the-dragon/ulf-the-white/S3E2/gullet": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Hugh and Ulf attack the remaining Triarchy ships at the Gullet before returning to Dragonstone.",
+    "source": "https://gameofthrones.fandom.com/wiki/Queen's_Landing",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "house-of-the-dragon/vaemond-velaryon/S1E5/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://westeros.org/news/entry/key_images_from_house_of_the_dragon_teaser",
+    "evidenceTitle": "Westeros, identification of the Velaryon party",
+    "note": "Vaemond sits with the Velaryon family at the high table at Laenor’s wedding.",
+    "source": "https://gameofthrones.fandom.com/wiki/Vaemond_Velaryon",
+    "sourceTitle": "Wiki of Westeros, Vaemond Velaryon"
+  },
+  "house-of-the-dragon/vaemond-velaryon/S1E7/driftmark": {
+    "basis": "Scene cross-check",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s01e07_driftmark/#S1",
+    "evidenceTitle": "ScreenScripts, scene 1",
+    "note": "Vaemond delivers the eulogy for Laena at the funeral on Driftmark.",
+    "source": "https://gameofthrones.fandom.com/wiki/Vaemond_Velaryon",
+    "sourceTitle": "Wiki of Westeros, Vaemond Velaryon"
+  },
+  "house-of-the-dragon/visenya-targaryen/S1E10/dragonstone": {
+    "basis": "Scene cross-check",
+    "caption": "Birth and funeral",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Visenya_Targaryen_(daughter_of_Rhaenyra)",
+    "evidenceTitle": "Wiki of Westeros, Visenya Targaryen",
+    "note": "Rhaenyra delivers a stillborn daughter at Dragonstone. This is a memorial site, not a journey.",
+    "source": "https://www.sky.com/watch/house-of-the-dragon/season-1-finale",
+    "sourceTitle": "Sky episode guide"
+  },
+  "house-of-the-dragon/viserys-i-targaryen/S1E8/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Lord_of_the_Tides",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Viserys hears the Driftmark succession petitions in person in the Red Keep.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e08_the_lord_of_the_tides/#S25",
+    "sourceTitle": "ScreenScripts, scene 25"
+  },
+  "house-of-the-dragon/viserys-targaryen/S1E8/kings-landing": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/The_Lord_of_the_Tides",
+    "evidenceTitle": "Wiki of Westeros, episode synopsis",
+    "note": "Rhaenyra introduces her sons Aegon and Viserys to their grandfather in the king’s chambers.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s01e08_the_lord_of_the_tides/#S9",
+    "sourceTitle": "ScreenScripts, scene 9"
+  },
+  "house-of-the-dragon/viserys-targaryen/S2E3/dragonstone": {
+    "basis": "Scene cross-check",
+    "evidence": "https://www.kpcw.org/npr-top-stories/2024-06-30/house-of-the-dragon-season-2-episode-3-make-it-make-sense",
+    "evidenceTitle": "NPR, departure for the Vale",
+    "note": "Rhaenyra entrusts her two youngest sons to Rhaena. They leave Dragonstone by ship with the Vale party.",
+    "source": "https://gameofthrones.fandom.com/wiki/The_Burning_Mill",
+    "sourceTitle": "Wiki of Westeros, episode synopsis"
+  },
+  "house-of-the-dragon/viserys-targaryen/S2E6/eyrie": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Viserys_Targaryen_(son_of_Rhaenyra)",
+    "evidenceTitle": "Wiki of Westeros, Viserys Targaryen",
+    "note": "The younger princes play with Stormcloud in Jeyne’s household. Use the episode showing them there, not the earlier discussion of their arrival.",
+    "source": "https://www.dexerto.com/tv-movies/house-of-the-dragon-stormcloud-and-riders-explained-2832865/",
+    "sourceTitle": "Dexerto, Stormcloud at the Eyrie"
+  },
+  "house-of-the-dragon/viserys-targaryen/S2E7/bloody-gate": {
+    "basis": "Scene cross-check",
+    "evidence": "https://houseofthedragontimeline.com/",
+    "evidenceTitle": "House of the Dragon Timeline, episode chronology",
+    "note": "Jeyne sees the younger boys’ party leave through the Bloody Gate. Their intended destination is not shown.",
+    "source": "https://winteriscoming.net/posts/house-of-the-dragon-episode-207-the-red-sowing-easter-eggs-and-secrets-01j3y0f34rgr",
+    "sourceTitle": "Winter Is Coming, departure through the Bloody Gate"
+  },
+  "house-of-the-dragon/willem-blackwood/S1E4/storms-end": {
+    "basis": "Scene cross-check",
+    "evidence": "https://screenscripts.com/house-of-the-dragon/s01e04_king_of_the_narrow_sea/#S2",
+    "evidenceTitle": "ScreenScripts, scene 2",
+    "note": "Willem presents his suit to Rhaenyra at Storm’s End and duels a Bracken after leaving the line.",
+    "source": "https://gameofthrones.fandom.com/wiki/Willem_Blackwood",
+    "sourceTitle": "Wiki of Westeros, Willem Blackwood"
+  },
+  "house-of-the-dragon/willem-blackwood/S2E4/harrenhal": {
+    "basis": "Scene cross-check",
+    "evidence": "https://gameofthrones.fandom.com/wiki/Willem_Blackwood",
+    "evidenceTitle": "Wiki of Westeros, Willem Blackwood",
+    "note": "Willem meets Daemon at Harrenhal in his capacity as regent for Benjicot.",
+    "source": "https://screenscripts.com/house-of-the-dragon/s02e04_the_red_dragon_and_the_gold/#S14",
+    "sourceTitle": "ScreenScripts, scene 14"
+  }
+}
