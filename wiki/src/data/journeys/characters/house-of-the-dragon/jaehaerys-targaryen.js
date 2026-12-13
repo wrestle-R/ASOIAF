@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,13 +19,13 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S2E1",
-              "scene": "Jaehaerys Targaryen is depicted at the accepted kings-landing map anchor in S2E1.",
+              "scene": "Jaehaerys Targaryen — S2E1, kings landing.",
               "source": {
                 "title": "House of the Dragon S2E1 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"

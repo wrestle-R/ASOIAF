@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,15 +19,37 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S1E6",
-              "scene": "Lucerys Velaryon is depicted at the accepted kings-landing map anchor in S1E6.",
+              "scene": "Lucerys Velaryon — S1E6, kings landing.",
               "source": {
                 "title": "House of the Dragon S1E6 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Lucerys Velaryon — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Lucerys_Velaryon"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "driftmark",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E7",
+              "scene": "Lucerys Velaryon — S1E7, driftmark.",
+              "source": {
+                "title": "House of the Dragon S1E7 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
               },
               "evidence": {
@@ -41,13 +63,57 @@ export default createJourney({
           "placeId": "dragonstone",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E8",
+              "scene": "Lucerys Velaryon — S1E8, dragonstone.",
+              "source": {
+                "title": "House of the Dragon S1E8 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Lucerys Velaryon — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Lucerys_Velaryon"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "kings-landing",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E8",
+              "scene": "Lucerys Velaryon — S1E8, kings landing.",
+              "source": {
+                "title": "House of the Dragon S1E8 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Lucerys Velaryon — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Lucerys_Velaryon"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "dragonstone",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S1E10",
-              "scene": "Lucerys Velaryon is depicted at the accepted dragonstone map anchor in S1E10.",
+              "scene": "Lucerys Velaryon — S1E10, dragonstone.",
               "source": {
                 "title": "House of the Dragon S1E10 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
@@ -63,13 +129,13 @@ export default createJourney({
           "placeId": "storms-end",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S1E10",
-              "scene": "Lucerys Velaryon is depicted at the accepted storms-end map anchor in S1E10.",
+              "scene": "Lucerys Velaryon — S1E10, storms end.",
               "source": {
                 "title": "House of the Dragon S1E10 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"

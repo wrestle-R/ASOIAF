@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,13 +19,13 @@ export default createJourney({
           "placeId": "harrenhal",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S2E3",
-              "scene": "Simon Strong is depicted at the accepted harrenhal map anchor in S2E3.",
+              "scene": "Simon Strong — S2E3, harrenhal.",
               "source": {
                 "title": "House of the Dragon S2E3 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
@@ -46,20 +46,20 @@ export default createJourney({
           "placeId": "harrenhal",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
-              "episode": "S3E1",
-              "scene": "Simon Strong is depicted at the accepted harrenhal map anchor in S3E1.",
+              "episode": "S3E2",
+              "scene": "Simon Strong — S3E2, harrenhal.",
               "source": {
-                "title": "House of the Dragon S3E1 — HBO/WBD synopsis",
+                "title": "House of the Dragon S3E2 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
               },
               "evidence": {
-                "title": "House of the Dragon S3E1: “Salt and Sea, Fire and Blood\" — televised episode record",
-                "url": "https://gameofthrones.fandom.com/wiki/Salt_and_Sea%2C_Fire_and_Blood"
+                "title": "House of the Dragon S3E2: “Queen's Landing\" — televised episode record",
+                "url": "https://gameofthrones.fandom.com/wiki/Queen's_Landing"
               }
             }
           ]

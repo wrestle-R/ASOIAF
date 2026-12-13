@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,13 +19,13 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S1E1",
-              "scene": "Daemon Targaryen is depicted at the accepted kings-landing map anchor in S1E1.",
+              "scene": "Daemon Targaryen — S1E1, kings landing.",
               "source": {
                 "title": "House of the Dragon S1E1 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
@@ -41,13 +41,13 @@ export default createJourney({
           "placeId": "dragonstone",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S1E2",
-              "scene": "Daemon Targaryen is depicted at the accepted dragonstone map anchor in S1E2.",
+              "scene": "Daemon Targaryen — S1E2, dragonstone.",
               "source": {
                 "title": "House of the Dragon S1E2 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
@@ -60,18 +60,18 @@ export default createJourney({
           ]
         },
         {
-          "placeId": "pentos",
+          "placeId": "stepstones",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
-              "episode": "S1E6",
-              "scene": "Daemon Targaryen is depicted at the accepted pentos map anchor in S1E6.",
+              "episode": "S1E3",
+              "scene": "Daemon Targaryen — S1E3, stepstones.",
               "source": {
-                "title": "House of the Dragon S1E6 — HBO/WBD synopsis",
+                "title": "House of the Dragon S1E3 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
               },
               "evidence": {
@@ -85,15 +85,169 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E4",
+              "scene": "Daemon Targaryen — S1E4, kings landing.",
+              "source": {
+                "title": "House of the Dragon S1E4 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Daemon Targaryen — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Daemon_Targaryen"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "runestone",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E5",
+              "scene": "Daemon Targaryen — S1E5, runestone.",
+              "source": {
+                "title": "House of the Dragon S1E5 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Daemon Targaryen — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Daemon_Targaryen"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "kings-landing",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E5",
+              "scene": "Daemon Targaryen — S1E5, kings landing.",
+              "source": {
+                "title": "House of the Dragon S1E5 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Daemon Targaryen — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Daemon_Targaryen"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "pentos",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E6",
+              "scene": "Daemon Targaryen — S1E6, pentos.",
+              "source": {
+                "title": "House of the Dragon S1E6 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Daemon Targaryen — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Daemon_Targaryen"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "driftmark",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E7",
+              "scene": "Daemon Targaryen — S1E7, driftmark.",
+              "source": {
+                "title": "House of the Dragon S1E7 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Daemon Targaryen — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Daemon_Targaryen"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "dragonstone",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S1E8",
-              "scene": "Daemon Targaryen is depicted at the accepted kings-landing map anchor in S1E8.",
+              "scene": "Daemon Targaryen — S1E8, dragonstone.",
               "source": {
                 "title": "House of the Dragon S1E8 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Daemon Targaryen — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Daemon_Targaryen"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "kings-landing",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E8",
+              "scene": "Daemon Targaryen — S1E8, kings landing.",
+              "source": {
+                "title": "House of the Dragon S1E8 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Daemon Targaryen — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Daemon_Targaryen"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "dragonstone",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E10",
+              "scene": "Daemon Targaryen — S1E10, dragonstone.",
+              "source": {
+                "title": "House of the Dragon S1E10 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
               },
               "evidence": {
@@ -112,15 +266,15 @@ export default createJourney({
           "placeId": "dragonstone",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
-              "episode": "S2E1",
-              "scene": "Daemon Targaryen is depicted at the accepted dragonstone map anchor in S2E1.",
+              "episode": "S2E2",
+              "scene": "Daemon Targaryen — S2E2, dragonstone.",
               "source": {
-                "title": "House of the Dragon S2E1 — HBO/WBD synopsis",
+                "title": "House of the Dragon S2E2 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
               },
               "evidence": {
@@ -134,13 +288,13 @@ export default createJourney({
           "placeId": "harrenhal",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S2E3",
-              "scene": "Daemon Targaryen is depicted at the accepted harrenhal map anchor in S2E3.",
+              "scene": "Daemon Targaryen — S2E3, harrenhal.",
               "source": {
                 "title": "House of the Dragon S2E3 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
@@ -158,45 +312,45 @@ export default createJourney({
       "season": 3,
       "stops": [
         {
-          "placeId": "harrenhal",
+          "placeId": "red-fork",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E1",
-              "scene": "Daemon Targaryen is depicted at the accepted harrenhal map anchor in S3E1.",
+              "scene": "Daemon and Oscar survey the aftermath of the Riverlords’ ambush at the Red Fork. The later Lakeshore battle is a separate event.",
               "source": {
-                "title": "House of the Dragon S3E1 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S3E1 • ScreenScripts, scene 8",
+                "url": "https://screenscripts.com/house-of-the-dragon/s03e01_salt_and_sea_fire_and_blood/#S8"
               },
               "evidence": {
-                "title": "House of the Dragon S3E1: “Salt and Sea, Fire and Blood\" — televised episode record",
-                "url": "https://gameofthrones.fandom.com/wiki/Salt_and_Sea%2C_Fire_and_Blood"
+                "title": "House of the Dragon Timeline, episode chronology",
+                "url": "https://houseofthedragontimeline.com/"
               }
             }
           ]
         },
         {
-          "placeId": "eyrie",
+          "placeId": "dragonstone",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
-              "episode": "S3E4",
-              "scene": "Daemon Targaryen is depicted at the accepted eyrie map anchor in S3E4.",
+              "episode": "S3E2",
+              "scene": "Daemon Targaryen — S3E2, dragonstone.",
               "source": {
-                "title": "House of the Dragon S3E4 — HBO/WBD synopsis",
+                "title": "House of the Dragon S3E2 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
               },
               "evidence": {
-                "title": "House of the Dragon S3E4: “Tumbleton\" — televised episode record",
-                "url": "https://gameofthrones.fandom.com/wiki/Tumbleton_(episode)"
+                "title": "House of the Dragon S3E2: “Queen's Landing\" — televised episode record",
+                "url": "https://gameofthrones.fandom.com/wiki/Queen's_Landing"
               }
             }
           ]
@@ -205,13 +359,57 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S3E2",
+              "scene": "Daemon Targaryen — S3E2, kings landing.",
+              "source": {
+                "title": "House of the Dragon S3E2 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "House of the Dragon S3E2: “Queen's Landing\" — televised episode record",
+                "url": "https://gameofthrones.fandom.com/wiki/Queen's_Landing"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "eyrie",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "Scene cross-check",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S3E4",
+              "scene": "Daemon negotiates with Jeyne Arryn at the Eyrie before his encounter with Rhaena away from the castle.",
+              "source": {
+                "title": "House of the Dragon S3E4 • Wiki of Westeros, episode synopsis",
+                "url": "https://gameofthrones.fandom.com/wiki/Tumbleton_(episode)"
+              },
+              "evidence": {
+                "title": "House of the Dragon Timeline, episode chronology",
+                "url": "https://houseofthedragontimeline.com/"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "kings-landing",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E5",
-              "scene": "Daemon Targaryen is depicted at the accepted kings-landing map anchor in S3E5.",
+              "scene": "Daemon Targaryen — S3E5, kings landing.",
               "source": {
                 "title": "House of the Dragon S3E5 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
@@ -224,16 +422,82 @@ export default createJourney({
           ]
         },
         {
+          "placeId": "eyrie",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S3E7",
+              "scene": "Daemon Targaryen — S3E7, eyrie.",
+              "source": {
+                "title": "House of the Dragon S3E7 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "House of the Dragon S3E7: “The Dragon in Winter\" — televised episode record",
+                "url": "https://gameofthrones.fandom.com/wiki/The_Dragon_in_Winter"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "riverlands",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S3E7",
+              "scene": "Daemon Targaryen — S3E7, riverlands.",
+              "source": {
+                "title": "House of the Dragon S3E7 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "House of the Dragon S3E7: “The Dragon in Winter\" — televised episode record",
+                "url": "https://gameofthrones.fandom.com/wiki/The_Dragon_in_Winter"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "kings-landing",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S3E7",
+              "scene": "Daemon Targaryen — S3E7, kings landing.",
+              "source": {
+                "title": "House of the Dragon S3E7 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "House of the Dragon S3E7: “The Dragon in Winter\" — televised episode record",
+                "url": "https://gameofthrones.fandom.com/wiki/The_Dragon_in_Winter"
+              }
+            }
+          ]
+        },
+        {
           "placeId": "tumbleton",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E8",
-              "scene": "Daemon Targaryen is depicted at the accepted tumbleton map anchor in S3E8.",
+              "scene": "Daemon Targaryen — S3E8, tumbleton.",
               "source": {
                 "title": "House of the Dragon S3E8 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"

@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,15 +19,37 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S1E6",
-              "scene": "Jacaerys Velaryon is depicted at the accepted kings-landing map anchor in S1E6.",
+              "scene": "Jacaerys Velaryon — S1E6, kings landing.",
               "source": {
                 "title": "House of the Dragon S1E6 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Jacaerys Velaryon — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Jacaerys_Velaryon"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "driftmark",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E7",
+              "scene": "Jacaerys Velaryon — S1E7, driftmark.",
+              "source": {
+                "title": "House of the Dragon S1E7 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
               },
               "evidence": {
@@ -41,13 +63,57 @@ export default createJourney({
           "placeId": "dragonstone",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E8",
+              "scene": "Jacaerys Velaryon — S1E8, dragonstone.",
+              "source": {
+                "title": "House of the Dragon S1E8 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Jacaerys Velaryon — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Jacaerys_Velaryon"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "kings-landing",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E8",
+              "scene": "Jacaerys Velaryon — S1E8, kings landing.",
+              "source": {
+                "title": "House of the Dragon S1E8 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Jacaerys Velaryon — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Jacaerys_Velaryon"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "dragonstone",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S1E10",
-              "scene": "Jacaerys Velaryon is depicted at the accepted dragonstone map anchor in S1E10.",
+              "scene": "Jacaerys Velaryon — S1E10, dragonstone.",
               "source": {
                 "title": "House of the Dragon S1E10 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
@@ -65,16 +131,16 @@ export default createJourney({
       "season": 2,
       "stops": [
         {
-          "placeId": "winterfell",
+          "placeId": "wall-crossing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S2E1",
-              "scene": "Jacaerys Velaryon is depicted at the accepted winterfell map anchor in S2E1.",
+              "scene": "Jacaerys Velaryon — S2E1, wall crossing.",
               "source": {
                 "title": "House of the Dragon S2E1 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
@@ -90,20 +156,20 @@ export default createJourney({
           "placeId": "dragonstone",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
-              "episode": "S2E2",
-              "scene": "Jacaerys Velaryon is depicted at the accepted dragonstone map anchor in S2E2.",
+              "episode": "S2E1",
+              "scene": "Jace returns from the Wall to Dragonstone and reports the Vale’s pledge to Rhaenyra.",
               "source": {
-                "title": "House of the Dragon S2E2 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S2E1 • ScreenScripts, scene 21",
+                "url": "https://screenscripts.com/house-of-the-dragon/s02e01_a_son_for_a_son/#S21"
               },
               "evidence": {
-                "title": "Jacaerys Velaryon — television character record",
-                "url": "https://gameofthrones.fandom.com/wiki/Jacaerys_Velaryon"
+                "title": "House of the Dragon Timeline, episode chronology",
+                "url": "https://houseofthedragontimeline.com/"
               }
             }
           ]
@@ -112,13 +178,13 @@ export default createJourney({
           "placeId": "the-twins",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S2E5",
-              "scene": "Jacaerys Velaryon is depicted at the accepted the-twins map anchor in S2E5.",
+              "scene": "Jacaerys Velaryon — S2E5, the twins.",
               "source": {
                 "title": "House of the Dragon S2E5 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
@@ -134,20 +200,20 @@ export default createJourney({
           "placeId": "dragonstone",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S2E8",
-              "scene": "Jacaerys Velaryon is depicted at the accepted dragonstone map anchor in S2E8.",
+              "scene": "Jace rebukes Ulf at Dragonstone before the queen dines with the riders.",
               "source": {
-                "title": "House of the Dragon S2E8 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S2E8 • ScreenScripts, scene 5",
+                "url": "https://screenscripts.com/house-of-the-dragon/s02e08_the_queen_who_ever_was/#S5"
               },
               "evidence": {
-                "title": "Jacaerys Velaryon — television character record",
-                "url": "https://gameofthrones.fandom.com/wiki/Jacaerys_Velaryon"
+                "title": "House of the Dragon Timeline, episode chronology",
+                "url": "https://houseofthedragontimeline.com/"
               }
             }
           ]
@@ -161,13 +227,13 @@ export default createJourney({
           "placeId": "dragonstone",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E1",
-              "scene": "Jacaerys Velaryon is depicted at the accepted dragonstone map anchor in S3E1.",
+              "scene": "Jacaerys Velaryon — S3E1, dragonstone.",
               "source": {
                 "title": "House of the Dragon S3E1 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
@@ -183,13 +249,13 @@ export default createJourney({
           "placeId": "gullet",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E1",
-              "scene": "Jacaerys Velaryon is depicted at the accepted gullet map anchor in S3E1.",
+              "scene": "Jacaerys Velaryon — S3E1, gullet.",
               "source": {
                 "title": "House of the Dragon S3E1 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"

@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,20 +19,20 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E3",
-              "scene": "Torrhen Manderly is depicted at the accepted kings-landing map anchor in S3E3.",
+              "scene": "Torrhen Manderly approaches the queen during her banquet for the capital’s merchants and nobles.",
               "source": {
-                "title": "House of the Dragon S3E3 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S3E3 • ScreenScripts, scene 18",
+                "url": "https://screenscripts.com/house-of-the-dragon/s03e03_rhaenyra_triumphant/#S18"
               },
               "evidence": {
-                "title": "House of the Dragon S3E3: “Rhaenyra Triumphant\" — televised episode record",
-                "url": "https://gameofthrones.fandom.com/wiki/Rhaenyra_Triumphant"
+                "title": "House of the Dragon Timeline, episode chronology",
+                "url": "https://houseofthedragontimeline.com/"
               }
             }
           ]

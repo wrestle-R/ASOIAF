@@ -9,23 +9,23 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
       "season": 2,
       "stops": [
         {
-          "placeId": "winterfell",
+          "placeId": "wall-crossing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S2E1",
-              "scene": "Cregan Stark is depicted at the accepted winterfell map anchor in S2E1.",
+              "scene": "Cregan Stark — S2E1, wall crossing.",
               "source": {
                 "title": "House of the Dragon S2E1 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"

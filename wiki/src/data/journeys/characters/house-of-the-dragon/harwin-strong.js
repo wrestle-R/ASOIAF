@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,20 +19,42 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
-              "episode": "S1E3",
-              "scene": "Harwin Strong is depicted at the accepted kings-landing map anchor in S1E3.",
+              "episode": "S1E5",
+              "scene": "Harwin carries Rhaenyra out of the crowd during the disturbance at the wedding feast.",
               "source": {
-                "title": "House of the Dragon S1E3 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S1E5 • ScreenScripts, scene 28",
+                "url": "https://screenscripts.com/house-of-the-dragon/s01e05_we_light_the_way/#S28"
               },
               "evidence": {
-                "title": "Harwin Strong — television character record",
-                "url": "https://gameofthrones.fandom.com/wiki/Harwin_Strong"
+                "title": "Wiki of Westeros, episode synopsis",
+                "url": "https://gameofthrones.fandom.com/wiki/We_Light_the_Way"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "harrenhal",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "Scene cross-check",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E6",
+              "scene": "Harwin returns to Harrenhal with his father. They die in the castle fire.",
+              "source": {
+                "title": "House of the Dragon S1E6 • ScreenScripts, scene 39",
+                "url": "https://screenscripts.com/house-of-the-dragon/s01e06_the_princess_and_the_queen/#S39"
+              },
+              "evidence": {
+                "title": "Wiki of Westeros, episode synopsis",
+                "url": "https://gameofthrones.fandom.com/wiki/The_Princess_and_the_Queen"
               }
             }
           ]

@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,13 +19,13 @@ export default createJourney({
           "placeId": "harrenhal",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S2E7",
-              "scene": "Oscar Tully is depicted at the accepted harrenhal map anchor in S2E7.",
+              "scene": "Oscar Tully — S2E7, harrenhal.",
               "source": {
                 "title": "House of the Dragon S2E7 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
@@ -43,23 +43,23 @@ export default createJourney({
       "season": 3,
       "stops": [
         {
-          "placeId": "harrenhal",
+          "placeId": "red-fork",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E1",
-              "scene": "Oscar Tully is depicted at the accepted harrenhal map anchor in S3E1.",
+              "scene": "Daemon and Oscar survey the aftermath of the Riverlords’ ambush at the Red Fork. The later Lakeshore battle is a separate event.",
               "source": {
-                "title": "House of the Dragon S3E1 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S3E1 • ScreenScripts, scene 8",
+                "url": "https://screenscripts.com/house-of-the-dragon/s03e01_salt_and_sea_fire_and_blood/#S8"
               },
               "evidence": {
-                "title": "House of the Dragon S3E1: “Salt and Sea, Fire and Blood\" — televised episode record",
-                "url": "https://gameofthrones.fandom.com/wiki/Salt_and_Sea%2C_Fire_and_Blood"
+                "title": "House of the Dragon Timeline, episode chronology",
+                "url": "https://houseofthedragontimeline.com/"
               }
             }
           ]
@@ -68,13 +68,13 @@ export default createJourney({
           "placeId": "tumbleton",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E8",
-              "scene": "Oscar Tully is depicted at the accepted tumbleton map anchor in S3E8.",
+              "scene": "Oscar Tully — S3E8, tumbleton.",
               "source": {
                 "title": "House of the Dragon S3E8 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"

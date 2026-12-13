@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,20 +19,20 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
-              "episode": "S2E1",
-              "scene": "Kat is depicted at the accepted kings-landing map anchor in S2E1.",
+              "episode": "S2E2",
+              "scene": "Kat and Hugh discuss their sick daughter and the city’s shortages at home in King’s Landing.",
               "source": {
-                "title": "House of the Dragon S2E1 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S2E2 • ScreenScripts, scene 23",
+                "url": "https://screenscripts.com/house-of-the-dragon/s02e02_rhaenyra_the_cruel/#S23"
               },
               "evidence": {
-                "title": "Kat — television character record",
-                "url": "https://gameofthrones.fandom.com/wiki/Kat"
+                "title": "Wiki of Westeros, episode synopsis",
+                "url": "https://gameofthrones.fandom.com/wiki/Rhaenyra_the_Cruel"
               }
             }
           ]
@@ -46,20 +46,20 @@ export default createJourney({
           "placeId": "tumbleton",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E4",
-              "scene": "Kat is depicted at the accepted tumbleton map anchor in S3E4.",
+              "scene": "Kat petitions the Footlys in occupied Tumbleton about the treatment of her household.",
               "source": {
-                "title": "House of the Dragon S3E4 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S3E4 • ScreenScripts, scene 16",
+                "url": "https://screenscripts.com/house-of-the-dragon/s03e04_tumbleton/#S16"
               },
               "evidence": {
-                "title": "House of the Dragon S3E4: “Tumbleton\" — televised episode record",
-                "url": "https://gameofthrones.fandom.com/wiki/Tumbleton_(episode)"
+                "title": "House of the Dragon Timeline, episode chronology",
+                "url": "https://houseofthedragontimeline.com/"
               }
             }
           ]

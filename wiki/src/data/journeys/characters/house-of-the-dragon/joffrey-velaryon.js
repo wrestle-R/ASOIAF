@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,13 +19,13 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S1E6",
-              "scene": "Joffrey Velaryon is depicted at the accepted kings-landing map anchor in S1E6.",
+              "scene": "Joffrey Velaryon — S1E6, kings landing.",
               "source": {
                 "title": "House of the Dragon S1E6 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
@@ -41,19 +41,19 @@ export default createJourney({
           "placeId": "dragonstone",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
-              "episode": "S1E10",
-              "scene": "Joffrey Velaryon is depicted at the accepted dragonstone map anchor in S1E10.",
+              "episode": "S1E8",
+              "scene": "Joffrey leaves the lesson room at his mother’s request when Daemon arrives on Dragonstone.",
               "source": {
-                "title": "House of the Dragon S1E10 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S1E8 • ScreenScripts, scene 5",
+                "url": "https://screenscripts.com/house-of-the-dragon/s01e08_the_lord_of_the_tides/#S5"
               },
               "evidence": {
-                "title": "Joffrey Velaryon — television character record",
+                "title": "Wiki of Westeros, Joffrey Velaryon",
                 "url": "https://gameofthrones.fandom.com/wiki/Joffrey_Velaryon"
               }
             }
@@ -68,20 +68,42 @@ export default createJourney({
           "placeId": "dragonstone",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S2E1",
-              "scene": "Joffrey Velaryon is depicted at the accepted dragonstone map anchor in S2E1.",
+              "scene": "At Luke’s funeral on Dragonstone, Joffrey offers his brother’s toy horse while Jace holds him.",
               "source": {
-                "title": "House of the Dragon S2E1 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S2E1 • Wiki of Westeros, Joffrey Velaryon",
+                "url": "https://gameofthrones.fandom.com/wiki/Joffrey_Velaryon"
               },
               "evidence": {
-                "title": "Joffrey Velaryon — television character record",
-                "url": "https://gameofthrones.fandom.com/wiki/Joffrey_Velaryon"
+                "title": "Wiki of Thrones, Luke’s funeral",
+                "url": "https://wikiofthrones.com/things-missed-house-of-the-dragon-season-2-episode-1"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "eyrie",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "Scene cross-check",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S2E6",
+              "scene": "Joffrey walks with Rhaena in the Vale outside the castle. The Eyrie is his place of residence, not the exact position of the walk.",
+              "source": {
+                "title": "House of the Dragon S2E6 • Dexerto, Joffrey’s walk with Rhaena",
+                "url": "https://www.dexerto.com/tv-movies/house-of-the-dragon-season-2-episode-6-recap-2831870/"
+              },
+              "evidence": {
+                "title": "House of the Dragon Timeline, episode chronology",
+                "url": "https://houseofthedragontimeline.com/"
               }
             }
           ]
@@ -92,45 +114,23 @@ export default createJourney({
       "season": 3,
       "stops": [
         {
-          "placeId": "dragonstone",
-          "depiction": "depicted",
-          "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
-          "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
-          "appearances": [
-            {
-              "episode": "S3E1",
-              "scene": "Joffrey Velaryon is depicted at the accepted dragonstone map anchor in S3E1.",
-              "source": {
-                "title": "House of the Dragon S3E1 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
-              },
-              "evidence": {
-                "title": "House of the Dragon S3E1: “Salt and Sea, Fire and Blood\" — televised episode record",
-                "url": "https://gameofthrones.fandom.com/wiki/Salt_and_Sea%2C_Fire_and_Blood"
-              }
-            }
-          ]
-        },
-        {
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
-              "episode": "S3E3",
-              "scene": "Joffrey Velaryon is depicted at the accepted kings-landing map anchor in S3E3.",
+              "episode": "S3E5",
+              "scene": "Joffrey returns from the Vale to the Red Keep. His mother visits his chambers after he falls asleep.",
               "source": {
-                "title": "House of the Dragon S3E3 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S3E5 • ScreenScripts, scene 8",
+                "url": "https://screenscripts.com/house-of-the-dragon/s03e05_unbowed_and_unbent/#S8"
               },
               "evidence": {
-                "title": "House of the Dragon S3E3: “Rhaenyra Triumphant\" — televised episode record",
-                "url": "https://gameofthrones.fandom.com/wiki/Rhaenyra_Triumphant"
+                "title": "House of the Dragon Timeline, episode chronology",
+                "url": "https://houseofthedragontimeline.com/"
               }
             }
           ]

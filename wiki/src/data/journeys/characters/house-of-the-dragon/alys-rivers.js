@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,20 +19,20 @@ export default createJourney({
           "placeId": "harrenhal",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S2E3",
-              "scene": "Alys Rivers is depicted at the accepted harrenhal map anchor in S2E3.",
+              "scene": "Alys observes the surrender of Harrenhal and later speaks to Daemon in the godswood.",
               "source": {
-                "title": "House of the Dragon S2E3 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S2E3 • Wiki of Westeros, Alys Rivers",
+                "url": "https://gameofthrones.fandom.com/wiki/Alys_Rivers"
               },
               "evidence": {
-                "title": "Alys Rivers — television character record",
-                "url": "https://gameofthrones.fandom.com/wiki/Alys_Rivers"
+                "title": "ScreenScripts, scene 25",
+                "url": "https://screenscripts.com/house-of-the-dragon/s02e03_the_burning_mill/#S25"
               }
             }
           ]
@@ -46,13 +46,13 @@ export default createJourney({
           "placeId": "harrenhal",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E1",
-              "scene": "Alys Rivers is depicted at the accepted harrenhal map anchor in S3E1.",
+              "scene": "Alys Rivers — S3E1, harrenhal.",
               "source": {
                 "title": "House of the Dragon S3E1 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"

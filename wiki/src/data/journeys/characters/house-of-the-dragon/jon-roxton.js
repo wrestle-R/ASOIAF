@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,13 +19,25 @@ export default createJourney({
           "placeId": "tumbleton",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
+              "episode": "S3E4",
+              "scene": "Roxton carries a message from Storm’s End to Ormund at the Footly residence in Tumbleton. His later mission takes him away from the town.",
+              "source": {
+                "title": "House of the Dragon S3E4 • Wiki of Westeros, Jon Roxton",
+                "url": "https://gameofthrones.fandom.com/wiki/Jon_Roxton"
+              },
+              "evidence": {
+                "title": "House of the Dragon Timeline, episode chronology",
+                "url": "https://houseofthedragontimeline.com/"
+              }
+            },
+            {
               "episode": "S3E6",
-              "scene": "Jon Roxton is depicted at the accepted tumbleton map anchor in S3E6.",
+              "scene": "Jon Roxton — S3E6, tumbleton.",
               "source": {
                 "title": "House of the Dragon S3E6 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"

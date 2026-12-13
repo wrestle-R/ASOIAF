@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,15 +19,86 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S1E6",
-              "scene": "Helaena Targaryen is depicted at the accepted kings-landing map anchor in S1E6.",
+              "scene": "Helaena studies a millipede in the royal apartments while Alicent questions Aemond.",
               "source": {
-                "title": "House of the Dragon S1E6 — HBO/WBD synopsis",
+                "title": "House of the Dragon S1E6 • Wiki of Westeros, Helaena Targaryen",
+                "url": "https://gameofthrones.fandom.com/wiki/Helaena_Targaryen"
+              },
+              "evidence": {
+                "title": "ScreenScripts, scene 11",
+                "url": "https://screenscripts.com/house-of-the-dragon/s01e06_the_princess_and_the_queen/#S11"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "driftmark",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E7",
+              "scene": "Helaena Targaryen — S1E7, driftmark.",
+              "source": {
+                "title": "House of the Dragon S1E7 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Helaena Targaryen — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Helaena_Targaryen"
+              }
+            }
+          ]
+        },
+        {
+          "placeId": "kings-landing",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S1E8",
+              "scene": "Helaena Targaryen — S1E8, kings landing.",
+              "source": {
+                "title": "House of the Dragon S1E8 — HBO/WBD synopsis",
+                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+              },
+              "evidence": {
+                "title": "Helaena Targaryen — television character record",
+                "url": "https://gameofthrones.fandom.com/wiki/Helaena_Targaryen"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "season": 2,
+      "stops": [
+        {
+          "placeId": "kings-landing",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "television episode and character record",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S2E2",
+              "scene": "Helaena Targaryen — S2E2, kings landing.",
+              "source": {
+                "title": "House of the Dragon S2E2 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
               },
               "evidence": {
@@ -46,20 +117,20 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
-              "episode": "S3E1",
-              "scene": "Helaena Targaryen is depicted at the accepted kings-landing map anchor in S3E1.",
+              "episode": "S3E2",
+              "scene": "Helaena Targaryen — S3E2, kings landing.",
               "source": {
-                "title": "House of the Dragon S3E1 — HBO/WBD synopsis",
+                "title": "House of the Dragon S3E2 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"
               },
               "evidence": {
-                "title": "House of the Dragon S3E1: “Salt and Sea, Fire and Blood\" — televised episode record",
-                "url": "https://gameofthrones.fandom.com/wiki/Salt_and_Sea%2C_Fire_and_Blood"
+                "title": "House of the Dragon S3E2: “Queen's Landing\" — televised episode record",
+                "url": "https://gameofthrones.fandom.com/wiki/Queen's_Landing"
               }
             }
           ]

@@ -9,30 +9,30 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
       "season": 3,
       "stops": [
         {
-          "placeId": "harrenhal",
+          "placeId": "red-fork",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E1",
-              "scene": "Roderick Dustin is depicted at the accepted harrenhal map anchor in S3E1.",
+              "scene": "Roderick joins Daemon and Oscar after the Red Fork fighting, presenting the outcome of the Winter Wolves’ pursuit.",
               "source": {
-                "title": "House of the Dragon S3E1 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S3E1 • Wiki of Westeros, Roderick Dustin",
+                "url": "https://gameofthrones.fandom.com/wiki/Roderick_Dustin"
               },
               "evidence": {
-                "title": "House of the Dragon S3E1: “Salt and Sea, Fire and Blood\" — televised episode record",
-                "url": "https://gameofthrones.fandom.com/wiki/Salt_and_Sea%2C_Fire_and_Blood"
+                "title": "House of the Dragon Timeline, episode chronology",
+                "url": "https://houseofthedragontimeline.com/"
               }
             }
           ]
@@ -41,13 +41,13 @@ export default createJourney({
           "placeId": "tumbleton",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "television episode and character record",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E8",
-              "scene": "Roderick Dustin is depicted at the accepted tumbleton map anchor in S3E8.",
+              "scene": "Roderick Dustin — S3E8, tumbleton.",
               "source": {
                 "title": "House of the Dragon S3E8 — HBO/WBD synopsis",
                 "url": "https://press.wbd.com/us/property/house-dragon/synopses"

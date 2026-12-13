@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,20 +19,59 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
-              "episode": "S1E8",
-              "scene": "Jasper Wylde is depicted at the accepted kings-landing map anchor in S1E8.",
+              "episode": "S1E6",
+              "scene": "Jasper discusses the boundary dispute during the king’s small council meeting.",
               "source": {
-                "title": "House of the Dragon S1E8 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S1E6 • Wiki of Westeros, Jasper Wylde",
+                "url": "https://gameofthrones.fandom.com/wiki/Jasper_Wylde"
               },
               "evidence": {
-                "title": "Jasper Wylde — television character record",
+                "title": "ScreenScripts, scene 26",
+                "url": "https://screenscripts.com/house-of-the-dragon/s01e06_the_princess_and_the_queen/#S26"
+              }
+            },
+            {
+              "episode": "S1E8",
+              "scene": "Jasper sits on the small council during Alicent’s regency as the court prepares to hear the succession claims.",
+              "source": {
+                "title": "House of the Dragon S1E8 • Wiki of Westeros, Jasper Wylde",
                 "url": "https://gameofthrones.fandom.com/wiki/Jasper_Wylde"
+              },
+              "evidence": {
+                "title": "TVmaze episode credits",
+                "url": "https://www.tvmaze.com/episodes/2304473/house-of-the-dragon-1x08-the-lord-of-the-tides"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "season": 2,
+      "stops": [
+        {
+          "placeId": "kings-landing",
+          "depiction": "depicted",
+          "reviewStatus": "accepted",
+          "evidenceType": "Scene cross-check",
+          "reviewer": "ASOIAF map audit",
+          "auditDate": "2026-12-13",
+          "appearances": [
+            {
+              "episode": "S2E5",
+              "scene": "Jasper, addressed as Ironrod, takes part in the small council debate over who will act as regent.",
+              "source": {
+                "title": "House of the Dragon S2E5 • ScreenScripts, scene 17",
+                "url": "https://screenscripts.com/house-of-the-dragon/s02e05_regent/#S17"
+              },
+              "evidence": {
+                "title": "Wiki of Westeros, episode synopsis",
+                "url": "https://gameofthrones.fandom.com/wiki/Regent_(episode)"
               }
             }
           ]
@@ -46,20 +85,20 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E1",
-              "scene": "Jasper Wylde is depicted at the accepted kings-landing map anchor in S3E1.",
+              "scene": "Jasper, also called Ironrod, interrupts Aemond to report that Larys is missing from the capital.",
               "source": {
-                "title": "House of the Dragon S3E1 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S3E1 • ScreenScripts, scene 1",
+                "url": "https://screenscripts.com/house-of-the-dragon/s03e01_salt_and_sea_fire_and_blood/#S1"
               },
               "evidence": {
-                "title": "House of the Dragon S3E1: “Salt and Sea, Fire and Blood\" — televised episode record",
-                "url": "https://gameofthrones.fandom.com/wiki/Salt_and_Sea%2C_Fire_and_Blood"
+                "title": "House of the Dragon Timeline, episode chronology",
+                "url": "https://houseofthedragontimeline.com/"
               }
             }
           ]

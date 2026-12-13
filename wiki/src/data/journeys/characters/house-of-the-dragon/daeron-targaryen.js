@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,20 +19,20 @@ export default createJourney({
           "placeId": "tumbleton",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
               "episode": "S3E4",
-              "scene": "Daeron Targaryen is depicted at the accepted tumbleton map anchor in S3E4.",
+              "scene": "Daeron attends Ormund at Tumbleton during the occupation and hears the dispute involving Kat’s family.",
               "source": {
-                "title": "House of the Dragon S3E4 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S3E4 • ScreenScripts, scene 5",
+                "url": "https://screenscripts.com/house-of-the-dragon/s03e04_tumbleton/#S5"
               },
               "evidence": {
-                "title": "House of the Dragon S3E4: “Tumbleton\" — televised episode record",
-                "url": "https://gameofthrones.fandom.com/wiki/Tumbleton_(episode)"
+                "title": "House of the Dragon Timeline, episode chronology",
+                "url": "https://houseofthedragontimeline.com/"
               }
             }
           ]

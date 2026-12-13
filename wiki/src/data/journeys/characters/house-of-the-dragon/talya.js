@@ -9,7 +9,7 @@ export default createJourney({
   "coverage": {
     "throughEpisode": "S3E8",
     "throughDate": "2026-08-09",
-    "completionReason": "series-complete"
+    "completionReason": "season-complete"
   },
   "seasons": [
     {
@@ -19,19 +19,19 @@ export default createJourney({
           "placeId": "kings-landing",
           "depiction": "depicted",
           "reviewStatus": "accepted",
-          "evidenceType": "reviewed episode-level depiction",
+          "evidenceType": "Scene cross-check",
           "reviewer": "ASOIAF map audit",
-          "auditDate": "2026-09-05",
+          "auditDate": "2026-12-13",
           "appearances": [
             {
-              "episode": "S1E4",
-              "scene": "Talya is depicted at the accepted kings-landing map anchor in S1E4.",
+              "episode": "S1E6",
+              "scene": "Alicent asks Talya to fetch a cushion for Rhaenyra in the queen’s apartments.",
               "source": {
-                "title": "House of the Dragon S1E4 — HBO/WBD synopsis",
-                "url": "https://press.wbd.com/us/property/house-dragon/synopses"
+                "title": "House of the Dragon S1E6 • ScreenScripts, scene 5",
+                "url": "https://screenscripts.com/house-of-the-dragon/s01e06_the_princess_and_the_queen/#S5"
               },
               "evidence": {
-                "title": "Talya — television character record",
+                "title": "Wiki of Westeros, Talya",
                 "url": "https://gameofthrones.fandom.com/wiki/Talya"
               }
             }
